@@ -73,6 +73,7 @@ static void explore(int frames,int seed,int idle,NSString*pre,NSString*entry,NSS
   if(!Q.count&&starts>400)break;}}
  fprintf(f,"[done]\n");fclose(f);printf("%s frames %d starts %d paths %d pages %d menus %d stops %d left in queue %d\n",[pre UTF8String],t,starts,paths,np,nm,nstop,(int)Q.count);}
 // route=FRAMES:SEED:PREFIX:DISC  play straight on from the loaded state: random choices, disc changed when the picture stands still at the disc prompt, minigames skipped.
+// STILL=frames (default 600) is how long the picture must stand still before the disc is changed; too short and a pause in the story is taken for the prompt.
 // Logs pages, each new scene name (8008f570) and a picture every 60 pages; stops after a very long wait or back at the title.
 static uint32_t pic(void){const uint32_t*p=(const uint32_t*)buf;Sz z=[core bufferSize];uint32_t h=0;for(int i=0;i<z.w*z.h;i+=7)h=h*31+p[i];return h;}
 static void route(int frames,int seed,NSString*pre,int disc,NSString*sv){srand(seed);FILE*f=fopen([[pre stringByAppendingString:@".txt"]UTF8String],"a");char last[768]={0},sc[16]={0};int still=0,same=0,np=0,ns=0;uint32_t h=0;
@@ -82,7 +83,7 @@ static void route(int frames,int seed,NSString*pre,int disc,NSString*sv){srand(s
   tap(btn(@"circle"),4,16);t+=20;char*r=(char*)&G8(0x80092640);uint32_t g=pic();same=g==h?same+20:0;h=g;
   if(memcmp(last,r,768)){memcpy(last,r,768);still=0;same=0;if(r[0]){for(int i=0;i<3;i++)if(r[i*256])fprintf(f,"%s\n",r+i*256);if(++np%60==1)shot([NSString stringWithFormat:@"%@_%04d.png",pre,np]);}}
   else{still+=20;if(still%3000==0)shot([NSString stringWithFormat:@"%@_still%06d.png",pre,t]);
-   if(same>=600&&!r[0]){shot([NSString stringWithFormat:@"%@_disc_at%06d.png",pre,t]);disc=3-disc;fprintf(f,"[picture still, disc %d at frame %d]\n",disc,t);setdisc(disc);same=-3000;}
+   static int sw=0;if(!sw)sw=getenv("STILL")?atoi(getenv("STILL")):600;if(same>=sw&&!r[0]){shot([NSString stringWithFormat:@"%@_disc_at%06d.png",pre,t]);disc=3-disc;fprintf(f,"[picture still, disc %d at frame %d]\n",disc,t);setdisc(disc);same=-3000;}
    if(still>40000){fprintf(f,"[stopped at frame %d]\n",t);break;}}
   fflush(f);}}
  fprintf(f,"[end]\n");fclose(f);printf("%s pages %d scenes %d\n",[pre UTF8String],np,ns);}
