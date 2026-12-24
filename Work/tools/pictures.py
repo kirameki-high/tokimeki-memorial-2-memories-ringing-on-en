@@ -1,5 +1,5 @@
 """pictures.py: English versions of the pictures with Japanese words. Same size, same palette; only texels change.
-arc(get) -> {DATA.ARC name: bytes}; files(read) -> {path on disc: bytes}. Run alone to write a preview, pics/en.png. The game logo stays as it is, as in DSV."""
+arc(get) -> {DATA.ARC name: bytes}; files(read) -> {path on disc: bytes}. Run alone to write a preview, pics/en.png. NOSIGNS=1 leaves out the English signs and logo (v0.6.0)."""
 import struct,sys,os
 from PIL import Image,ImageDraw,ImageFont,ImageFilter,ImageChops
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
@@ -82,6 +82,10 @@ def arc(get):
             if y<196: T.set(x,y,T.get(190,y))
     o['ZNAME2.TIM']=bytes(b)
     b=bytearray(get('ZSYS002.TIM'));T=Tim(b);D=(40,40,40);button(T,174,60,226,75,'Back',D);button(T,174,92,226,107,'OK',D);o['ZSYS002.TIM']=bytes(b)
+    D=H+'/../pics/out/'                                      # signs, logo and thumbnails, drawn by signs.py, logo.py and thumbs.py
+    if not os.environ.get('NOSIGNS'):
+        for n in sorted(os.listdir(D)):
+            if n.endswith(('.TIM','.TML')): o[n]=open(D+n,'rb').read()
     return o
 BOL,REF='RES/BOL/TIM/BOL_BOL.TIS','RES/REF/BIL/REF_REF.TIS'
 def files(read):
@@ -113,7 +117,7 @@ def files(read):
 if __name__=='__main__':
     import arcx
     A=arc(arcx.get);F=files(lambda p:open(H+'/../x1/'+p,'rb').read())
-    ims=[Tim(bytearray(v)).image() for v in A.values()]+[tims(bytearray(F[BOL]))[i].image() for i in(3,4)]+[tims(bytearray(F[REF]))[33].image()]
+    ims=[Tim(bytearray(v)).image() for k,v in A.items() if k in('ZHAJIME.TIM','ZTUDUKI.TIM','ZOPTION.TIM','ZOMAKE.TIM','ZNAME1.TIM','ZNAME2.TIM','ZSYS002.TIM')]+[tims(bytearray(F[BOL]))[i].image() for i in(3,4)]+[tims(bytearray(F[REF]))[33].image()]
     S=Image.new('RGB',(1600,1560),(120,0,120));x=y=r=0
     for im in ims:
         im=im.resize((im.width*2,im.height*2),0)

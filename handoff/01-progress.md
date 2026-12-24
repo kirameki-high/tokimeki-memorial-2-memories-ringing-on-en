@@ -6,7 +6,7 @@ Work from `Work/`. Newest build: `MRO test14` (whole script, menus, name entry, 
 - **Script:** 37,050 of 37,051 lines written (STEST is a test scene). Drafts in `Work/draft`, results in `translations/`. Loop: `tools/show.sh NAME`, write `draft/NAME`, `tools/dr.py -w NAME`, `tools/fix.py`, then `tools/checktr.py` (2 known "bare %" notes, %x is the film hero's name, same as the Japanese).
 - **Menus:** `tools/menutext.py` (called by build.py) redirects 80042700 (draw string) and 80052a34 (string width) to narrow versions at 80081fb4. Text in `Work/menus/exe_en.tsv`, `credits_en.tsv`, `titles_en.tsv`. Choice boxes are 8 px a letter wide, so wide choices are padded with spaces automatically. gp+104 (dialogue line width) is changed by the load screen, so menu text uses its own limit of 28 cells (byte 253 of the frame).
 - **Name entry:** `tools/nameentry.py` replaces 8004d3b8-8004eca4. 6 ASCII letters each; surname save+4220, given save+4212, copies at +4254 and +4228. The two reading screens are skipped.
-- **Pictures:** `tools/pictures.py`, preview `pics/en.png`. The game logo stays Japanese, as in DSV.
+- **Pictures:** `tools/pictures.py`, preview `pics/en.png`. The game logo and signs are Japanese in v0.5.0 (build with `NOSIGNS=1 ./newbuild.sh "MRO v0.5.0"`) and English from v0.6.0.
 - **Seen in the emulator (test10-test12):** name entry, title menu, options, save, overwrite, load from boot, disc change, monologue, credits, autosave, extras, album (empty), bowling and billiards. Not seen: unformatted, full or missing card messages, EVS loading, album titles.
 - **Emulator:** `emu/cov.sh "BUILD" OUTDIR FRAMES SCENE...` then `emu/seen.py OUTDIR SCENE...`. It skips finished scenes, so the same command resumes a run. Driver `emu/psx_mro3` (default) skips bowling and billiards with a random result and sets story flags from `emu/coverage/flags/` (made by `flags2.py`). `emu/newgame.txt` is for test9 on; `newgame_to_test8.txt` for older builds.
 - **Runs so far:** `emu/cov12` (test12, all 79 scenes, 16,000 frames x 2): 24,628 of 35,571 lines seen, 69%, nothing garbled; the "stops" were credits and movies. Now running: `SEEDS="3 4" emu/cov.sh "MRO test13" cov13 45000 $(cat emu/low1.txt)` (repeat the same command to carry on) and two play-throughs in `emu/route/r1.txt`, `r2.txt` (`route=` command, `PSX=psx_mro5`).
@@ -26,5 +26,11 @@ Work from `Work/`. Newest build: `MRO test14` (whole script, menus, name entry, 
 ## Left
 1. Read cov15 when it is done; look at its pictures; fix; build `MRO v0.5.0` (it also brings the Godriller spelling); make its patches.
 2. "No memory card is inserted." has not been seen in the game (the emulator always has a card in).
-3. Second source for Kureha Sakura (searched 23 Dec, nothing usable). Staff name readings are the usual ones, not confirmed.
+3. Second source for Kureha Sakura (searched 23 Dec, nothing usable). Staff name readings are the usual ones, not confirmed. 新里英之 is Hideyuki Niisato, to match Dancing Summer Vacation (changed 24 Dec after test14; Anime News Network), but still unsettled: MobyGames has Shinzato. Sources for shared staff: Dancing Summer Vacation/Work/menus/STAFF.md.
 4. `tools/make_patches.sh "Work/MRO v0.5.0" v0.5.0` works: trial patches in `Patches/trial-test13` (1.6 MB each).
+
+## English signs and logo for v0.6.0 (24 Dec 2026)
+- `tools/signs.py` (jobs in `signjobs.py`), `logo.py`, `thumbs.py` write to `pics/out`; `pictures.py` puts everything there into DATA.ARC. `newbuild.sh` runs them unless NOSIGNS=1. Wording: `Work/menus/SIGNS.md`. Look closely with `tools/zoom.py` (`+NAME` = redrawn).
+- Emulator-only disc with them: `Work/emu/signtest` (link `Work/signtest`). Scenes: `P=4 EVERY=5 PSX=psx_mro7 SEEDS=1 emu/cov.sh signtest signrun 30000 $(cat emu/signscenes.txt)`; the same command resumes it.
+- Seen in the game so far: title, graduation banners, Mei's school sign, bowling sign, sushi stall, ENTRY, PARK MAP, TODAY, NORTH EXIT.
+- Release screenshots for Craig: `Release screenshots/` (not in the repo); 01, 08 and 09 are v0.6.0 only.
