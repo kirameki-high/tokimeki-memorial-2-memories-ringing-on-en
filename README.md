@@ -12,6 +12,15 @@ Changes and version rules are in [CHANGELOG.md](CHANGELOG.md).
 - Still in Japanese: song lyrics (on purpose), very small or cut-off print in the pictures, and one line in an unused test
   scene. Four shouts in the film clips have no subtitle, because the words could not be made out for certain.
 
+## Screenshots
+
+| | |
+|---|---|
+| ![Title screen with an English logo and menu](screenshots/title.png) | ![Kotoko in the cooking room, with an English line of dialogue](screenshots/kotoko.png) |
+| ![Hikari with a choice of two English answers](screenshots/hikari-choice.png) | ![Bowling minigame title screen in English](screenshots/bowling.png) |
+
+Taken from the English patch running in a test emulator.
+
 The translation and tools were made with Claude (Anthropic), directed by Craig.
 
 ## Disclaimer
@@ -19,7 +28,8 @@ The translation and tools were made with Claude (Anthropic), directed by Craig.
 This is an unofficial fan project, not affiliated with, endorsed by or sponsored by Konami. *Tokimeki Memorial*
 and all related names, characters and artwork belong to Konami Digital Entertainment.
 
-This repository contains no disc images, BIOS files, saves, pictures or dump of the Japanese script. The menu word lists
+This repository contains no disc images, BIOS files, saves or dump of the Japanese script, and no pictures from the game
+apart from the four screenshots above. The menu word lists
 (`Work/menus/*_en.tsv`) do hold the short Japanese texts they replace. You need your own copy of the game. Only xdelta
 patches will be released, never patched images.
 

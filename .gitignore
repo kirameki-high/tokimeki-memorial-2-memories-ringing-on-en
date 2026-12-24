@@ -5,6 +5,12 @@
 !/CHANGELOG.md
 !/VERSION
 !/requirements.txt
+!/screenshots/
+/screenshots/*
+!/screenshots/title.png
+!/screenshots/kotoko.png
+!/screenshots/hikari-choice.png
+!/screenshots/bowling.png
 !/handoff/
 /handoff/*
 !/handoff/*.md
