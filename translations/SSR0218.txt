@@ -1,0 +1,1068 @@
+１●Save
+２●Keep playing
+(Yaaawn...
+ Morning already...?)
+(Okay! Today's finally the university entrance exam...
+ I'm going to give it everything!!)
+(Oh, I know!
+ I'll stop by the shrine and pray to pass before I go.)
+(Huh? Somebody's there...
+ ...Kasumi-san???)
+主人公: Kasumi-saaan!
+Kasumi: %e.
+Kasumi: Oh, good morning.
+主人公: Good morning!
+    What brings you to the shrine this early?
+    What are you praying for?
+Kasumi: Oh, for everyone to pass.
+    The exam's today, isn't it?
+    So...
+主人公: I see...
+    You really are kind, Kasumi-san.
+    A model teacher.
+Kasumi: This is about all I can do.
+    The rest is up
+    to all of you now...
+主人公: Yeah... ...Huh?
+    Your eyes are red.
+    Did you not sleep at all?
+Kasumi: Hehe... Did you notice?
+    I was more nervous than for my own exams,
+    and I just couldn't sleep.
+主人公: Ahaha, that's just like you, Kasumi-san.
+Kasumi: Hehehe...
+    And how are you feeling?
+主人公: Hmm... Not bad, I guess...
+    I'm more relaxed than I expected.
+Kasumi: Are you? I'm glad.
+主人公: Maybe it's because you're
+    doing all the worrying for me.
+Kasumi: Hehe, if that's all it takes,
+    I'll gladly do it any time
+    for my darling students.
+主人公: Hm...
+Kasumi: ...What is it?
+主人公: You've really started to seem like a teacher.
+Kasumi: Huh?
+主人公: Oh, compared to when you came to us
+    last year. You're like a teacher we can count on...
+Kasumi: I've been blessed with darling students,
+    so maybe I'm starting to feel like a real teacher.
+主人公: I see.
+    So Asou-sensei's growing day by day too.
+Kasumi: That's right. Onward and upward!
+主人公: Ahahahaha...
+Kasumi: Hehehe...
+    Oh, come to think of it,
+    the one taking the same university as you is...
+１The same one as Minazuki-san
+２Yeah, Hikari and Minazuki-san
+３I'm taking the same one as Hikari
+Kasumi: That's right.
+    If you see Minazuki-san at the exam,
+    could you tell her I said good luck?
+主人公: Yeah, of course.
+Kasumi: But keep it a secret that I was
+    here praying at the shrine, okay?
+主人公: Why?
+Kasumi: Hehehe, well, it's embarrassing, isn't it?
+    A teacher too nervous to sleep,
+    begging the gods for help.
+主人公: Mm, okay.
+    Don't worry, I won't tell.
+Kasumi: Thank you. Oh, I know...
+    Since we ran into each other,
+    take this with you.
+主人公: Huh?
+Kasumi: It's a charm for passing exams.
+    It has my wishes for everybody in it, though.
+主人公: Are you sure? I can have it...?
+Kasumi: Yes.
+    Now, do your best!
+主人公: Yeah!
+    I'll come and report to you later!
+    So you can sleep a little easier, Sensei.
+Kasumi: Hehehe, I'll be waiting at school,
+    believing in all of you.
+    Off you go!
+主人公: I'm off!
+(Kasumi-san...
+ really is a good teacher...)
+Kasumi: I see.
+    Oh, my heart's starting to pound again...
+主人公: Huh?
+Kasumi: Oh, I'm sorry...
+    I'm not playing favorites, but it's the exam
+    of two kids I've known since they were little.
+Kasumi: So it's all the more...
+    Hehe, I suppose that makes me a failure as a teacher.
+主人公: No, it doesn't. You're a human being
+    before you're a teacher, Kasumi-sensei.
+Kasumi: Hehe, that's true.
+    Oh, I did pray for everyone equally.
+    ...I hope all three of you get into the same one.
+主人公: Yeah...
+    But something's been kind of off lately...
+Kasumi: Hm?
+主人公: With the three of us... or maybe just Hikari
+    and Minazuki-san... The balance of it, sort of...
+Kasumi: I see... Exams are close,
+    so everyone's got their hands full.
+    Maybe they're just on edge?
+主人公: Hmm... I figure it's something like that, but...
+Kasumi: Being best friends isn't just getting along.
+    It grows firm as you go through things together.
+    They'll be fine.
+主人公: Are you speaking from experience?
+Kasumi: Hehehe, who knows?
+    Come on, you should get going.
+主人公: Oh, you're right.
+Kasumi: Good luck!
+主人公: Thanks!
+    I'm off!
+Kasumi: Have a good day!
+(Kasumi-sensei... So she was worried about us.)
+Kasumi: That's right.
+    Hehehe, it makes me sort of happy.
+主人公: Huh?
+Kasumi: Well,
+    I've known you both since
+    you were thiiis little.
+Kasumi: And now you're taking university
+    entrance exams. I feel like your mother.
+主人公: Hahaha,
+    not our mother, our big sister.
+Kasumi: Hehe, I suppose so. I hope you get to go
+    to school together with Hikari-chan again.
+主人公: Yeah,
+    I hope we both pass, but...
+Kasumi: You'll be fine!
+    Go in there with confidence!
+主人公: Ahahaha,
+    that's funny coming from you, Kasumi-sensei,
+    when you're the most nervous one.
+Kasumi: Hehehe... Come on,
+    you'll be late if you don't get going.
+主人公: Oh, right.
+    Well, I'll come and tell you when it's over.
+Kasumi: Yes, I'll be waiting
+    and praying for all of you to pass.
+    Have a good day!
+主人公: I'm ooooff!
+(Okay! I've got to do my best.)
+(This is the place...)
+(I hope I get to go through
+ this gate as a student in April...
+ ...Oh, there's Minazuki-san!)
+主人公: Minazuki-san!
+    Good morning!!
+Kotoko: Oh...
+主人公: What's wrong?
+Kotoko: Nothing...
+主人公: I didn't know we'd picked the same school.
+Kotoko: So it seems...
+    But meeting you first thing in the morning...
+    I fear for how this exam will go.
+主人公: Huh, why?
+Kotoko: Oh, isn't it obvious?
+    Because to me, you're a bad omen.
+主人公: Ugh...
+(And she was so meek last night...)
+主人公: Are you kind of... mad?
+Kotoko: I'm not angry.
+主人公: Really?
+Kotoko: If I had time to worry about a brainless
+    simpleton, I'd use it to learn another word or two.
+主人公: I see. That's a relief...
+(Is she nervous?)
+Kotoko: ...
+主人公: Well, let's both do our best today!
+Kotoko: ???
+    Wh-What?
+    What are you holding out your hand for...?
+主人公: A handshake, to wish each other luck!
+Kotoko: Wha!?
+    ...I-Idiot...
+主人公: Why?
+Kotoko: ...It'll make it even harder to concentrate.
+    And I'm nervous enough already...
+主人公: Huh? From a handshake?
+Kotoko: Y-Yes!
+    If I held that clammy hand of yours,
+    what would I do if I caught your fool germs!!
+主人公: Ugh...
+    Isn't that a bit much?
+Kotoko: W-Well,
+    I'm going to my exam room...
+(So even Minazuki-san gets nervous...)
+(This must be my exam room...
+ Ah...!?)
+Kotoko: ...
+主人公: ...
+Kotoko: ...What?
+主人公: Oh, no, um...
+    My number's 3161,
+    so it looks like it's this room... Haha...
+Kotoko: ...What?
+主人公: Haha... ha... I guess we're in the same room...
+Kotoko: ...And in the same row...
+主人公: Huh?
+Kotoko: I'm 3160...
+主人公: Huh!? You are?
+Kotoko: ...Haaah.
+主人公: You don't have to sigh about it...
+Kotoko: I knew it, this examinee number is the worst...
+主人公: Huh?
+Kotoko: Just the way it sounds is the worst...
+主人公: 3160?
+    ... ...Sa-ichi-ro...
+    "Well, a year as a ronin"...?
+Kotoko: ...Haah...
+主人公: Y-You're overthinking it.
+    And that's a really big stretch...
+Kotoko: But it does bother me...
+    ...Haaah.
+    I'll thank fate not to make me wait another year.
+主人公: You'll be fine!
+    I'm sure you will, Minazuki-san.
+Kotoko: On what grounds?
+主人公: Um... well, your intuition's good...
+    and you look smart...
+Kotoko: That isn't much of a comfort...
+主人公: Oh, then shall I trade numbers with you?
+Kotoko: ...
+    ...Dealing with a fool is making
+    me feel even gloomier...
+主人公: Sorry...
+    But you're surprisingly sensitive, Minazuki-san.
+Kotoko: At a time like this, even I am...
+    I thought of bringing my lucky charm, but...
+主人公: A charm?
+    Did you forget it?
+Kotoko: No, my parents stopped me...
+    It doesn't look as if I could have put it anywhere...
+主人公: Huh?
+Kotoko: It's about the size of a kindergartner...
+    Our beckoning cat.
+主人公: Y-Yeah, that's not going to work...
+Kotoko: Haah...
+主人公: Then, if you like, you can hold on to this.
+    Today at the shrine, Kasu... Oh.
+Kotoko: What?
+主人公: Oh, no, um...
+    I got it at the shrine,
+    and I think it really works.
+Kotoko: ...But isn't this for you to pass your own exam?
+主人公: Oh, it's a charm with wishes in it
+    for everybody to pass, made this morning.
+Kotoko: For everybody...?
+主人公: Y-Yeah...
+Kotoko: ...Hmmm...
+主人公: Wh-What?
+Kotoko: ...You really are a strange one.
+主人公: Huh?
+    A-Am I...? Haha... ha...
+Kotoko: ...In that case, I'll accept, and borrow it.
+主人公: Sure.
+Kotoko: Thank you...
+主人公: Oh, and I happened to meet Kasumi-san
+    this morning. She asked me to tell you good luck.
+Kotoko: What?!
+    Well, well, you happened to...
+主人公: What???
+Kotoko: Nothing...
+    Oh, could it be that this charm...
+主人公: Huh?
+Kotoko: ...It's nothing.
+Proctor: Thank you for waiting.
+    We will now hand out the answer sheets!
+主人公: Well, good luck!
+Kotoko: Yes...
+(Phew... Minazuki-san has such good intuition...
+ She didn't figure it out, did she...?
+(Oh, this is the same as in that workbook the other
+ day... And the next one's the same as the mock exam!?
+ Great! At this rate, I'm sure to...)
+(Minazuki-san looks like she's doing well too...)
+(Whew, I'm worn out...)
+Kotoko: ...You were breezing through it.
+主人公: Hm?
+Kotoko: I could hear your pencil
+    running along so very smoothly...
+主人公: You were writing pretty briskly yourself.
+Kotoko: You carried me along...
+    Haah... I've never been so aware
+    of what's around me during an exam...
+主人公: Are you still nervous?
+Kotoko: ...Well, I'm sorry for being timid.
+主人公: I-I didn't say that.
+    It's an entrance exam, so of course you're nervous.
+Kotoko: ...I suppose so.
+    But partway through, I thought of you behind me,
+    and my shoulders relaxed a little...
+主人公: Huh?
+Kotoko: Oh... I-I mean,
+    because it felt like being in our classroom.
+    I could hear your silly breathing...
+主人公: Huh?
+    Was I breathing hard through my nose!?
+Kotoko: Yes, quite. It was almost a nuisance.
+主人公: Really?
+    Then I guess I'm being a little bit of help to you,
+    Minazuki-san?
+Kotoko: ...What a simple man.
+主人公: Hahaha...
+Kotoko: But I'm really glad you were near me...
+    One subject left... I think I can get through it.
+主人公: Yeah, let's do our best.
+Kotoko: Yes.
+    Oh...
+主人公: What's wrong?
+Kotoko: My eraser...
+主人公: Huh?
+Kotoko: I wonder if I dropped it somewhere...
+    It isn't here...
+Proctor: We will now hand out the question papers!
+Kotoko: Oh...
+主人公: Wait, I'll lend you one.
+Kotoko: What?
+主人公: ... Here.
+    The torn end might be hard to use,
+    though...
+Kotoko: ...Thank you.
+(Okay, I've got to do my best...)
+Proctor: Begin!
+(Okay, last one!)
+(Hmm... This one's...)
+Proctor: Time is up!
+(I think that went pretty well...)
+Kotoko: ...Haah.
+主人公: Good work, Minazuki-san.
+Kotoko: You too.
+    So it's finally over...
+主人公: Yeah.
+    I feel like I've got nothing left.
+Kotoko: Hehe... Oh, that's right.
+    I'm grateful for this...
+主人公: Oh, the charm?
+Kotoko: Will the gods at that shrine answer, I wonder...
+主人公: Yeah, I'm sure they do.
+    There's a lot of heart in it...
+Kotoko: I see...
+１I hope I get in together with you
+２How did you do, Minazuki-san?
+３I wonder if Hikari did okay?
+Kotoko: What...?
+主人公: I'd like us to go to this campus together.
+Kotoko: W-Would you?
+    When I think that if I pass,
+    I'll have to look at your silly face again every day...
+主人公: Huh?
+Kotoko: And for four years. It makes me sigh...
+主人公: That's harsh...
+    Well, it's all only if the two of us can pass, though.
+Kotoko: Yes, that's true.
+    I hope we do pass,
+    ...the two of us.
+主人公: Yeah...
+    Okay, from today until the results come out,
+    I'll go and pray at the shrine every morning...
+Kotoko: Oh? The exam's already over.
+    What good will it do to go and pray now?
+主人公: That's just it. All that's left is to pray, right?
+Kotoko: Hehe... I suppose that's true.
+主人公: Will you come too, Minazuki-san?
+Kotoko: I'll pass on that.
+    If I do say so myself,
+    my low blood pressure is quite extraordinary.
+主人公: Is that so?
+Kotoko: Yes.
+    So I'll ask you to pray for my share too.
+主人公: Hahaha, if I can keep getting up early.
+Kotoko: Hehehe...
+Kotoko: I think... I did all right...
+主人公: Huh?
+    It's not like you to sound unsure.
+Kotoko: ...
+主人公: I never thought we'd be trying
+    for the same university, though...
+Kotoko: ...Well, I beg your pardon.
+主人公: Oh,
+    I don't mean it in a bad way.
+    I just figured you'd try for a women's university...
+Kotoko: Oh, why is that?
+主人公: Hm? I just kind of did...
+Kotoko: I see...
+    But I never thought I'd be
+    aiming this high myself...
+主人公: You did suddenly start working hard.
+    Your grades shot up in the second half, too.
+Kotoko: Because you inspired me...
+主人公: Huh?
+Kotoko: Oh, p-please don't get the wrong idea.
+    It isn't that I wanted to go
+    to the same university as you!
+主人公: Nobody said that...
+Kotoko: ...Th-That's true.
+主人公: Minazuki-san???
+Kotoko: It's just that you were always working so
+    hard... Watching you, I thought that I had to as well.
+主人公: ...Minazuki-san.
+Kotoko: That's... all it was...
+主人公: Really? That makes me kind of happy,
+    being what gave you energy.
+Kotoko: ...I just didn't want to lose to you.
+主人公: ...Huh?
+Kotoko: If my grades were lower
+    than a silly simpleton like you,
+    I'd be too ashamed to walk the streets.
+主人公: Huh?
+Kotoko: I don't want to retire from the world yet,
+    so I tried a little harder.
+主人公: ...Haha... ha... You're harsh.
+Kotoko: So...
+    I'm grateful... to you...
+主人公: Minazuki-san...
+Kotoko: ...
+主人公: You're worried about her, right?
+    As her best friend?
+Kotoko: ...
+主人公: Minazuki-san?
+Kotoko: ...If you're so worried, why not phone her?
+主人公: Huh?
+(???
+ Why'd she suddenly get mad???)
+(Well, the exam's safely over,
+ so I guess I'll go home too...)
+(Well, what do I do now...?)
+１Minazuki-san, want to go home together?
+２I'll go to school and report in
+Kotoko: W-Well, I don't mind...
+    Since it's on my way...
+主人公: ???
+主人公: Hm?
+    Did you hear a kind of eerie noise?
+Kotoko: H-How rude!
+主人公: Huh?
+Kotoko: ...
+主人公: Don't tell me it was you, Minazuki-san?
+Kotoko: ...Well, excuse me.
+    I was so nervous I had no appetite,
+    and I haven't eaten a thing since yesterday.
+主人公: Huh? Really?
+Kotoko: ...
+主人公: Ahahaha...
+Kotoko: Idiot!
+    At a time like this you should pretend you didn't hear!
+主人公: Well, when it growls that loud,
+    anybody would notice.
+Kotoko: ...I feel like crawling into a hole.
+主人公: I bet it's because you've relaxed.
+    Shall we get something to eat on the way home?
+Kotoko: ...I'm sorry to make
+    you keep me company...
+主人公: No, no, you're welcome.
+Kotoko: Hehe...
+主人公: Okay, let's go.
+Kotoko: Yes.
+(Minazuki-san must have been starving...)
+Kotoko: ...What?
+主人公: I was just thinking,
+    you ate a lot, and nothing but sweets.
+Kotoko: Hehe,
+    they say there's a second stomach for sweets,
+    but in my case no number of them would be enough.
+主人公: Hahaha, really?
+    You're a girl after all.
+Kotoko: ...Your idea of women
+    seems rather one-sided.
+主人公: I-Is it...?
+Kotoko: ...Why, of all the men in the...
+主人公: Huh?
+Kotoko: I was talking to myself.
+主人公: You were???
+Kotoko: ...You were a great help to me today.
+主人公: Hm?
+Kotoko: It's nice to have someone near
+    you when you're so very anxious...
+主人公: Yeah, it is.
+Kotoko: However pathetic that someone may be.
+主人公: Haha... ha...
+    But I'm glad I was with you too, Minazuki-san.
+Kotoko: What...?
+主人公: I really am...
+Kotoko: ...I expect it would have
+    been even better if it were Hikari...
+主人公: Hm?
+Kotoko: Now, we've had our fill, so let's go home.
+主人公: Oh, yeah. But I'm going to go
+    to school for a bit, to report how it went.
+Kotoko: Now?
+主人公: Yeah.
+Kotoko: I see...
+    Then could you pass on a message?
+主人公: What message?
+Kotoko: For the charm...
+    Tell her thank you...
+主人公: Huh?
+Kotoko: I suppose you were told to keep it a secret?
+    Knowing her.
+主人公: Oh, so you did figure it out?
+Kotoko: ...Who else would be at a shrine at dawn,
+    praying for everyone to pass?
+主人公: Hahaha...
+    Yeah, okay, I'll tell her.
+Kotoko: Thank you.
+    Well, this is where I leave you.
+主人公: Yeah, see you at school tomorrow.
+主人公: I'm going to stop by school.
+Kotoko: Now?
+主人公: Yeah, I thought I'd go and report in.
+Kotoko: I see...
+主人公: Do you want to come too, Minazuki-san?
+Kotoko: I'll pass.
+    I'm quite worn out today...
+    And I have some shopping to do.
+主人公: I see.
+    Well, get plenty of rest.
+Kotoko: I'll do that.
+主人公: See you.
+Kotoko: Oh, wait.
+主人公: Hm?
+Kotoko: The charm...
+    Could you tell her thank you?
+主人公: Huh?
+    You figured it out?
+Kotoko: It was obvious.
+    ...Who else would be at a shrine at dawn,
+    praying for everyone to pass?
+主人公: Hahaha... I see.
+    I was told to keep it a secret, though...
+Kotoko: It's impossible for you to keep a secret.
+主人公: Maybe so...
+Kotoko: Well, this is where I leave you.
+主人公: Okay.
+    See you at school tomorrow!
+(Okay, let's go to school.)
+主人公: See you, Minazuki-san.
+Kotoko: What? Yes...
+    Good work today.
+(O-Okay, time to hurry home to bed...)
+(Hm...???
+ I feel like I'm forgetting something...
+ Oh well...)
+(...So this is the exam hall.)
+(Deep breath, and...)
+主人公: Haaah... hooo...
+(Okay, time to get psyched up!
+ ...Oh, there's Hikari...)
+主人公: Hikari!
+    Good morning!
+Hikari: Oh, %e!
+    Good morning!
+Hikari: Oh, good morning!
+主人公: It really feels like the big day's finally here.
+Hikari: Yeah!
+    I hope we can go through this gate
+    every day once April comes.
+主人公: Hahaha, me too.
+    And that's why we've got
+    to do our best today.
+Hikari: Yeah, you're right.
+    Let's do our best!
+主人公: Come to think of it,
+    Minazuki-san's trying for this university too, right?
+Hikari: Huh?
+主人公: ...Huh?
+    Don't tell me you didn't know?
+    ...No, that can't be.
+Hikari: ...I didn't know.
+主人公: Huh!? You two are so close,
+    and you didn't know which
+    schools you were trying for??
+Hikari: Yeah...
+    Aha, but if Kotoko's trying too,
+    then I've got to work even harder to get in!
+主人公: Y-Yeah, you're right.
+(...They're best friends,
+ but they don't talk about things like that...?)
+Hikari: Ah...
+主人公: Hm?
+    Oh, it's Minazuki-san.
+    Minazuki-san! Good morning!
+Kotoko: ...Morning.
+主人公: Huh?
+    What's wrong, Minazuki-san?
+    You don't seem too cheerful.
+Kotoko: I-It's nothing of the kind.
+主人公: Oh, you're nervous?
+Kotoko: ...Well, a little...
+    of course. Um... Hikari...
+Hikari: It'll be okay!
+    You've worked so hard up to now.
+    Right, Kotoko?
+Kotoko: !? Y-Yes...
+    I suppose so.
+    ... ...
+主人公: Ahaha,
+    you two really are total opposites, aren't you?
+Kotoko: !?
+Hikari: Huh? Are we?
+    Are Kotoko and I opposites?
+Kotoko: ...I think...
+    we are...
+    ... ...
+Hikari: Kotoko?
+Kotoko: Oh,
+    if we don't go into the hall soon,
+    we'll be late. Let's hurry.
+Hikari: Oh, yeah...
+(The three of us are in different halls, huh...)
+(Whew, I'm not Minazuki-san,
+ but I'm getting a bit nervous...
+ I hope the questions aren't too hard...)
+Proctor: Thank you for waiting.
+    We will now hand out the question papers!
+(Ugh... This is it...
+ I've got to stay calm...)
+(Hey, this is going pretty well...
+ Maybe it's easier than I thought...
+ But I can't let my guard down...)
+(I wonder if they're both working hard right now...)
+(Okay! That went well!)
+(Whew...
+ I'd say I've made it through somehow so far, yeah.)
+Hikari: %e!
+Hikari: Ah!!
+主人公: Oh, Hikari, what's up?
+Hikari: Yeah, I just came to see how you're doing.
+主人公: Oh, so you were worried about me?
+Hikari: Huh?
+    Oh, yeah, of course I was.
+    We're trying for the same university.
+主人公: Ahaha, thank you.
+    How about you?
+Hikari: Mm...
+    So far it's going okay, I guess?
+主人公: I see.
+    I hope we get in together.
+Hikari: Oh... yeah!
+    I want to go to the same school again.
+    But I'm sure we'll be okay, right?
+主人公: Yeah, I believe we will.
+    All three of us, with Minazuki-san.
+Hikari: ...Kotoko...
+主人公: What's wrong?
+Hikari: Oh, no.
+    I'm wondering about her too!
+    I'm going to go and see how she's doing.
+主人公: Okay,
+    good luck to you too, Hikari.
+Hikari: Yeah!
+(Okay, I guess I'll look over my workbook
+ for one last desperate effort...
+ ...Hm?)
+主人公: Minazuki-san?
+Kotoko: H-How is it?
+    How are you getting on...?
+主人公: Oh, yeah, okay, somehow.
+    Did you come to see how I was doing?
+Kotoko: What? Y-Yes, I did.
+    I thought that seeing that silly
+    face would calm me down...
+主人公: Silly face...
+    Are you still nervous, Minazuki-san?
+Kotoko: Yes.
+    But I'm filling in the answer sheets,
+    somehow or other.
+主人公: I see...
+    Oh, Hikari went to see how
+    you were doing just now.
+Kotoko: What?
+主人公: You must've missed each other.
+Kotoko: ...So Hikari was here.
+主人公: Huh? Oh, yeah.
+    We were talking about how it's going,
+    until just now.
+Kotoko: I see...
+主人公: What's wrong?
+Kotoko: ...It's nothing.
+    Well, good luck.
+主人公: Yeah.
+    Stay calm and do your best too.
+Kotoko: Yes, thank you.
+    Well, then...
+(Whew... One last subject.
+ Time to concentrate!)
+(Yup, yup, just like that!)
+(Okay!
+ I filled in the whole answer sheet.)
+(Haaah, it's over!
+ Now I'm finally free from exam hell...)
+Hikari: Good work!
+主人公: Oh, Hikari.
+    Good work. It's finally over.
+Hikari: Yeah!
+    I did my very best,
+    so now all that's left is to wait for the results.
+主人公: Yeah.
+    Oh, you and Minazuki-san missed
+    each other before, right?
+Hikari: Huh?
+    ...So Kotoko went to see you?
+主人公: Yeah, right after you left.
+    She said seeing my silly
+    face would calm her down.
+Hikari: I see...
+主人公: ???
+Hikari: Oh, I wonder if Kotoko's gone home already?
+主人公: I don't think so.
+    I bet she's waiting for you.
+Hikari: Yeah...
+主人公: ???
+Hikari: So Kotoko...
+    changed her first choice right before the exams...
+主人公: Huh? Oh... um...
+    I'm sure she just didn't have
+    time to tell you about it.
+主人公: So you don't have to worry about it.
+Hikari: Aha, yeah, it was such a busy time,
+    right before exams!
+主人公: Yeah.
+Hikari: I was just a bit surprised,
+    that's all. Before,
+    we'd have talked about anything like that...
+主人公: I see...
+    But there's something you
+    haven't told her either, right?
+Hikari: Huh?
+主人公: You know, about Jun.
+Hikari: Oh, I told you, that's...
+主人公: Minazuki-san looked
+    kind of shocked, too.
+Hikari: Huh?
+主人公: Oh, no, um...
+(Oh no!
+ I can't let her find out that I was
+ peeping when they were hugging!!)
+主人公: I-I mean,
+    I bet she heard about it from the grapevine...
+Hikari: ...
+主人公: Oh, anyway,
+    there's no use hanging around here, so let's go
+    and wait for Minazuki-san at the gate, okay?
+Hikari: Y-Yeah... okay.
+(...But Hikari looks so gloomy
+ whenever Jun comes up...
+ Why, when they've finally gotten together?)
+(Well,
+ I guess I shouldn't pry too much,
+ but I can't help wondering...)
+(Ah!?
+ Could it be...?)
+(N-No way... Hahaha...
+ Don't flatter yourself...)
+Hikari: Oh, Kotoko...
+(Hm?)
+Hikari: Kotoko!
+Kotoko: Oh...
+Hikari: Good work!
+    We made it through the exams, huh?
+Kotoko: ...Yes, we did.
+主人公: Hikari and I were
+    just saying that we'd wait
+    for you at the gate...
+主人公: Were you going
+    to go home by yourself?
+Kotoko: !?
+Hikari: ...
+Kotoko: Oh, I-I'm sorry.
+    The exam was over and I was in a daze.
+    All I could think of was going home to sleep.
+主人公: Oh, really?
+Kotoko: Y-Yes.
+Hikari: Y-Yeah, of course.
+    My head's totally empty right now, too!
+    Aha, we're all the same.
+主人公: Hahahaha...
+Kotoko: ...
+主人公: Well, I guess you were relieved.
+    I mean, you seemed really uneasy last night,
+    Minazuki-san.
+Hikari: Last night...?
+Kotoko: S-Stop it!
+Hikari: !?
+主人公: Huh...?
+Kotoko: Oh...
+    I-I'm sorry, I'm tired,
+    so I'll be going on ahead.
+Hikari: K-Kotoko!!
+主人公: ...
+(It looks like I said something
+ I shouldn't have...)
+Hikari: ...
+主人公: Oh, um...
+Hikari: Did something happen?
+主人公: Huh?
+Hikari: Last night...
+主人公: Oh, um...
+Hikari: Oh, sorry!
+    I shouldn't ask about that.
+    I'm sorry.
+主人公: No, it's not like that...
+Hikari: Mmmm!
+    I've been solving problems all day too,
+    so my head's about to burst!
+主人公: Huh?
+Hikari: Maybe I'll go home and sleep, too.
+    Well, bye-bye!
+主人公: Huh?
+Hikari: See you tomorrow!!
+主人公: Y-Yeah,
+    take care on your way home!
+Hikari: Yeah!
+(...)
+(They are acting strange...
+ Both of them...
+ It's like they're putting up some kind of wall...)
+(What on earth happened?
+ Ugh... It's driving me crazy!!)
+(...For now,
+ I've got to go and report to the school...)
+(Okay, time to get psyched up and do my best!)
+Hikari: %e!
+    Good morning!
+Hikari: Good morning!
+主人公: Oh, morning, Hikari.
+Hikari: Today's finally the day.
+主人公: Yeah.
+Hikari: Oh,
+    it says "I'm nervous" all over your face.
+主人公: Well, sure.
+    I've been studying for this day. Hm?
+    Your face looks pretty stiff too, Hikari.
+Hikari: Huh!? Really?
+主人公: Yeah.
+Hikari: Aha, I guess you can't get
+    rid of the jitters that easily.
+    I took so many deep breaths, too...
+主人公: I wrote "person" on my palm
+    and swallowed it like a hundred times,
+    but my heart's still pounding.
+Hikari: Ahaha, a hundred?
+    You swallowed so many,
+    I bet you've got indigestion.
+主人公: Hahaha, could be.
+Hikari: Oh, let's go to the exam room, anyway.
+    Maybe we'll calm down once we're in our seats.
+主人公: Yeah.
+    No point standing around talking here.
+    Shall we go?
+Hikari: Yeah!
+(Okay, here we go...
+ Now, my seat is...)
+(Oh, here it is!)
+Hikari: Ah...
+主人公: Oh, Hikari.
+    You're this close to me?
+Hikari: Yeah!
+    I'm so glad...
+主人公: Huh, why?
+Hikari: Because I feel calm when I'm with you...
+主人公: Huh?
+Hikari: I've got a feeling I'll do really well!
+主人公: Yeah.
+    I'm glad I'm in the same room as you too, Hikari.
+Hikari: Really?
+主人公: Yeah...
+Hikari: Aha,
+    I'm really happy to hear you say that.
+    Okay! I'm going to do my best!
+主人公: Yeah.
+Hikari: %e.
+    We're both going to pass,
+    no matter whaaat.
+Hikari: We're both going to pass,
+    no matter whaaat.
+主人公: Yeah. In April I want us
+    to be going to this campus together.
+Hikari: Yeah!
+Proctor: Thank you for waiting.
+    I will now hand out the question sheets.
+Hikari: Oh, it's starting!
+    See you later!
+主人公: Yeah.
+(Okay, time to buckle down and do my best!)
+(...Hm?)
+(Huh...? What's Hikari doing?)
+(Is she... psyching herself up??)
+(Whoops,
+ this is no time to be wondering about that!)
+(Good, good, this is going well...
+ I'm getting the feeling I can manage this...)
+(I wonder if Hikari's doing okay...)
+(Oh, she's doing it again...)
+(What's she doing, Hikari...?)
+(Whew, finally done...
+ Now, the next subject is...
+ Huh? Hikari's gone.)
+(...Oh, over there!)
+主人公: Heeey, Hikari!
+Hikari: Oh, how is it? How are you doing?
+主人公: Yeah, I'm getting through it somehow.
+Hikari: Aha, me too.
+主人公: Hey, what were you doing before?
+Hikari: Huh?
+主人公: You were holding something in your hand...
+１A charm?
+２Cheating??
+３Emergency rations?
+Hikari: Yeah... it is.
+主人公: Really?
+    Does it work?
+Hikari: Yeah!
+    I've always carried this charm with me,
+    ever since I was little.
+Hikari: I feel like it's
+    always protecting me...
+主人公: Wow, it works that well?
+    What's it the god of?
+Hikari: Huh?
+    Um... well...
+主人公: Hm?
+Hikari: ...Courage... maybe?
+主人公: ???
+Hikari: Even when it seems hopeless,
+    I can do my best if I have this.
+    It gives me lots of courage...
+Hikari: So maybe it's the god of courage...
+    or something. Hehe...
+主人公: I see.
+    So is this charm the reason
+    you're who you are now?
+Hikari: Ahaha...
+    But you know, I'm sure it is.
+主人公: Hmm.
+Hikari: ...Thank you.
+主人公: Huh?
+    Why are you thanking me...?
+Hikari: Oh, that's because, um...
+    It's a secret!
+主人公: Haha, what's that about?
+Hikari: Never mind, never mind.
+    Come on, one last subject.
+    Let's do our best!
+主人公: Oh, right.
+Hikari: N-No, it's not!
+主人公: Ahaha, I'm kidding.
+Hikari: Geez!
+主人公: You'd never do a thing like that,
+    Hikari.
+Hikari: No.
+    If I do my best with my own strength and still fail,
+    then that's just how it is.
+Hikari: Besides, if I did my best,
+    I don't think I'd regret it.
+主人公: Yeah, you're right.
+    But then, what is that?
+Hikari: This is... a charm!
+主人公: Is that so?
+Hikari: Yeah!
+    It's a charm that works really, really well.
+主人公: I see...
+    Well,
+    I brought a charm with me today too.
+Hikari: Oh, you did?
+主人公: Yeah, a blessed charm,
+    with everybody's prayers for passing in it.
+Hikari: Aha, does everybody mean the whole school?
+主人公: Yeah, so I hear.
+Hikari: Huh?
+主人公: Oh, I mean, that's right,
+    everybody at school.
+Hikari: You're so nice.
+    Everyone's got their hands full,
+    and you're still worried about the others.
+主人公: N-No, I'm not.
+Hikari: Yes, you are.
+    I could never do that.
+主人公: Ahaha... ha...
+(I got it from Kasumi-sensei, though...
+ Now it's kind of hard to tell her that...)
+Hikari: Well, one last subject.
+    Let's do our best!
+主人公: Yeah, let's burn ourselves out.
+Hikari: Ahaha.
+Hikari: Aha, it's nothing like that.
+    This is a charm.
+主人公: A charm?
+Hikari: Yeah!
+    It's a precious charm I always carry with me.
+主人公: Really?
+    Does it work?
+Hikari: Yeah!
+    It works really well.
+    That's why I've always taken good care of it.
+主人公: Huh. But aren't you supposed
+    to get a new charm after a year?
+    How long have you had it?
+Hikari: Since I was little.
+    And there's no replacement for this charm.
+主人公: Is that so?
+Hikari: Yeah!
+    It's a charm that works for your whole life.
+主人公: Sounds like a real bargain.
+Hikari: Ahaha...
+    Oh, I should get back to my seat.
+主人公: Yeah.
+    It's the last one, so let's do our best.
+Hikari: Yeah!
+(The last one...
+ I've got to do my best...)
+(...)
+(...)
+Hikari: %e!
+    Good work!
+Hikari: Good work!
+主人公: Yeah, it's finally over.
+Hikari: Yeah!
+    All that's left is to wait for the results.
+主人公: Yeah.
+    Hm?
+    You look kind of refreshed, Hikari.
+Hikari: Aha,
+    I gave it my very best!
+    That's how I feel.
+Hikari: Thank you,
+    %e!
+Hikari: Thanks!
+主人公: Me?
+Hikari: Yeah!
+    Because you were there,
+    I could relax and take the exam.
+主人公: Hahaha...
+    So all I have to do is be there?
+Hikari: Huh? Oh, yeah...
+    that's right.
+    All you have to do is be by my side...
+主人公: Huh...?
+Hikari: Hehe, today I'm going to sleep and sleep!
+    Nothing to worry about,
+    just a good, deep sleep.
+主人公: Oh, you said it.
+    I bet I'll sleep like a log today too.
+Hikari: I'll eat till I'm full,
+    sleep all I want...
+    I'm going to be so happy.
+主人公: Haha...
+    You're so easy to please, Hikari.
+Hikari: But that's really how I feel!
+主人公: Hahaha...
+    Well, let's go home.
+    You want to be happy right away, right?
+Hikari: Yeah! You're right.
+(After that I went to school alone,
+ to thank Kasumi-san for the charm
+ and tell her how the exam went.)
+(When I got home, I was so relieved to be
+ free of exams that I slept like the dead...)

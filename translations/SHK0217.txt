@@ -1,0 +1,544 @@
+１●Save
+２●Keep playing
+(And then, the next day...)
+(All right! Today I've got a date with Hikari!)
+(She was down yesterday, which isn't like her.
+ I should cheer her up a bit...)
+(I guess Hikari's not here yet?)
+Hikari: %e!
+    Good morning!
+Hikari: Good morning!
+主人公: Oh, Hikari, morning!
+    I didn't think you'd be here already.
+Hikari: Aha,
+    you said yesterday you'd get here early,
+    so I left early too.
+主人公: Aw, and here I was going
+    to get here before you and wait.
+Hikari: Hehe,
+    I figured the sooner we met,
+    the more time we'd have for fun.
+主人公: I see.
+Hikari: Yeah!
+    But you really did come early.
+主人公: Well, I promised.
+Hikari: Aha, I'm sooo happy.
+    Thank you.
+主人公: It's nothing you need to thank me for...
+Hikari: But I really am happy.
+主人公: If it makes you that happy,
+    I should have come even earlier.
+Hikari: Aha, this is plenty.
+主人公: You think so?
+Hikari: Yeah!
+主人公: Okay, since we're here early,
+    shall we get started?
+Hikari: Yeah!
+    I'm going to have all the fun I can!
+主人公: Ahaha,
+    come on, let's go in.
+Hikari: Yeah!
+Hikari: Oh...
+主人公: Hm?
+Hikari: Um, I'll go and...
+    rent your shoes for you.
+主人公: Huh? No, I can get my own.
+    Actually, while I'm at it,
+    I'll rent yours for you, Hikari.
+Hikari: Oh, but... um, see,
+    today's our own bowling tournament.
+    You take your time and pick a ball, okay?
+主人公: What about you?
+Hikari: I'm good at bowling, you know.
+    So I have to give you a handicap.
+主人公: Hahaha, is that so?
+    I can't wait to play you.
+Hikari: Y-Yeah.
+主人公: But I'd feel bad making you do that.
+    Let's go and rent them together.
+Hikari: Oh... Okay...
+    Yeah, I guess that's the best way...
+主人公: What's wrong?
+Hikari: Oh, nothing.
+    Well, let's go rent them!
+主人公: O-Okay.
+(Okay, we've got our shoes.
+ All set!)
+Hikari: Okaaay!
+    This is a serious match.
+主人公: Bring it on!
+    Hey, want to bet something?
+Hikari: Yeah, sure.
+    What'll it be?
+主人公: Let's see.
+    Well, if I win...
+１You buy me a juice
+２You have a meal with me
+３I'll take your heart, Hikari
+Hikari: Yeah, sure.
+    Then let the game begin,
+    with an orange juice at stake!
+主人公: Right!
+主人公: Whew...
+    You're good, Hikari.
+Hikari: Aha, no I'm not.
+    But I got really into it.
+    You were trying so hard.
+主人公: Ahaha,
+    but I still lost.
+Hikari: I just won by luck.
+主人公: Sigh, but it's frustrating.
+    I'm not satisfied yet...
+Hikari: Then let's play one more game!
+主人公: Huh?
+Hikari: Okay?
+主人公: Hmmm...
+１Play again
+２Call it a day
+主人公: Okay,
+    then keep me company for just one more game.
+Hikari: Yeah!
+主人公: Okay, if I lose this time,
+    it's two juices.
+Hikari: Ahaha,
+    I can't drink that much.
+主人公: No?
+    How about I buy you one
+    today and one tomorrow?
+Hikari: You don't have to do all that.
+主人公: But I can't get fired up
+    without something at stake.
+Hikari: Really?
+    Then let's forget the last
+    one and have a rematch.
+主人公: Huh? Are you sure?
+Hikari: Yeah!
+主人公: Okay,
+    then I'll turn over a new leaf and take you on.
+Hikari: Okaaay,
+    I'll do my best too!
+主人公: Sigh... So it was no good after all...
+Hikari: Want to go one more time?
+    I don't mind at all.
+主人公: Nah...
+    I've done nothing but sit at my desk lately,
+    so honestly, I'm worn out.
+Hikari: You are?
+主人公: Yeah.
+    So just let me buy
+    you that juice.
+Hikari: Huh!?
+主人公: I mean, I lost the bet, right?
+Hikari: Ahaha,
+    don't worry about that.
+主人公: But...
+Hikari: It's fine!
+    If anything,
+    I feel like I should be treating you.
+主人公: Huh? Why?
+Hikari: You're so busy,
+    and you still came.
+    That's more than enough for me.
+主人公: Is it?
+Hikari: Yeah!
+    That alone fills my tummy right up!
+主人公: Ahaha,
+    don't you mean it fills your heart?
+Hikari: Aha, I guess you're right.
+主人公: But are you
+    really not hungry?
+Hikari: Huh?
+主人公: Do you want to go get something to eat?
+    If you've got time, I mean.
+Hikari: Yeah!
+    I've got time.
+    That kind of tummy is completely empty.
+主人公: Hahaha, you're too much.
+    So, shall we eat and then head home?
+Hikari: Yeah!
+主人公: Yes!
+    A landslide victory!!
+Hikari: That was amazing!
+    You were so good,
+    I got even more into it.
+主人公: Hahaha, well,
+    some of it was close to a fluke.
+Hikari: No it wasn't.
+    That was all skill.
+主人公: You think so?
+Hikari: Yeah!
+    You throw so hard,
+    even the way the pins go down is exciting.
+Hikari: It was fun just
+    watching you play.
+主人公: Ahaha...
+Hikari: Well, I'll go buy your juice.
+主人公: Huh?
+Hikari: Remember?
+    We promised the loser
+    would buy the winner a juice.
+主人公: Ahaha, don't worry about it.
+Hikari: No way.
+    A promise is a promise.
+    Wait here a minute, okay?
+(Hikari's so conscientious...)
+(Well,
+ since she's offering to treat me,
+ I might as well let her.)
+(...)
+(...)
+(...Hikari's taking a while...)
+Hikari: %e.
+Hikari: Ah!!
+主人公: Oh, Hikari.
+    Did something happen?
+    ...Huh? Where's the juice?
+Hikari: I'm sorry.
+    I didn't have any change,
+    so I tried to break a bill, but...
+Hikari: the change machine was broken too...
+    I went to the front desk,
+    but they wouldn't change it for me...
+主人公: Oh, really?
+    It's okay, never mind.
+Hikari: Okay... Sorry.
+主人公: Hahaha, don't let it bother you.
+    It's only a juice.
+Hikari: Hey, do you still have some time?
+主人公: Hm?
+Hikari: Let's go get something to eat.
+主人公: Huh?
+Hikari: I'll pay for your juice there, okay?
+主人公: You don't have to go that far...
+Hikari: Aren't you hungry?
+主人公: Oh, that I am.
+Hikari: Then let's go!
+主人公: All right.
+    I'll let you buy me a juice there,
+    then.
+Hikari: Yeah!
+Hikari: Huh?
+    That's all you want?
+主人公: Yeah.
+    If I win, I get a little of a student's
+    precious study time.
+Hikari: Aha,
+    so we're betting time.
+主人公: Right.
+    When we're done with the game,
+    let's get a meal together.
+Hikari: Yeah, sure.
+    Then you'll just have to win.
+主人公: Hahaha,
+    but no going easy on me.
+Hikari: Of course not.
+    There's no point in doing anything
+    unless you give it your all.
+主人公: Okay, then it's on!
+Hikari: Yeah!
+Hikari: Aha, I lost.
+主人公: Did you go easy on me?
+Hikari: I didn't.
+    I was too busy throwing the ball.
+主人公: Hahaha, okay.
+    Then I guess I won on skill?
+Hikari: Yeah!
+    You were concentrating so hard.
+主人公: Haha...
+    With all the studying,
+    I'm sort of getting the knack of how to concentrate.
+Hikari: Really?
+    But it's tough to keep it up for long,
+    isn't it?
+主人公: Yeah, once your focus breaks,
+    you're suddenly exhausted.
+Hikari: Even now?
+主人公: Huh?
+Hikari: Are you worn out now?
+主人公: Ahaha, not at all.
+    Right now I feel great!
+    I'm glad we came bowling today.
+Hikari: Really?
+主人公: Yeah.
+Hikari: I see... I'm glad.
+主人公: Okay, you lost,
+    so you'll have to have a meal with me.
+Hikari: Yeah!
+    I'd love to go.
+主人公: If it makes you that happy,
+    there wasn't much point in betting...
+Hikari: Aha, never mind, never mind!
+    Come on, let's go.
+主人公: Yeah, okay.
+主人公: Ugh...
+    I'm totally off my game...
+Hikari: That was close.
+主人公: Hmm...
+    You're good at bowling, Hikari.
+    Your form is so nice.
+Hikari: Huh? You think so?
+主人公: Yeah.
+    And the way you throw is just like you.
+Hikari: What do you mean, just like me?
+主人公: Honest and straight ahead,
+    no tricks.
+Hikari: Ahaha,
+    it kind of sounds like you're calling me simple.
+主人公: Oh, you noticed.
+Hikari: Oh, that's meeean!
+    Yours were exactly the same!
+主人公: Hahaha...
+    Oh, by the way,
+    what did I have to do if you won?
+Hikari: Huh?
+主人公: For the bet.
+Hikari: Oh, never mind that.
+    I hadn't decided on anything.
+主人公: Hmm...
+    But we had a serious match and all.
+    Isn't there something?
+Hikari: Ummm...
+    Okay, then you have to have a meal with me!
+主人公: Huh?
+Hikari: Can't I?
+主人公: But that's the same as mine.
+Hikari: Yeah!
+    Because I wanted to go
+    and eat with you, too.
+主人公: You did?
+Hikari: So let's go together.
+主人公: Okay, shall we?
+Hikari: Yeah!
+Hikari: Huh!?
+主人公: Ahaha, I'm kidding.
+Hikari: Oh, o-okay...
+    You're kidding, ahaha...
+主人公: But come on,
+    you didn't have to yell like that.
+    I'm kind of hurt.
+Hikari: Huh? Oh, no!
+    You said it so suddenly,
+    I was just a little surprised, that's all.
+Hikari: Besides...
+    that wouldn't even be a bet...
+主人公: Huh?
+Hikari: Hehe, nothing!
+主人公: ???
+    But what should we bet, then...?
+Hikari: Oh, how about cake!?
+主人公: Huh?
+Hikari: The day after tomorrow,
+    we're baking cakes in home ec. So I'll give you mine.
+主人公: Really?
+Hikari: Yeah!
+    I'm actually pretty good at baking cakes,
+    you know.
+主人公: Okay,
+    then let's play for a cake
+    made with Hikari's love.
+Hikari: Ahaha...
+主人公: So, shall we begin?
+Hikari: Yeah!
+主人公: Yes!
+Hikari: Aha, I lost.
+主人公: I can't wait for the day after tomorrow.
+Hikari: Huh?
+主人公: I get a cake you baked yourself,
+    right?
+Hikari: Yeah!
+    I'll put my heart into it and make
+    you a really yummy one.
+主人公: Okay.
+    I'm looking forward to it.
+Hikari: Ahaha, then I'd better start
+    planning my cake right away.
+主人公: Just don't get
+    so into the cake that you
+    mess up tomorrow's exam.
+Hikari: Yeah!
+    I got my energy back today,
+    so I think I can do my best tomorrow.
+主人公: Good.
+Hikari: Thank you.
+    It's all because of you.
+主人公: Haha, I should be thanking you.
+    I got to take a nice break too.
+Hikari: I'm so glad.
+    Hey, are you hungry?
+主人公: Huh?
+Hikari: Let's get something to eat before we go home.
+主人公: Good idea.
+    After all that exercise,
+    a meal should taste great.
+Hikari: Then it's settled!
+主人公: Yeah.
+主人公: Sigh...
+Hikari: D-Don't be so down about it.
+    I only won by luck,
+    you know?
+主人公: I know...
+    I was just looking forward to it. Your cake...
+Hikari: Huh?
+主人公: Sigh...
+Hikari: Aha,
+    I'll still make it for you!
+主人公: Huh?
+Hikari: Even without the match,
+    I was always going
+    to give it to you.
+主人公: Really?
+Hikari: Yeah!
+    It's more fun to bake when
+    there's somebody to eat it...
+主人公: I see...
+    So I get to eat your cake
+    the day after tomorrow.
+Hikari: I'll make it really yummy,
+    so look forward to it!
+主人公: Yeah, I will.
+    Oh...
+Hikari: What is it?
+主人公: Talking about
+    cake made me hungry.
+    Want to go somewhere to eat now?
+Hikari: Aha, to tell the truth,
+    I was getting hungry too.
+主人公: Really?
+    Then let's eat together and head home.
+Hikari: Yeah!
+(And after that, we talked about old
+ times and enjoyed our meal together...)
+(But I think Hikari...
+ looked just a little bit sad...)
+(...)
+(......)
+(...)
+主人公: Whew... I'm stuffed...
+Hikari: That was yummy!
+主人公: Yeah.
+    You've always looked like you
+    enjoy whatever you eat, Hikari.
+Hikari: Huh? Do I?
+主人公: Yeah.
+    It feels good just watching you.
+    And you never leave a bite.
+Hikari: Aha, well,
+    it really was yummy.
+Hikari: Besides, somebody went to the trouble
+    of making it. I can't leave any.
+主人公: I bet whoever
+    made it would be really
+    happy to hear you say that.
+Hikari: You think so?
+主人公: Yeah.
+    I ought to follow your example.
+Hikari: Ahaha,
+    but you never used to leave any either.
+主人公: Hm?
+Hikari: Once when we ate out with your family,
+    you were full,
+    but you kept going and ate it all.
+主人公: Did I?
+Hikari: Yeah.
+    That was when it started.
+    When I began eating everything on my plate.
+主人公: ???
+Hikari: Remember? We both ordered the kids' lunch,
+    but you said the hamburger
+    steak your dad got was better...
+Hikari: So he swapped with you,
+    but you got full right away...
+主人公: Oh, right.
+    But Dad said I couldn't leave any.
+Hikari: Yeah.
+主人公: Ahaha... You remember the weirdest things.
+Hikari: Because they're memories of you.
+主人公: Huh?
+Hikari: Oh, nothing.
+主人公: ???
+    But you helped me eat it too, didn't you?
+主人公: You were full yourself,
+    but you ate the carrots
+    and stuff on the side for me.
+Hikari: Well, you were crying while you ate.
+    I thought I had to save you.
+主人公: So then we both ate it, crying...
+Hikari: Yeah!
+    By the end I couldn't even tell
+    what it tasted like anymore.
+主人公: Right, right.
+    We were so busy just stuffing it in,
+    we couldn't enjoy the taste...
+Hikari: Ahaha...
+主人公: Dad was really strict that time.
+Hikari: He was.
+    But we both understood what
+    your father was trying to say.
+主人公: Yeah.
+Hikari: Aha, that takes me back.
+(Hikari's got such a good memory...
+ I'd forgotten all about that.)
+主人公: Shall we get going?
+Hikari: Yeah, okay.
+    The exam's tomorrow, after all.
+主人公: Yeah.
+    I'll walk you home.
+Hikari: Oh,
+    you don't have to.
+    You already came bowling with me...
+主人公: I want to.
+Hikari: Huh!?
+主人公: I'll walk you home.
+Hikari: ...Okay!
+Hikari: Thank you for today!
+    I had so much fun.
+主人公: Yeah, me too.
+    Are you a little less nervous?
+Hikari: Huh?
+主人公: Oh, you know,
+    you were crying yesterday...
+Hikari: Oh... Yeah!
+    I'm all better now.
+主人公: Good.
+    I'm glad to hear it.
+Hikari: Sorry I made
+    you worry.
+主人公: It's fine.
+    What are childhood friends for?
+Hikari: ...Childhood friends?
+主人公: Hm?
+Hikari: Do childhood friends stay childhood friends,
+    no matter how much time goes by...?
+主人公: Well,
+    you can't change the past.
+    Oh, do you not like being my childhood friend?
+Hikari: N-No, it's not that!
+    It's just...
+主人公: What?
+Hikari: It'll be like this... from now on, too.
+主人公: ???
+Hikari: Aha,
+    I'm saying weird things again.
+    Geez, what am I like...
+主人公: Hikari...?
+Hikari: Okay!
+    Focus on the exam, focus!
+主人公: Huh???
+Hikari: Let's both do our best tomorrow!
+主人公: Y-Yeah.
+    Well, I'm heading home.
+Hikari: Yeah!
+    Thank you, really!
+主人公: Yeah.
+    See you.
+Hikari: Bye-bye!
+(Hikari... I guess she's still a bit shaky?
+ We're childhood friends...
+ You can't change that...)
+(Does she really not like
+ being my childhood friend...?)
+(Well, never mind.
+ I've got to get home and study.)
+(So ended our day of rest before the exam...)
+(That was a fun day...)
+(I did wonder a little about how Hikari was acting...)

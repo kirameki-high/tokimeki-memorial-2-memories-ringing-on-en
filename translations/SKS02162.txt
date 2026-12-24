@@ -1,0 +1,630 @@
+(Yeah, the first thing is to act.)
+(Oh...)
+主人公: ...Um, Kasumi-san...
+Kasumi: ...
+主人公: ...Kasumi-san?
+Kasumi: Huh... Oh.
+主人公: What's wrong? You were in a daze.
+(Aah, that's not what I meant to say,
+ what's wrong!!)
+Kasumi: ...Sorry, I was just thinking about something.
+主人公: Oh, I'm sorry too, for bothering you...
+Kasumi: No, it's all right.
+    ...So, what is it?
+    Did you need something?
+主人公: N-No, um... I was thinking of heading home,
+    so I came to get my bag...
+Kasumi: Oh, I see...
+主人公: Y-Yeah...
+    Th-That's sure a beautiful sunset, isn't it...
+(Oh, I said no small talk, right?!
+ I'm supposed to cheer her up?!)
+Kasumi: Yes, it really is.
+    I was lost in it...
+主人公: ...
+(C-Come on, can't I say something,
+ I don't know, a bit more thoughtful?)
+Kasumi: Hm?
+    ...What's wrong?
+主人公: N-No, um...
+Kasumi: ...Hm?
+１Want to go out somewhere tomorrow?
+２Don't let what happened bother you
+３I, um, I don't know what to say, but...
+Kasumi: Oh, tomorrow? ...I don't mind,
+    but isn't your exam the day after?
+    We can go out all you like when it's over.
+主人公: Yeah, but there's no use struggling now,
+    so I thought, for a change of pace...
+Kasumi: ...I see, a change of pace.
+主人公: Y-Yeah...
+Kasumi: ...All right.
+主人公: Really?
+    Thank you.
+Kasumi: Hehe... I'm the one who should thank you.
+主人公: Huh, why?
+Kasumi: ...You're worried about me, aren't you?
+主人公: Huh, it's not... like that.
+Kasumi: ...Hehe... It's okay, I know.
+    You've always been like that... You're so kind.
+主人公: Huh, I told you, it's not...
+Kasumi: All right.
+    I'll keep you company for your change of pace,
+    so be grateful. ...Is that better?
+主人公: Yeah.
+Kasumi: Hehehe...
+    But only for a little while, okay?
+主人公: Yeah, I know.
+Kasumi: ...Oh, but maybe...
+主人公: Huh, what is it?
+Kasumi: ...No, it's nothing.
+    It'll be all right, probably...
+主人公: Huh?
+Kasumi: Oh, really, it's nothing.
+    ...So, where shall we go?
+Kasumi: ...Huh, what do you mean, before?
+主人公: N-No, I mean... um... Minazuki-san...
+Kasumi: Oh, you mean Minazuki-san?
+主人公: Y-Yeah...
+Kasumi: If it's that... I'm not bothered at all.
+主人公: Huh, you're not?
+    But then, why...
+Kasumi: Oh, just now?
+    I was just thinking, that's all.
+主人公: Thinking?
+Kasumi: Yes.
+    The exam's the day after tomorrow, right?
+    I was hoping it goes well for everyone.
+主人公: O-Oh, is that it?
+Kasumi: Yes.
+主人公: I see...
+    But is that really all?
+Kasumi: That's all...
+主人公: If you say so...
+Kasumi: Thank you for worrying about me.
+    ...But there's nothing you can do about this.
+主人公: Huh?
+Kasumi: Oh, it's nothing.
+    Anyway, come on,
+    hurry home and study.
+主人公: Oh, okay.
+Kasumi: I'll stay here and think a little longer.
+    Goodbye.
+主人公: Yeah.
+(I wasn't satisfied with that,
+ but I just went home...)
+(Now I kind of regret it...
+ I should've handled that a bit differently...)
+(That's about it for my last
+ memories of high school...)
+(And so I came to my graduation...)
+(And heard the ringing of the legendary bell...)
+(I still saw Kasumi-san after that,
+ of course, but she never told me much...)
+(But on the other hand...)
+(There was that other thing that happened...)
+(After that day she was acting strange,
+ I went to see her again...)
+(Okay, I'll go and see Yae-san.)
+(I'll try her classroom first...)
+(...)
+(...Not here.)
+(Maybe she's gone home already...)
+???: What are you doing?
+主人公: Oh, Takumi...
+    Oh, I was just seeing if Yae-san was around.
+Takumi: Yae-san?
+    ...Oh, I see.
+主人公: What's with that creepy way you said that?
+Takumi: No, nothing...
+    It's just...
+主人公: Just what?
+Takumi: I just thought, so you want that one, too...
+主人公: That one?
+    ...What do you mean?
+Takumi: No, just talking to myself. But you want
+    your complicated life even more complicated, huh?
+主人公: What do you mean?
+Takumi: If you got it, you wouldn't be you.
+    Well, I like your spirit, so I'll tell you...
+    Yae-san went up to the roof.
+主人公: Oh, yeah?
+    Thanks.
+Takumi: No need for thanks.
+    I'm just enjoying watching how it turns out.
+主人公: Huh?
+Takumi: It's nothing.
+    Never mind, just hurry up and go.
+主人公: O-Okay, got it.
+Takumi: ...Don't blame me for what happens.
+(What did he mean by that?)
+(Oh, well, for now I'll hurry up to the roof!!)
+(I wonder if Yae-san's here...)
+???: ...%e.
+???: Oh.
+主人公: Oh, Yae-san.
+    So you really were here.
+Kaori: Oh, were you looking for me?
+主人公: I wasn't exactly looking,
+    but you weren't in your classroom,
+    and Takumi said you might be up here.
+Kaori: I-I see. ...So, what is it?
+    Did you want me for something?
+主人公: Not exactly, but if you like, I thought
+    we could stop off somewhere on the way home.
+Kaori: Oh, now?
+主人公: Yeah, are you busy?
+Kaori: No. But...
+    what should I do...?
+主人公: Oh, if you don't feel like it...
+Kaori: Oh, it's not that...
+    Yes, okay, let's go.
+主人公: Huh, really?
+    Then where shall we go?
+Kaori: Anywhere's fine...
+    ...Well, then.
+主人公: You like it here, don't you, Yae-san?
+Kaori: Yes, it calms me down...
+    But is this the first time we've come after school?
+主人公: Now that you mention it, maybe it is.
+    We've been here lots of times on days off, though.
+Kaori: Yes, we've come here so many times...
+主人公: By the way...
+Kaori: Oh, what?
+主人公: What were you doing on the roof just now?
+Kaori: Oh... That's...
+主人公: Oh, I know!!
+Kaori: Wh-What?
+１You were thinking about me
+２You were musing about graduation
+３You were hungry and eating something
+Kaori: Yes, that's sort of it...
+    You see, when you came, my heart skipped...
+主人公: Huh?!
+    Why?
+Kaori: Oh?!
+    ...Wh-Why...?
+主人公: Oh, sorry, sorry.
+    I was only joking...
+Kaori: How did you know...?
+主人公: Huh?!
+    I-It was true?
+Kaori: ...
+主人公: Wh-What were you thinking about me?
+Kaori: That's...
+    ...Can't you tell?
+主人公: Huh?
+    Me?
+Kaori: Yes...
+１Maybe that you... like me?
+２Sorry, I have no idea at all...
+Kaori: Oh?!
+    ...I-I'm sorry!
+    I'm going home.
+主人公: Oh, Yae-san, I was only joking!!
+Kaori: G-Goodbye!!
+(Aaah, she's gone...)
+(I said something really stupid...)
+(Oh, well, I'll go home...)
+(...)
+(After that, nothing much happened,
+ and the days went by peacefully...)
+(On graduation day, I heard the legendary bell ringing...)
+(All alone and lonely...)
+Kaori: I see... So you can't tell...
+主人公: Sorry...
+    When I said you were thinking about me,
+    I was only joking... So... what was it?
+Kaori: ...Of course I wasn't.
+主人公: S-Sorry...
+Kaori: Hehehe...
+主人公: Wh-What's wrong?
+Kaori: I was just thinking, you were always
+    saying things like that and making me angry.
+主人公: Was I?
+Kaori: Yes.
+    But really, I wasn't angry.
+主人公: Huh, what do you mean?
+Kaori: I just didn't know how to react.
+    Partway through,
+    I realized that you weren't a bad person, but...
+主人公: I see...
+Kaori: Just now...
+主人公: Huh?
+Kaori: What I was thinking about just now...
+主人公: Yeah, what?
+Kaori: ...I was remembering
+    the first time we met...
+主人公: The first time we met?
+    ...Oh, I see!!
+    The first time I met you was on the roof!!
+Kaori: ...Yes, it was.
+    That was when you
+    started talking to me.
+主人公: Now that you mention it, yeah, it was...
+Kaori: ...I'm... grateful to you.
+主人公: Huh?!
+    For what?
+Kaori: Th-That's...
+主人公: ???
+Kaori: ...I can't say it yet...
+主人公: Huh?
+Kaori: Oh, I'm sorry.
+    ...It's nothing.
+主人公: I see...
+Kaori: ...
+(She really has been acting strange lately...
+ ...I wonder what's wrong?)
+Kaori: Oh, sorry...
+    O-Oh, I know.
+主人公: What's wrong?
+Kaori: Would you like to go out on our next day off?
+主人公: Huh, our next day off?
+Kaori: Y-Yes...
+主人公: Yeah, sure.
+    But where shall we go?
+Kaori: Anywhere's fine...
+主人公: Then...
+１Let's go to the bowling alley
+２Want to go and see a movie?
+Kaori: Yes, okay.
+主人公: Great.
+    Then let's meet there on the day.
+Kaori: Yes, okay.
+主人公: Okay, let's go.
+(And so, we promised to go on a date,
+ and said goodbye for the day...)
+(Okay, I'll go and see Ichimonji-san...)
+主人公: Ichimonji-san?
+    ...She's not here.
+???: What are you doing?
+主人公: Oh, Takumi...
+    Oh, I was just seeing if Ichimonji-san was around.
+Takumi: Ichimonji-san?
+    ...Oh, I see.
+主人公: What's with that creepy way you said that?
+Takumi: No, nothing...
+    It's just...
+主人公: Just what?
+Takumi: I just thought, so you want that one, too...
+主人公: That one?
+    ...What do you mean?
+Takumi: No, just talking to myself. But you want
+    your complicated life even more complicated, huh?
+主人公: What do you mean?
+Takumi: If you got it,
+    you wouldn't be you.
+    Well, I like your spirit, so I'll tell you...
+主人公: Hey, don't drag it out, just tell me!!
+Takumi: Now, now, don't get worked up.
+    Ichimonji-san was headed for the entrance.
+    If you hurry, you might catch her.
+主人公: Oh, yeah?
+    Thanks.
+Takumi: No need for thanks.
+    I'm just enjoying watching how it turns out.
+主人公: Huh?
+Takumi: It's nothing.
+    Never mind, just hurry up and go.
+主人公: O-Okay, got it.
+Takumi: ...Don't blame me for what happens.
+(What a creepy way to put it...)
+(Well, never mind that now.)
+主人公: Ichimonji-san!!
+Akane: Oh... It's you.
+主人公: Were you okay after that?
+Akane: Huh, after what?
+主人公: You know, with your brother.
+    You were arguing, right?
+Akane: Oh, that...
+    Nothing's changed,
+    it's still the same...
+主人公: I see.
+    But why on earth...
+Akane: ...Sorry.
+    I've got work today.
+    I'm in a hurry.
+主人公: Oh, okay.
+    Then let's go part of the way together...
+Akane: Sorry.
+    Could you just leave me alone?
+主人公: Huh?
+    ...Yeah, okay.
+Akane: See you.
+    Bye-bye.
+(What's wrong with her? It's rare to see her so down...)
+(Is it about her brother?)
+(Or did I do something to make her hate me?)
+(Back then,
+ I had no idea what was going on...)
+(And then, that night...)
+(Huh, who could it be at this hour?)
+主人公: Cominggg!
+主人公: Who is it...? Wait, geh?!
+主人公: Head Ban...
+    I mean, Ichimonji-san's brother?!
+Head Bancho: ...Is Akane here?
+主人公: Huh, Ichimonji-san?
+    N-No...
+Head Bancho: ...Truly? Hiding her will go badly for you.
+主人公: It's true. I met her at school today,
+    and she said she was going to work.
+    I haven't seen her since...
+Head Bancho: Look into my eyes.
+主人公: Huh?!
+Head Bancho: Shut up and look
+    into my eyes!!
+主人公: Y-Yes, sir!!
+(Staaare...)
+(...Wh-What is this?)
+Head Bancho: ...It seems you're not lying.
+主人公: That's right.
+Head Bancho: ...Forgive me for coming at night.
+主人公: Oh, please wait a second!!
+Head Bancho: Hm?
+    What?
+主人公: What on earth happened?
+Head Bancho: ...Nothing... happened.
+主人公: But...
+Head Bancho: It's... none of your business.
+主人公: I see...
+Head Bancho: By the way...
+主人公: Yes?
+Head Bancho: Did Akane say anything uncalled for?
+主人公: Uncalled for?
+    Like what?
+Head Bancho: N-No...
+    If you don't know, never mind. Farewell.
+主人公: ...
+Head Bancho: Men, split up and find her!!
+Four Kings: Yessir!!
+(What on earth's going on?)
+(Maybe I'll go and look for her too...)
+(But even if I look for her, I've got no idea where...)
+(!!!!)
+(Yes, I do!!
+ I bet she's there!!)
+(Anyway, I'll go and see!!)
+(I wonder where she is...)
+???: Oh?!
+主人公: Ichimonji-san!!
+Akane: How'd you know I was here?
+主人公: Your brother came to me looking for you.
+Akane: Huh, he did?
+主人公: Yeah, so I thought,
+    he's probably looked all over already,
+    and then I thought, maybe you were here...
+Akane: I see...
+主人公: Come on, it's late. Let's go home, okay?
+Akane: Yeah,
+    I was just thinking of going home too...
+主人公: Yeah.
+    I'll walk you there.
+Akane: Oh, that's okay.
+    If my brother and the others saw us,
+    they'd make a fuss. They'd get the wrong idea.
+主人公: Oh, yeah, I guess they would...
+Akane: But I'm surprised you remembered.
+    My secret place...
+主人公: Yeah. That time... I'll never forget
+    the school festival the year before last.
+Akane: Yeah, me neither.
+主人公: A lot happened, huh...
+Akane: Yeah.
+    You really helped me out so much.
+主人公: Did I?
+Akane: Yeah...
+Akane: It really is a good memory...
+主人公: Yeah, for me too...
+Akane: There were a lot of hard times,
+    but I'm really glad I went to Hibikino.
+主人公: You're lucky you can feel that way.
+Akane: Yeah, I really am a lucky girl.
+    ...I got to meet you, too...
+(I think it's probably here...)
+???: Oh?!
+主人公: Ichimonji-san!!
+Akane: How'd you know I was here?
+主人公: Your brother came to me looking for you.
+Akane: Huh, he did?
+主人公: Yeah, so I thought,
+    he's probably looked all over already,
+    and then I thought, maybe you were here...
+Akane: I see...
+主人公: Come on, it's late. Let's go home, okay?
+Akane: Yeah,
+    I was just thinking of going home too...
+主人公: Yeah.
+    I'll walk you there.
+Akane: Oh, that's okay.
+    If my brother and the others saw us,
+    they'd make a fuss. They'd get the wrong idea.
+主人公: Oh, yeah, I guess they would...
+Akane: But I'm really surprised you knew I'd be here.
+主人公: Huh? Oh, yeah,
+    it just popped into my head and I ran here,
+    but I wonder why?
+Akane: You know, this is where we used to play
+    house together, when we were little...
+主人公: Oh, now that you mention it...
+    Maybe that was in the back of my mind?
+    Anyway, this was the place I thought of...
+Akane: Maybe we're connected?
+主人公: Huh?!
+Akane: Oh, no, it's nothing.
+主人公: ...
+Akane: Sitting in the night breeze and thinking
+    by myself cleared my head a bit.
+    ...Come on, let's go.
+主人公: Okay.
+???: Sis...
+    So this is where you were.
+Akane: Oh, Mae... I mean, Part-Time Bancho.
+Part-Time Bancho: So you two were together after all.
+主人公: N-No, this is...
+Akane: Th-That's right,
+    he came looking for me, so...
+Part-Time Bancho: I got ya.
+    We'll keep it from the Head Bancho.
+    Rest easy.
+Akane: Thank you.
+Part-Time Bancho: And about that thing,
+    we're puttin' in a word for ya too, so don't you worry.
+Akane: Huh?! ...Y-Yeah...
+    Thank you.
+主人公: That thing?
+Akane: I-It's nothing!!
+主人公: Really?
+Part-Time Bancho: Be seein' ya, Sis.
+Akane: Yeah, well, I'll leave you here.
+    Bye-bye.
+主人公: Yeah, good night.
+Part-Time Bancho: Oh, by the way, you.
+主人公: Y-Yes, what is it?
+Part-Time Bancho: You're ready for this, right?
+主人公: R-Ready?!
+    ...Ready for what?
+Part-Time Bancho: Guess ya wouldn't know...
+    Well, anyway, you made it this far,
+    so you'll be juuust fine...
+主人公: ???
+Part-Time Bancho: Oh,
+    just talkin' to myself. Anyway...
+主人公: ???
+Part-Time Bancho: Be countin' on you from now on.
+    ...Kid.
+主人公: Huh?!
+(Th-That reminded me of somebody just now...)
+(But what on earth is he counting on me for?)
+(The day after all that...)
+???: %e.
+Akane: Oh...
+主人公: Oh, Ichimonji-san...
+    Were you okay after that yesterday?
+Akane: Yeah.
+    My brother didn't say much, either.
+    Anyway...
+主人公: Hm?
+Akane: It's not so much to thank you
+    for yesterday as to bother you some more,
+    but want to go somewhere on our day off?
+主人公: Huh, our next day off?
+Akane: Yeah, how about it?
+１I'd love to
+２No, I'll pass
+Akane: Really? Great!
+    I've got work from the evening,
+    so let's hang out until then.
+主人公: Yeah, sure.
+Akane: Okay, that's settled.
+    Bye-byeee!
+(Well, that's how I ended up going
+ on a date with Ichimonji-san...)
+(And on the day...)
+Akane: I see, it's a bad time, huh?
+    Oh, well...
+主人公: Sorry...
+Akane: No, it's fine, it's fine.
+    Don't worry about it.
+    See you...
+(Maybe that was mean of me...)
+(Well, it can't be helped...)
+(Now that I think about it, I graduated without
+ ever really talking to Ichimonji-san again...)
+Kasumi: What's wrong, you're mumbling.
+    I can't tell what you're saying.
+主人公: Huh? Oh...
+    I, um, I mean... I-I...
+Kasumi: Hehe... Sorry, I know.
+    ...You're worried about me, aren't you?
+主人公: Huh?
+    ...Y-Yeah.
+Kasumi: Thank you.
+    But it's all right, you don't need to worry.
+主人公: Huh, but...
+    It's my fault in the first place, so...
+Kasumi: Your fault...
+    So that's how you see it...
+主人公: Huh, well, isn't it?
+    I was going to be late, and...
+Kasumi: Oh, that. ...I see.
+    Yes, of course.
+主人公: Huh?
+    Is there something else?
+Kasumi: No. There's nothing...
+    There really is nothing.
+主人公: ???
+Kasumi: You wouldn't understand, would you?
+主人公: Hey, if there's something, tell me.
+    If it's anything I can do...
+Kasumi: Oh, sorry.
+    It really is nothing.
+    Or rather, it's nothing to do with you.
+主人公: Nothing to do with me?
+    ...It's kind of sad when you put it like that.
+Kasumi: Oh, sorry.
+    ...How should I put it...?
+１If it's hard to say, you don't have to
+２I can't go home until you explain
+Kasumi: ...Yes, I'm sorry.
+    You're the one person
+    that I just can't explain this to...
+主人公: I see...
+    I guess it can't be helped...
+    You've always been like that...
+Kasumi: Huh, always?
+主人公: Yeah... You'd look sad sometimes,
+    Kasumi-san, and when I asked,
+    you'd only say it was nothing... At times like that, I...
+Kasumi: At times like that?
+主人公: I'd think, someday,
+    when I'm big, I bet she'll tell me...
+    So I've got to hurry up and grow...
+Kasumi: %e...
+主人公: I thought I'd gotten big enough by now.
+    I must be older than you were back then...
+    But I guess it's still no good...
+Kasumi: No... It isn't that.
+    You're plenty grown-up already.
+    The problem is me, so...
+主人公: ...Then tell me.
+Kasumi: I'm sorry...
+    I just don't think I can explain this one properly.
+    Anyway, the problem is me...
+主人公: But then, why is Minazuki-san...
+Kasumi: I think she understands everything.
+    She sees right through it all...
+主人公: Sees through it?
+Kasumi: Yes, everything...
+    Girls really are more grown-up, after all...
+主人公: ...So I am a kid, after all.
+Kasumi: Oh, sorry, sorry.
+    That's not what I meant...
+    How should I put it...?
+主人公: ???
+Kasumi: From a certain age, boys and girls
+    start growing up in totally different ways.
+    It isn't a matter of who's more adult.
+主人公: I don't really get it...
+Kasumi: Yes, that's quite normal.
+    So don't worry about it.
+主人公: Even if you say that...
+Kasumi: Of course, you can't help worrying about it.
+    ...If only it weren't for the exam,
+    I'd take you out somewhere tomorrow...
+主人公: Let's do that.
+Kasumi: Huh, but the exam...
+主人公: It won't make any difference if I struggle
+    now. ...And I can't concentrate on studying,
+    feeling like this...
+Kasumi: I guess...
+    you're right. Well then,
+    if it's somewhere that won't take too long...
+(Not having any idea what was going on,
+ I just felt I had to do something,
+ so I asked Kasumi-san out...)
+(And the truth is, I was also simply happy
+ to be going on a date with Kasumi-san...)
+(When I think of it now, I really was a kid back then...)
+(Not knowing that something was coming
+ that would blow that feeling away...)

@@ -1,0 +1,395 @@
+１●Save
+２●Keep playing
+(I know, I'll go and see Shirayuki-san...)
+(She was acting strange the other day,
+ but I wonder how she is today...)
+???: %e
+主人公: Oh, Shirayuki-san.
+Shirayuki: Did you come looking for me?
+主人公: Huh?
+    Y-Yeah, I did, but...
+Shirayuki: I knew it.
+    I'm all set today.
+    Let's stop off somewhere.
+主人公: O-Okay...
+Shirayuki: What's wrong?
+主人公: Y-You're just kind of forward today...
+Shirayuki: Yeah, I heard about last time,
+    so I made sure to set things up today.
+主人公: About last time?
+Shirayuki: Oh, it's nothing, it's nothing.
+    Anyway, shall we go?
+主人公: U-Um, Shirayuki-san, you're talking a bit...
+Shirayuki: Oh, right...
+    Anyway, won't you come with me?
+主人公: O-Okay...
+Shirayuki: Is it okay here... if you please?
+主人公: Huh, let's see...
+Shirayuki: It's okay here... isn't it?
+主人公: Y-Yes.
+    ...It's fine.
+Shirayuki: Then let's go in.
+Clerk: Welco... Huh?!
+    Miss, didn't you just come in a moment ago...?
+Shirayuki: Huh?
+    O-Oh, no, I only just got here.
+Clerk: But didn't you go to the restroom...?
+Shirayuki: I must look like somebody else.
+Clerk: I see...
+主人公: What was that about?
+Shirayuki: Huh? W-Well...
+    There must be some mistake.
+    ...Probably.
+主人公: Really?
+Shirayuki: Yeah... I mean... yes!!
+(After that,
+ we chatted for a while about nothing much.)
+(And then...)
+主人公: ...But you're so cheerful today, Shirayuki-san.
+Shirayuki: Huh?!
+    A-Am I...?
+主人公: Yeah. You're usually quiet, but sometimes
+    you're so lively, it's like you're a different person.
+Shirayuki: ...A different person, huh.
+主人公: Hm?
+Shirayuki: ...So he has noticed, sort of.
+主人公: Huh?
+Shirayuki: It's nothing, it's nothing...
+    really. Just talking to myself...
+主人公: Really?
+Shirayuki: Yes...
+主人公: If you say so...
+Shirayuki: So, listen, there's something I want to ask...
+主人公: What?
+Shirayuki: The quiet me, and the lively me.
+    Which one do you like?
+主人公: Huh, I don't know what to say...
+Shirayuki: Answer me.
+主人公: Let's see, if I had to say...
+１The quiet Shirayuki-san
+２The lively Shirayuki-san
+３No, I really can't decide
+Shirayuki: I see...
+主人公: ...Huh, what's wrong?
+Shirayuki: ...Wait a second.
+    If you like the quiet one so much, I'll switch with her.
+主人公: Huh, what do you mean?
+Shirayuki: The restroom.
+    ...I'll go and switch.
+主人公: Switch?
+    ...What does that mean?
+(Anyway, Shirayuki-san came back right after that...)
+(And we had a nice long talk about old times...)
+(Only now she was quiet,
+ as if she really had switched, and she just
+ smiled and listened to me the whole time...)
+(But then, when I saw her at school the next day...)
+主人公: Oh, Shirayuki-san!
+主人公: I had fun yesterday.
+Shirayuki: Oh...
+主人公: What's wrong?
+Shirayuki: Oh, um...
+    I really can't...
+主人公: ???
+Shirayuki: I can't ignore how that girl feels.
+    So...
+主人公: That girl?
+Shirayuki: So... I've decided to give up, too.
+主人公: Huh, like I said, what are you...
+Shirayuki: I'm sorry!
+主人公: H-Hey, Shirayuki-san.
+Shirayuki: Goodbye...
+主人公: Shirayuki-san!!
+(Come to think of it,
+ that was the last time I ever talked with Shirayuki-san...)
+(Because she avoided me right up until graduation...)
+(What on earth did I do wrong?)
+(Back then, I had no idea at all...)
+Shirayuki: O-Oh!
+    ...Yesss!!
+主人公: What's wrong?
+Shirayuki: Oh, it's nothing!!
+    ...Really.
+主人公: ???
+Shirayuki: Anyway,
+    I know just how you feel now. Hey.
+主人公: Huh, what?
+Shirayuki: Want to go and let loose at karaoke now?
+主人公: K-Karaoke?
+Shirayuki: Yeah. How about it?
+主人公: Sure, but...
+Shirayuki: That's settled!!
+    Okay, let's get going.
+主人公: Okay.
+Shirayuki: Oh, before that!!
+主人公: What's wrong?
+Shirayuki: I'm just going to the restroom.
+    I've got to report in.
+主人公: Huh, report in?
+Shirayuki: Oh, it's nothing, it's nothing.
+    Wait here a second!!
+(Anyway, Shirayuki-san came back right after that...)
+(And we sang our hearts out, and went home...)
+(Shirayuki-san was really into it then,
+ and we had a wild time...)
+(But then, when I saw her at school the next day...)
+主人公: Oh, Shirayuki-san!
+主人公: I had fun yesterday.
+Shirayuki: Oh...
+主人公: What's wrong?
+Shirayuki: Oh, um...
+    I really can't...
+主人公: ???
+Shirayuki: I don't seem to be the one for you...
+主人公: Not the one?
+Shirayuki: No... And maybe I shouldn't say this,
+    but I don't think that girl's serious, either...
+主人公: Huh, that girl?
+    What have you been...
+Shirayuki: ...Please leave the two of us alone now...
+主人公: H-Hey, Shirayuki-san.
+Shirayuki: Goodbye...
+主人公: Shirayuki-san!!
+(Come to think of it,
+ that was the last time I ever talked with Shirayuki-san...)
+(Because she avoided me right up until graduation...)
+(What on earth did I do wrong?)
+(Back then, I had no idea at all...)
+Shirayuki: Why?
+主人公: Well, it's all of that together that makes
+    you who you are. I can't decide which one's better.
+Shirayuki: I see... Man, this is getting complicated...
+主人公: Huh?!
+Shirayuki: ...It's not so much that he's dense,
+    it's more how we've been handling it...
+主人公: U-Um...
+Shirayuki: Hmmm...
+主人公: Sh-Shirayuki-san?
+Shirayuki: Okay, I've got it!!
+主人公: Whoa!!
+    Wh-What?
+Shirayuki: On our next day off,
+    can you spare some time?
+主人公: Huh, s-sure...
+    But what for?
+Shirayuki: The three of us will meet up and settle this!
+主人公: Huh?
+    Wh-What do you mean?
+Shirayuki: Don't sweat the details!!
+    Anyway, okay?
+主人公: Y-Yes, ma'am!!
+(I had no idea what was going on,
+ but anyway, I ended up going out
+ with Shirayuki-san on our day off...)
+主人公: Oh, Shirayuki-san.
+    Did you wait long?
+Shirayuki: No, I just got here.
+主人公: I see.
+    So, where are we going today?
+Shirayuki: Yes, the botanical garden first, please.
+主人公: First half?
+Shirayuki: Oh... I'm sorry.
+    I mean, I'd like us to have lots of fun today.
+主人公: ???
+Shirayuki: So, I'd like to go somewhere
+    else after the botanical garden, too...
+主人公: Somewhere else? Where?
+Shirayuki: Well, I'm not sure...
+主人公: ???
+Shirayuki: Anyway, shall we go to the garden first?
+主人公: O-Okay...
+(After that, we walked around the botanical garden...)
+(And then...)
+Shirayuki: Plants are mysterious, aren't they?
+主人公: Huh, how so?
+Shirayuki: They don't speak, and they don't move
+    by themselves, but they're so full of life.
+主人公: Yeah, they are.
+Shirayuki: Each one suits its own climate and land,
+    and shows off a beauty that's all its own.
+主人公: Yeah, that's true. We just say pretty flowers,
+    but every one has its own color and shape...
+Shirayuki: ...It's all right to be strange, isn't it?
+主人公: Huh?
+Shirayuki: No, it's nothing.
+    Um, by the way...
+主人公: What?
+Shirayuki: Do you know the language of flowers?
+主人公: Huh, I don't know anything about it.
+    You sound like you know a lot, Shirayuki-san.
+Shirayuki: No, I only know a little.
+主人公: So, what about the language of flowers?
+Shirayuki: I was just thinking,
+    how lovely it is to put your words into a flower...
+主人公: Yeah, maybe it is.
+Shirayuki: Yes, what you could never say out loud,
+    you express with a flower's beauty instead...
+    People long ago were such romantics.
+主人公: Is there one you like?
+Shirayuki: Huh?!
+    ...I wouldn't say I like it, exactly.
+    But that flower over there means...
+主人公: Which flower?
+Shirayuki: That one... It's called an anemone.
+主人公: What does it mean?
+Shirayuki: I...
+    ...I... lo...
+主人公: ???
+Shirayuki: I... lost it. I've forgotten...
+主人公: Huh?
+Shirayuki: Oh, it's nearly time.
+主人公: Huh, time for what?
+Shirayuki: Shall we hurry on to the next one?
+主人公: The next one?
+Shirayuki: Yes.
+(After that, we rushed out of the botanical garden,
+ and went back to the station.)
+(And then...)
+Shirayuki: Sorry to keep you waiting!!
+主人公: Where'd you go?
+Shirayuki: Oh, just somewhere. Okay, fresh start,
+    it's the second half, the second half!!
+主人公: O-Okay.
+    So, where are we going?
+Shirayuki: Huh, let's see...
+    Isn't there anything quick and fun,
+    for an hour or two?
+主人公: Let's see...
+１How about bowling or something?
+２A movie would be just right
+Shirayuki: Yeah, that could be good.
+    Let's go, let's go!!
+Shirayuki: They've got billiards, too.
+    Which one shall we play?
+１I guess it's got to be bowling
+２I feel like billiards
+Shirayuki: Okay!!
+    Let's do it, then!!
+Shirayuki: Aaah, that was fun.
+    Hey, there's still a bit of time,
+    so want to get a drink at the fast food place?
+主人公: Yeah, sure.
+Shirayuki: An anime, huh...
+主人公: Oh, sorry, don't you like it?
+Shirayuki: Ugh, well, why not, for once?
+    Okay, let's go in.
+(Now comes the good part...)
+(I wonder how Shirayuki-san's...)
+(...She's yawning.
+ Maybe she's bored?)
+(Oh, well, anyway,
+ this is where it gets good.)
+Shirayuki: It dragged a bit in the middle,
+    but the end was good.
+主人公: Yeah, it was.
+Shirayuki: Hey, I'm thirsty,
+    so want to get a drink at the fast food place?
+主人公: Yeah, sure.
+主人公: We did a lot today.
+Shirayuki: Yeah.
+    I hear it was the botanical garden first?
+主人公: You hear?
+    We went there together, didn't we?
+Shirayuki: Oh, sorry, sorry.
+    That's right, we did.
+主人公: ???
+    Oh, that reminds me.
+Shirayuki: What?
+主人公: It's really bothering me.
+    What did that flower mean, before?
+Shirayuki: What flower?
+主人公: You know, that anemone, or whatever it
+    was. What it means in the language of flowers...
+Shirayuki: An anemone?
+    You want to know?
+主人公: Yeah.
+Shirayuki: Hmmm.
+    Okay, wait a second.
+主人公: Huh?
+Shirayuki: Oh, Megu?
+    It's me, Maho... I mean, Shirayuki.
+(Maho?)
+Shirayuki: Oh, who cares about that?
+    You know a lot about the language of flowers, right?
+    ...Yeah, yeah, so, listen...
+(I wonder who she's talking to?)
+Shirayuki: What does an anemone mean?
+(Oh, this is it...)
+Shirayuki: Yeah... "I love you"?
+(Huh!?)
+Shirayuki: Wow, that's strong... Yeah, that's all.
+    ...Yeah, okay, see you at school tomorrow.
+(...A friend from school?
+ Do we have a Megu?)
+Shirayuki: An anemone means...
+主人公: Y-Yeah, I heard.
+Shirayuki: I see... So what about it?
+主人公: Well, you were about to say it before.
+Shirayuki: Huh, oh, right...
+    ...So that's what she nearly told you...
+主人公: ???
+    What's wrong?
+Shirayuki: No, nothing.
+主人公: Really?
+Shirayuki: Anyway, listen.
+主人公: What?
+Shirayuki: Can I ask you what I asked
+    the other day one more time?
+主人公: Huh, ask what?
+Shirayuki: Well, it'd be hard to answer the same
+    one again, so I'll change the question.
+主人公: Like I said, what on earth...
+Shirayuki: On today's date, which was more fun,
+    the botanical garden, or after that?
+主人公: Huh?!
+Shirayuki: Be honest.
+    No hard feelings.
+    I've decided to let your answer settle it.
+主人公: What do you mean by...
+Shirayuki: Never mind, just answer.
+主人公: Th-That's...
+１The botanical garden was fun
+２After that was more fun
+Shirayuki: I see.
+    Then it can't be helped.
+主人公: Huh?
+Shirayuki: A promise is a promise, so I'll let her have you.
+主人公: Let who have what?
+Shirayuki: Oh, I'll explain it to you soon.
+    Anyway, I've had fun.
+    Thank you.
+主人公: It sounds like we'll never meet again.
+Shirayuki: It's not like that, but, well,
+    it won't be the same as before.
+    See you.
+Shirayuki: O-Oh...
+    Th-Thank you.
+主人公: Why are you thanking me?
+Shirayuki: N-No reason... I just feel like it...
+主人公: ???
+Shirayuki: Come to my house sometime soon.
+    I've got a little surprise for you.
+主人公: A surprise?
+    What on earth is it?
+Shirayuki: You'll have to wait and see.
+    Anyway, come soon.
+主人公: Yeah.
+Shirayuki: Well, really, thank you.
+主人公: Yeah.
+Shirayuki: I'm happy you chose me.
+主人公: Huh?
+Shirayuki: It's nothing.
+    See you.
+(And Shirayuki-san left, and the mystery stayed...)
+(But just as she'd said, a few days later,
+ I was told a shocking truth that cleared
+ up everything I'd been wondering about...)
+Shirayuki: I'm Miho.
+Shirayuki: And I'm Maho.
+(That really surprised me...)
+(But now that they'd told me, of course...)
+(There'd been plenty of clues...)
+(There was something wrong with me for not noticing...)
+(I really was dense...)
+(Well, anyway, after all that...)
+(And I heard the ringing of the legendary bell...)

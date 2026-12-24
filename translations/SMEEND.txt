@@ -1,0 +1,261 @@
+１●Save
+２●Keep playing
+Mei: %e
+主人公: Oh, you're here already.
+Mei: Mei left home early by mistake.
+主人公: Oh, did you?
+Mei: Indeed.
+    So, where will you take Mei today?
+１Let's go to the bowling alley
+２Want to go and see a movie?
+Mei: Very well.
+    Then let us hurry.
+Mei: Th-This is...
+    Is this any good?
+主人公: From what I've heard,
+    it's supposed to be good.
+Mei: From people?
+    Do you not mean from a mountain monkey?
+主人公: Huh?
+Mei: It is nothing.
+    In any case, we have come all this way.
+    Let us see it.
+(Wow, this really is good...)
+(And Ijuin-san's...)
+(She's got a kind of grim look on her face...
+ Did I pick the wrong thing?)
+(Oh, this is the good part!!)
+主人公: Wow, it was as great as they said!!
+Mei: Well, it was more amusing than Mei expected.
+    But the science was all nonsense.
+主人公: Oh, come on...
+Mei: Well, that cannot be helped.
+    It is entertainment for commoners.
+主人公: I-I see.
+    So, what shall we do now?
+Mei: ...Mei is a little hungry.
+主人公: I see, then...
+Mei: Mei wishes to go there.
+主人公: Where's "there"?
+Mei: Which one shall we play?
+１Then let's go with bowling
+２Then let's go with billiards
+Mei: Indeed, very well.
+主人公: Okay, let's get started.
+主人公: Aaah, that was fun.
+Mei: Indeed, it is a surprisingly intelligent game.
+主人公: So, what shall we do now?
+Mei: There is somewhere Mei wishes to stop by.
+主人公: Huh, where, where?
+主人公: It's a surprise that you'd
+    want to come here, Ijuin-san.
+Mei: Of course it is.
+    It is far too lowly a place for Mei to visit.
+主人公: Then why?
+Mei: ...Mei merely felt like coming,
+    for once. It is a whim.
+主人公: I see...
+    Oh, come to think of it...
+Mei: What is it?
+主人公: It's not a special order today.
+    With no onions.
+Mei: ...Mei practiced.
+主人公: Huh?
+Mei: It is unbecoming for a lady to be a picky eater.
+    That is the only reason.
+主人公: I see...
+Mei: ...But Mei is glad.
+主人公: About what?
+Mei: That you remembered that time.
+主人公: Oh, of course I did.
+Mei: Why is that?
+１I'd never seen anyone so selfish
+２Because it left an impression
+Mei: ...Mei was in the wrong.
+主人公: You don't have to apologize.
+Mei: ...But Mei does try to be careful now.
+主人公: I see...
+Mei: By the way, there is something Mei wishes to ask.
+Mei: ...I-Is that so?
+主人公: Yeah, everything I've done
+    with you left an impression on me...
+Mei: Has it?
+主人公: Yeah.
+Mei: ...Thank you.
+    So, what else do you remember?
+主人公: Let's see...
+    The first time we met left an impression, too...
+Mei: Indeed. ...In truth, though,
+    it was not the first time.
+主人公: Oh, you mean when we were kids?
+Mei: ...That is so.
+主人公: I see...
+Mei: So, what else?
+主人公: There was the school trip, just us two...
+Mei: ...That was fun.
+主人公: It was a mad rush, though.
+Mei: ...Mei was in the wrong.
+    Is there nothing else?
+主人公: Let's see...
+    Oh, when we went to the botanical garden...
+Mei: Oh, that time...
+主人公: ...It really suited you.
+Mei: D-Did it?
+主人公: Yeah.
+Mei: I see...
+主人公: And when we ate taiyaki together...
+Mei: Indeed, that was delicious. When Mei ate it
+    again later, it did not taste as good, though...
+主人公: That happens.
+    The taste changes with your mood,
+    and the atmosphere, and who you're with.
+Mei: Is that how it is?
+主人公: Yeah, that's how it is.
+    Oh, that left an impression, too...
+Mei: What is it?
+主人公: You know, the night of your birthday...
+Mei: Oh... That...
+主人公: You didn't really match my room, did you?
+Mei: Of course Mei did not...
+主人公: Were you okay after that?
+Mei: Mei's brother smoothed it over.
+主人公: I see...
+    Your brother left an impression on me, too.
+Mei: He has been in low spirits lately, too.
+    With graduation near, he is quite downcast...
+主人公: Oh, has he?
+Mei: Well, enough of that.
+    What else do you remember?
+主人公: Let's see... I guess the biggest one was...
+主人公: Maybe that Christmas night?
+Mei: But of course.
+    That is Mei's own secret place.
+    Mei has never shown it to anyone.
+主人公: Yeah, thank you.
+Mei: But you certainly remember it all well.
+主人公: Don't I?
+Mei: Indeed. By the way,
+    there is something Mei wishes to ask...
+主人公: What is it?
+Mei: To you there...
+    no, to you, Senpai, what exactly is Mei?
+主人公: Huh, what are you...?
+Mei: Mei wants you to answer.
+主人公: Th-That's...
+１A cute junior, of course
+２A girl I can't stop thinking about?
+Mei: Is that so...
+主人公: Yeah, what else would you be?
+Mei: Then with your graduation,
+    that relationship will be over...
+主人公: No, I don't think it will. People stay
+    friends with their juniors even after they graduate.
+Mei: Other people have nothing to do with it.
+    This is about Mei and you!!
+主人公: I-Ijuin-san!!
+Mei: Mei is... going home.
+主人公: Wait!!
+(Aaah, she's gone...)
+(Did I say something wrong?)
+(Now, I could've said something more thoughtful...)
+(But back then, I was just bewildered...)
+(After that, Ijuin-san was distant with me,
+ right up until the graduation ceremony...)
+Mei: ...I-Is that so?
+主人公: Yeah.
+    I never get bored when I'm with you,
+    and...
+Mei: And?
+主人公: I don't know what other people think,
+    but I think there's a cute side to you...
+Mei: H-How rude.
+主人公: Oh, sorry.
+    I got carried away.
+Mei: ...Mei will forgive you, as a special favor.
+主人公: Yeah, thank you.
+Mei: It is Mei who should thank you.
+主人公: For what?
+Mei: For... everything...
+(In the end, Ijuin-san hardly said a word after that.
+ She wasn't in a bad mood,
+ but she kept looking down...)
+(And then...)
+(And I heard the ringing of the legendary bell...)
+(All sorts of things happened...)
+(...)
+(Oh, it's this late already. She's late...)
+???: I have kept you waiting.
+主人公: M-Mihara-san?!
+Sakunoshin: My sincerest apologies.
+    Mei-sama's plans have changed.
+    She will not be coming here...
+主人公: O-Oh, okay.
+    So, what's that bouquet for?
+Sakunoshin: Yes, this is from you, to Mei-sama...
+主人公: I see. You think of everything,
+    as always, Mihara-san.
+Sakunoshin: It is all for the sake of Mei-sama.
+主人公: Well then, shall we go?
+Sakunoshin: Yes, the car is this way.
+(Graduation, huh... It's only been a year, but still...)
+(I guess it's over, and everybody's going home...)
+(Which means there must be some
+ brand-new couples here, too.)
+(Good luck, you guys!!)
+(Wait, never mind other people...)
+(...Oh, there she is, there she is!!)
+主人公: Mei-chaaan!!
+主人公: Mei-chan, here, happy graduation.
+Mei: Indeed...
+主人公: What's wrong? You're in a bad mood.
+Mei: Of course Mei is.
+    Mei was so looking forward to a graduation
+    dinner today, just the two of us...
+主人公: Oh, the plans changed, right?
+Mei: Are you not disappointed?
+主人公: It can't be helped.
+    They suddenly decided to hold
+    a graduation ball for you, right?
+Mei: It seems it was planned long ago.
+    Mei's sister kept quiet,
+    to surprise Mei on the day.
+主人公: I see.
+    But I'm invited, too, so it's fine.
+    It was kind of her to do it.
+Mei: ...Mei wanted it to be just the two of us...
+主人公: Mei-chan... You can't be selfish.
+    We've got to put up with things
+    if we want them to accept us.
+Mei: ...Mei knows that.
+主人公: Then cheer up.
+Mei: Indeed...
+主人公: Come on, don't keep making that face.
+Mei: Mei was born with this face.
+主人公: Do you want it to be just us that much?
+    I'm the one paying,
+    so it won't be much of a dinner, you know.
+Mei: With the two of us, anything is a feast.
+主人公: ...Okay.
+Mei: Huh?
+    What is it?
+主人公: Well, actually, I'm not fond of formal wear,
+    either. It's so stiff, it's a pain...
+Mei: Th-Then you mean...
+主人公: ...Shall we sneak off, just the two of us?
+Mei: Yes!!
+主人公: ...Okay, here we go!!
+Mei: Daaash!!
+Sakunoshin: Mei-samaaa!!
+    Please waaait!!
+    Mei-samaaa!!
+主人公: Are you okay?
+    Make sure you keep up with me.
+Mei: Do not worry.
+    Mei will follow you all her life.
+主人公: Yeah.
+    ...By the way.
+Mei: What is it?
+主人公: ...Wasn't there a scene like this somewhere?
+Mei: Indeed, there was!!
+    This is truly "The Graduate"!!
+Sakunoshin: Mei-samaaa!!

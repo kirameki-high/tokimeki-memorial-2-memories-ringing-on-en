@@ -1,0 +1,144 @@
+# address	mode	English	(modes: - moved if needed; p must stay in its own slot (copied by fixed length); g.. = box, the lines that follow with + belong to it: first line padded so the box is wide enough; c = centred in the box)
+80038904	-	Please insert DISC 1.
+80038924	-	Please insert DISC 2.
+80038944	-	This is not DISC 1.
+80038960	-	This is not DISC 2.
+80038aac	p	　Please insert DISC 2.
+80038ad0	p	　This is not DISC 2.
+80038af4	p	　Please insert DISC 1.
+80038b18	p	　This is not DISC 1.
+80038f50	-	That day, we heard it. We really did...
+80038f34	-	The sound of a bell that couldn't ring...
+80038f08	-	The bell that's said to give its blessing
+80038ee0	-	to couples who confess their love as it rings...
+80038ec0	-	It was no illusion.
+80038e90	-	On March 1, 2002, everyone at Hibikino High
+80038e68	-	heard it with their own ears...
+80038e44	-	It was a miracle... Lots of people said so,
+80038e28	-	and back then, I felt that way, too.
+80038e0c	-	...But now, I feel a little differently.
+80038de8	-	Was it really a miracle?
+80038dc0	-	That depends on how long the blessing lasts,
+80038d98	-	and on whether I can believe in forever...
+80038d78	-	Maybe that's what really matters...
+80038d60	-	I just have a feeling it is...
+80038d3c	-	And now, exactly one year has passed...
+80038fe8	-	１　Bowling
+80038ff8	-	２　Billiards
+80039008	-	３　Album
+80039020	-	４　Back
+8003904c	-	Memory card slot 1
+80039064	p	(New)
+80039070	p	No data
+80039094	-	Blocks left: %d
+800390ac	-	Options
+800390d8	-	Load Game
+800390e8	-	Load EVS
+800390f8	-	Exit
+80039110	-	Music on or off
+80039128	-	Effects on or off
+80039140	-	Voices on or off
+80039158	-	Load a saved game
+80039170	-	Load EVS data
+80039188	-	Vibration on or off
+800391a0	-	Exit
+8008f5a8	p	Music
+8008f5b0	p	SFX
+8008f5b8	p	Voice
+8008f5c0	p	Vib
+8008fea4	p	１Yes
+8008fec0	p	-kun
+8008f994	p	-san
+8008fecc	p	-san
+8003d520	-	No memory card inserted.
+8003d544	-	１Format it
+8003d558	-	２Cancel
+8003d568	-	Formatting...
+8003d580	-	Format failed.
+8003d59c	-	Format complete.
+8003d5b8	c	Memory card slot 1
+8003d5d0	-	Autoloading...
+8003d5f0	c26	Memory card slot 1
+8003d610	-	The system data is damaged.
+8003d630	c26	The system data could
+8003d64c	-	not be autoloaded.
+8003d668	-	Autoload complete.
+8003d69c	p	ＴＭ２　ＭＲＯ　［
+8003d6b0	-	Save failed.
+8003d6c8	c	You won't be able to save like this.
+8003d6e8	-	Is that all right?
+8003d708	-	１Yes (don't save)
+8003d720	-	２No (save)
+8003d738	c38	Please insert a memory card
+8003d760	-	into memory card slot 1.
+8003d7b0	-	Press the ○ button when you are ready.
+8003d7d8	p	ＴＭ２ＭＲＯ　Ｓｙｓｔｅｍ
+8003d7f4	c36	Memory card slot 1
+8003d818	-	Checking...
+8003d860	-	Do not remove the memory card.
+8003d884	c26	Memory card slot 1
+8003d8a0	-	Not enough free blocks.
+8003d8d8	c26	Memory card slot 1
+8003d8fc	c26	This memory card
+8003d918	-	is not formatted.
+8003d934	c26	Would you like to
+8003d94c	-	format the memory card?
+8003d964	-	２No
+8003d970	c36	Formatting...
+8003d994	c	The memory card could
+8003d9a4	-	not be formatted.
+8003d9b4	c	The memory card
+8003d9c4	-	has been formatted.
+8003d9d4	c	Saving. Please do not
+8003d9f4	-	remove the memory card.
+8003da14	-	Autosave complete.
+8003da2c	p	Checking...
+8003dad8	c36	Checking...
+8003dbc8	c	No main game data
+8003dbd8	-	was found.
+8003dbe8	c	No Vol. 1 data
+8003dbfc	-	was found.
+8003dc10	c	No Vol. 2 data
+8003dc24	c26	Memory card slot 2
+8003dc5c	-	Not enough free blocks.
+8003dd74	-	１Overwrite
+8003dd84	-	１New file
+8003dd94	-	２Cancel
+8003dda4	p	Saving system data...
+8003ddc0	c	The system data
+8003ddd4	-	could not be saved.
+8003dde8	p	Saving...
+8003ddfc	c	The game
+8003de0c	-	could not be saved.
+8003de1c	t	Memory Card Slot 2
+8003de4c	t	Memory Card Slot 1
+8003de94	-	１Memory card slot 1
+8003deb0	-	２Memory card slot 2
+8003decc	-	This memory card is not formatted.
+8003df0c	-	There is no EVS data.
+8003df28	c44	Loading EVS data...
+8003df58	-	Please do not remove the memory card.
+8003df88	-	Loading EVS data takes a little while.
+8003dfb8	-	Please wait.
+8003dfe8	-	The EVS data could not be loaded.
+8003e00c	-	EVS data loaded.
+8003e02c	p	Loading...
+8003e040	-	Load failed.
+8003e070	c	The save data in this block
+8003e09c	-	is damaged and cannot be loaded.
+8003e10c	c	The main game's data
+8003e120	-	has been loaded.
+8003e134	c	The Vol. 1 data
+8003e14c	-	has been loaded.
+8003e164	c	The Vol. 2 data
+8003e17c	c	The main game's data
+8003e194	-	was not loaded.
+8003e1ac	c	The Vol. 1 data
+8003e1c4	c	The Vol. 2 data
+8003e1dc	-	Load complete.
+8003ce7c	-	１Load the main game's data
+8003ce98	-	２Don't load it
+8003cea8	-	１Load the Vol. 1 data
+8003cec8	-	１Load the Vol. 2 data
+8003d4b0	-	This memory card is not formatted.
+8003d4dc	-	No memory card is inserted.

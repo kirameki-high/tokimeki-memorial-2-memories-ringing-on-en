@@ -1,0 +1,388 @@
+１●Save
+２●Keep playing
+主人公: Let's see... Hikari isn't here yet...?
+Hikari: %e!
+Hikari: Ah!!
+主人公: Oh, Hikari!
+Hikari: Sorry!
+    I'm late.
+主人公: No, I just got here too.
+    And we've still got five minutes.
+Hikari: Whew, really...?
+主人公: What?
+Hikari: Yeah.
+    I meant to come early today too,
+    so we'd have lots of time for fun...
+主人公: Hahaha,
+    but that's no use if
+    I come right on time.
+Hikari: Oh, right.
+    But that's okay in its own way.
+主人公: Huh?
+Hikari: I like the time I spend
+    waiting for you, too.
+主人公: Huh?
+    Don't you hate being kept waiting?
+Hikari: Nope.
+    It's really fun to wait and think
+    about all kinds of things.
+主人公: What kinds of things?
+Hikari: Well,
+    like what I'll say when I first see you,
+    or what kind of face you'll have on.
+主人公: What else?
+Hikari: Like what clothes
+    you'll be wearing today.
+主人公: Hahaha,
+    the same as always.
+Hikari: Aha,
+    anyway,
+    I don't mind waiting.
+主人公: You're a strange one, Hikari.
+Hikari: Huh?
+    Am I...?
+主人公: But don't you
+    ever think the opposite?
+    Like, what if I don't show up?
+Hikari: Hmm, well,
+    if too much time goes by,
+    I do get a little worried.
+主人公: Hm?
+Hikari: Oh, you know,
+    that something might've happened to you...
+主人公: Really?
+    But don't you think I might be staying
+    away on purpose, or standing you up?
+Hikari: Huh...?
+(Oh, maybe that was a bit mean...)
+Hikari: ...
+主人公: Oh, I'm just kidding.
+Hikari: ...
+    ...I don't think that.
+主人公: Huh?
+Hikari: You're not the kind of person who'd do that.
+主人公: Hikari...
+Hikari: That's why
+    I always wait for you,
+    believing you'll come.
+主人公: Hahaha...
+    I see.
+    So it's okay for me to be late from now on?
+Hikari: Oh, you mean to be late on purpose?
+    No, you can't!
+    I'll fine you for it!
+主人公: Ahahaha...
+    I won't do that.
+    Come on, let's go in.
+Hikari: Yeah, let's!
+(But, hmm...
+ We went bowling last week too.
+ Billiards wouldn't be bad...)
+(Hikari seemed to be looking
+ forward to bowling, though...)
+Hikari: What is it?
+主人公: Oh...
+１How about billiards today?
+２I'm all fired up for bowling!
+Hikari: Huh?
+主人公: We bowled last week,
+    so I thought maybe billiards
+    would be nice today...
+Hikari: No!
+主人公: Huh!?
+Hikari: Oh... S-Sorry.
+    Um, I really,
+    really want to go bowling today.
+主人公: Y-You do?
+Hikari: Yeah...
+(Why is she getting so worked up about it???)
+１Okay, let's go bowling
+２Why are you so set on bowling?
+Hikari: Sorry.
+主人公: No, that's okay...
+    I just never knew you liked
+    bowling that much, Hikari.
+Hikari: Huh!?
+    Oh, yeah, um...
+    Because bowling's fun!
+主人公: I-Is that so?
+Hikari: Yeah!
+主人公: Okay,
+    shall we play, then?
+Hikari: Huh!?
+主人公: Oh,
+    you were just getting a little worked up.
+Hikari: W-Was I?
+    Hehe...
+    I didn't mean to...
+主人公: Is there a bowling
+    tournament coming up or something?
+Hikari: It's nothing like that.
+    It's just...
+主人公: Just?
+Hikari: Um...
+    bowling feels good.
+主人公: Hm?
+Hikari: When all the pins go down with a big clatter,
+    it feels really good!
+主人公: Y-Yeah, well, I guess it does.
+１Okay, let's go bowling, then
+２I still say billiards
+Hikari: Yeah!
+    Okaaay, I'm going for a turkey!
+主人公: Ahahaha,
+    the way you are now,
+    you might actually get one.
+Hikari: Ahaha,
+    you think so?
+主人公: Okay,
+    let's get started, then.
+Hikari: Ah...
+主人公: You don't want to?
+Hikari: Oh, no.
+    If you want to play billiards,
+    it's okay with me...
+主人公: Yeah.
+    I'm kind of tired of bowling.
+Hikari: Oh, are you?
+    I'm sorry for inviting you
+    to the same place...
+主人公: Oh, that's okay.
+    And you'll play billiards with me,
+    right?
+Hikari: Okay...
+    Well, let's start playing billiards!
+主人公: Yeah.
+主人公: Whew, that was fun.
+Hikari: ...
+主人公: Hikari...?
+Hikari: Oh, s-sorry.
+    What is it?
+主人公: Oh, you didn't have fun after all?
+    Because it was billiards...
+Hikari: N-No, I did!
+    It was a lot of fun.
+主人公: That's good, but...
+Hikari: Yeah...
+主人公: Oh, do you want to get
+    something to eat again today?
+Hikari: Sorry,
+    I'm going home now.
+主人公: Huh?
+Hikari: ...I had fun today.
+    Bye!
+主人公: Oh... Hikari!?
+(I think...
+ I really made her sad...
+ Maybe I should've stuck with bowling?)
+(In short, that was exactly it.
+ After that,
+ Hikari suddenly turned distant with me...)
+(I still don't know why,
+ but she must have really wanted to go that day...)
+(Now we're only childhood friends.
+ We both got in, but if we pass on campus,
+ all we do is say hello...)
+(After that, nothing much happened,
+ and the days went by peacefully...)
+(On graduation day, I heard the legendary bell ringing...)
+Hikari: Yeah!
+    I'm going to go all out too!
+主人公: Ahaha,
+    you really do love bowling, Hikari.
+Hikari: Huh!?
+主人公: You look so happy,
+    and you're
+    strangely fired up.
+Hikari: A-Am I?
+主人公: Yeah.
+Hikari: Hehe...
+主人公: Well, let's get started, anyway.
+Hikari: Oh, yeah!
+主人公: Phew,
+    I kind of worked up a sweat.
+Hikari: Aha, me too.
+    That was fun!
+    Hey, are you thirsty?
+主人公: Hm?
+Hikari: I'll go buy some juice.
+    What would you like?
+主人公: Oh, I'll leave it to you.
+Hikari: Yeah!
+(...Hikari kept looking at
+ my feet all through the game.
+ Is there something weird about how I throw?)
+(It's bugging me...
+ Maybe I'll just ask her...)
+Hikari: Sorry to keep you waiting!
+主人公: Oh, thanks.
+    Hey, Hikari.
+Hikari: What?
+主人公: Am I weird?
+Hikari: Huh!?
+主人公: Oh, I mean... my form and stuff.
+Hikari: No, not at all.
+    Why do you ask?
+主人公: Well,
+    you kept looking
+    at my feet.
+Hikari: Ah...
+主人公: So I wondered if I throw in a weird way...
+Hikari: N-No, you're okay.
+    It isn't weird at all.
+    S-Sorry for staring at you.
+Hikari: Um... well...
+    Research!
+    I was doing research on how you throw!
+主人公: Is that so?
+Hikari: Y-Yeah!
+    I was wondering how I could
+    throw a ball as hard as you do...
+主人公: Oh, is that all? Hahaha...
+    I was starting to worry I was
+    different from everybody else.
+Hikari: Sorry!
+主人公: Oh, it's okay.
+    So, did it help at all?
+Hikari: Huh?
+主人公: With your form.
+Hikari: Oh, yeah!
+    I'm sure I'll be better at it
+    the next time we come.
+主人公: Ahaha...
+    Then next time, let's play for real.
+Hikari: Y-Yeah!
+主人公: Oh,
+    I'm just going to the restroom.
+Hikari: Okay,
+    I'll drink my juice and wait for you.
+主人公: Yeah.
+(Research...
+ Is Hikari planning to turn pro
+ at bowling or something...?)
+(Well, taking everything seriously
+ is one of Hikari's good points...)
+主人公: Sorry to keep you waiting.
+Hikari: No, it's okay.
+主人公: Huh?
+    Where are my rental shoes...?
+Hikari: Oh, um,
+    I took them back for you.
+主人公: Oh, you did?
+Hikari: Yeah!
+主人公: ...
+Hikari: Wh-What is it?
+主人公: Oh, no,
+    I just hoped they didn't smell too sweaty...
+Hikari: N-No, not at all.
+主人公: Really?
+    Takumi told me the other day
+    they looked like they'd stink.
+Hikari: They're fine!
+主人公: Haha... Good. Oh, Hikari,
+    what do you want to do on the way home today?
+Hikari: Huh?
+主人公: Let's go get something to eat.
+Hikari: Oh, sorry!
+    I just remembered I've got something to do.
+主人公: Huh?
+Hikari: Um, I totally forgot about it...
+    Sorry!
+主人公: O-Oh, really?
+    That's sudden.
+Hikari: Y-Yeah.
+    Well, I'll be going...
+主人公: Oh, okay...
+Hikari: Bye!
+(Wh-What was that???
+ She seemed kind of restless...)
+(I can't figure Hikari
+ out today...)
+(Maybe I'll just hang around
+ town a bit before I go home...)
+(...I shouldn't have come
+ to the shopping mall when I've
+ got hardly any allowance...)
+(I want to buy a CD,
+ but I don't have enough left... Sigh...)
+(...Hm?)
+(Wh-What's this!?)
+(The thing Hikari had to do is...
+ a date with Takumiii!!!!?)
+(After bowling with me...
+ with Takumi...???)
+１Talk to them
+２Pretend I didn't see
+(Okay!
+ I'll just go and say hello!)
+(But, uh...
+ what do I say?)
+("Hey!" ...No, that's not...
+ "What are you doing?"
+ ...That's even weirder... Hmmm...)
+Junichiro: What are you doing?
+主人公: Huh!?
+主人公: J-Jun!
+Junichiro: Muttering to yourself
+    in the middle of the road like that.
+    You're creepy.
+主人公: D-Don't go watching people at weird times.
+Junichiro: Acting that suspicious here,
+    I think anyone would notice you, not just me.
+主人公: Y-You think so?
+Junichiro: Yeah.
+    So, what were you doing?
+主人公: Oh, well...
+    I just saw Takumi...
+Junichiro: Hm?
+主人公: He's with Hikari...
+Junichiro: Oh, that's because...
+主人公: Oh, Jun, you knew?
+Junichiro: Ah...
+主人公: Hm?
+Junichiro: No, I don't know anything.
+主人公: What???
+Junichiro: So you're standing here muttering,
+    doing a one-man comedy act?
+主人公: N-No!
+    I was just wondering whether
+    I should go and talk to them.
+Junichiro: I see.
+    Well, you'd better not, not today.
+主人公: Huh?
+    Why?
+Junichiro: Th-That's...
+主人公: What?
+Junichiro: A-Anyway, not today!
+主人公: Why?
+Junichiro: Oh, I mean, um...
+    In other words...
+主人公: What?
+Junichiro: Oh!
+    I-I was on my way to buy a sword guard stopper!
+    ...S-So, see you!
+主人公: Huh?
+(...)
+(What's with Jun...?
+ I don't get him...)
+(...Ah!?
+ Hikari and Takumi are gone...
+ Oh, man...)
+(Oh, well.
+ I guess I'll head home too.)
+(I kind of feel like I saw
+ something I really
+ shouldn't have...)
+(It'd be awkward for Hikari too...
+ I'd better not say anything to her...)
+(But,
+ I don't know...
+ I'm starting to feel kind of lonely...)
+(...I guess I'll go home...)
+(...)
+(I feel kind of blue...
+ I shouldn't have hung around town...)
+(That really blew all the fun right out of me...)
+(Hikari had been like the air to me,
+ always there. But that day,
+ she suddenly seemed so much bigger...)

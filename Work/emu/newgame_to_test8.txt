@@ -1,0 +1,1 @@
+run=3700 tap=start:6:300 tap=start:6:400 tap=circle:6:300 tap=circle:6:400 tap=down:6:30 tap=circle:6:400 tap=down:6:30 tap=circle:6:300 tap=down:6:30 tap=circle:6:300 tap=circle:6:120 tap=circle:6:120 tap=start:6:200 tap=circle:6:200 tap=circle:6:120 tap=circle:6:120 tap=start:6:200 tap=circle:6:200 run=600

@@ -1,0 +1,408 @@
+１●Save
+２●Keep playing
+???: Good morning!
+主人公: Oh, morning.
+(Oh, I've got to apologize to Takumi
+ for skipping out on the back yard yesterday.)
+主人公: Takumi, listen,
+    about yesterday...
+Takumi: Man, yesterday was fun.
+    The three of us ended up having dinner too,
+    so I got home really late.
+主人公: O-Oh, you did.
+    Listen, about cleaning the back yard yesterday...
+Kasumi: Good morning, you two.
+Takumi: Oh, Kasumi-sensei, good morning!
+主人公: Oh, good morning.
+Kasumi: Say, Sakaki-kun, it was your turn
+    to clean the back yard yesterday, right?
+(Oh... This is bad...)
+Takumi: Huh? Y-Yeah, technically...
+Kasumi: Did something happen?
+Takumi: Why?
+Kasumi: It didn't look like it had been cleaned,
+    and there were complaints
+    about brooms left lying around...
+Takumi: Huh!?
+Kasumi: The principal was angry,
+    you know.
+Takumi: ...You're kidding.
+Kasumi: So I wondered if something had happened...
+Takumi: ...
+(Forgive me... Takumi!)
+Takumi: Oh, I got sick after school yesterday,
+    so I had this guy take my place!
+    Please tell the principal that, too.
+(Oh, geez...)
+Kasumi: Is that so?
+主人公: Uh, well...
+Kasumi: I see... Once you've taken something on,
+    you have to see it through.
+    Be more careful from now on.
+Takumi: That's right, you hear?
+主人公: I'm sorry...
+Kasumi: So, are you all right now, Sakaki-kun?
+Takumi: Huh?
+Kasumi: You were sick, weren't you?
+Takumi: Y-Yes, I've completely recovered.
+(...)
+Kasumi: That's good.
+    This is the hardest time of all,
+    but take care of yourselves and do your best.
+Takumi: Okaaay!
+Takumi: ...
+主人公: ...Wh-What?
+Takumi: Hmhm,
+    you know exactly what I want to say,
+    don't you?
+主人公: Oh...
+    Well, uh...
+Takumi: You had me breaking out in a cold sweat,
+    first thing in the morning.
+主人公: S-Sorry.
+    All kinds of things came up after school yesterday.
+Takumi: Hmmm, all kinds of things.
+    Such as?
+    I think I've got a right to hear the reason.
+主人公: Well, uh...
+Takumi: What?
+主人公: Well... all kinds of things...
+Takumi: I'm asking for the details!
+    ...Hm?
+    Oh, Jun!
+(Huh!?)
+Takumi: Good morning!
+Junichiro: ...Yeah.
+Takumi: Hm, what's up?
+    You've got bags under your eyes.
+    Studying too hard for exams?
+Junichiro: No, it's not that...
+主人公: Oh, morning... Jun.
+Junichiro: ...
+主人公: ...
+Takumi: ???
+(S-Something about the way
+ he's looking at me is scary...)
+Takumi: What's with you two?
+    Gazing into each other's eyes like that.
+(...Come on...
+ Does this look like gazing to you?
+ It's more like a snake and a frog...)
+主人公: Um...?
+Junichiro: ...
+Takumi: ...Jun?
+Junichiro: Oh, I'm... going to class.
+Takumi: Oh, okay...
+主人公: ...
+Takumi: Jun's in a bad mood...
+    Did you do something?
+主人公: Oh, no,
+    I-I didn't do anything...
+    If anything, it was Jun who...
+Takumi: Oho?
+    So something did happen?
+主人公: Um...
+    not exactly, but a little something...
+Takumi: Really?
+    Those three minutes of silence didn't
+    feel like a little something to me.
+主人公: But I really
+    didn't do anything...
+Takumi: Hmmm,
+    so you made Jun mad without doing a thing?
+    You're a man of many talents.
+主人公: ...
+Takumi: Well, whatever.
+    ...Oh, Minazuki-san!
+    Good morning!
+Kotoko: ...Morning.
+主人公: Oh... morning, Minazuki-san.
+Kotoko: ...
+主人公: U-Um, listen...
+    Uh...
+Kotoko: ...
+Takumi: ???
+主人公: ...
+    ...Haaah.
+Takumi: That sigh speaks volumes.
+    Did you do something
+    to Minazuki-san too?
+主人公: Huh?
+    N-Nothing at all!
+Takumi: Hmmm.
+主人公: Wh-What's that look for?
+    Really, there's nothing going on!
+Takumi: Well, fine. You can hide it,
+    but I'll find out soon enough.
+主人公: Huh?
+Takumi: Don't underestimate my information network.
+    The mystery will be solved by lunchtime.
+主人公: What mystery...?
+Takumi: I can't wait to find out what happened.
+主人公: Oh, come on...
+Junior: Sakaki-senpaaai!
+Takumi: Oh, I'm being called.
+    ...See ya.
+主人公: Y-Yeah...
+Takumi: Comiiing. What is it?
+(That Takumi...
+ He's popular with the younger girls too...)
+Junior: Aha, I brought you a little something today,
+    for all your hard studying!
+Takumi: Thank you!
+    Wow, what cute wrapping.
+主人公: ...
+(Never mind that... Minazuki-san's still mad,
+ and for some reason Jun's in a bad mood too...
+ I've got to do something...)
+(That was how the day started,
+ and then at lunch break...)
+(Oh, there's Hikari...
+ Maybe I'll just go ahead and ask her about Jun...)
+(...What should I do?)
+１I'll ask her after all
+２I'd better not ask...
+３I'll just say hi for now
+主人公: Hikari!
+Hikari: %e!
+Hikari: Oh, hi, what's up?
+主人公: Oh, um, yesterday...
+Hikari: Yeah?
+主人公: Um...
+Hikari: What is it?
+主人公: I mean...
+    th-the weather was nice, wasn't it?
+(Ugh... I just can't ask her...)
+Hikari: Yeah, it was! It was so nice that I went
+    for a run for the first time in ages.
+主人公: O-Oh, you did?
+Hikari: Yeah!
+    Oh, you should get some exercise now and then too.
+    You'll wear yourself out if you only study!
+主人公: I'd like to, but it's hard to find the time...
+Hikari: That's no good!
+    Moving around even a little clears
+    your head and helps you concentrate, okay?
+主人公: I guess so.
+    How much did you run yesterday?
+Hikari: Hmm, about thirty laps of the field, maybe.
+主人公: You were really fired up.
+    Didn't you fall into bed when you got home,
+    without even eating?
+Hikari: Ahaha, no way.
+    I've got such a big appetite, it's a problem.
+主人公: Oh, come to think of it, you gained weight.
+Hikari: Huh, really?
+主人公: Hahaha, just kidding.
+Hikari: Oh, that's meeean!!
+Hikari: I'd better get back to class!
+    Bye!
+(Hikari's as cheerful as ever...
+ Actually, she's a whole lot brighter than before...
+ Is that thanks to Jun too...?)
+Hikari: %e!
+Hikari: Oh.
+主人公: What?
+Hikari: ...You know what?
+主人公: Hm?
+Hikari: Good luck with your studying!
+主人公: Hahaha, not "good luck."
+    You mean, "let's do our best."
+Hikari: Yeah!
+(I never did find out the truth...)
+(Well, it's not right to pry into people's private lives.)
+主人公: Hikari!
+Hikari: %e.
+Hikari: Oh, what is it?
+主人公: How's your studying going?
+Hikari: Yeah! I'm doing the best I can.
+    How about you?
+主人公: Haha... I'm pretty close to the edge...
+Hikari: I see... The exam's the day after tomorrow.
+    But I think by now you need to stop
+    worrying and take a break...
+主人公: Yeah.
+    Tomorrow's Sunday,
+    so I'll take it easy and reset my head.
+Hikari: Yeah, that's more like you!
+    Let's both do our best!
+主人公: Yeah, okay.
+Hikari: Bye!
+(Hikari's always so cheerful...
+ I wonder if she's studying together with Jun...?)
+(And then, after school...)
+(Okay, I'll make my last spurt tonight...
+ and rest my head tomorrow before the exam...)
+(Oh, there's Minazuki-san!
+ I'd better apologize to her, just in case.)
+主人公: Minazuki-san!
+    Are you going home now?
+Kotoko: ...
+主人公: Um, do you want to walk home together?
+    I think I made you mad yesterday,
+    and I want to apologize...
+Kotoko: ...For what?
+主人公: Huh?
+Kotoko: What is it you're apologizing for?
+主人公: Well, uh...
+    To be honest, I don't really know...
+    But you seem really mad, Minazuki-san...
+Kotoko: ...
+主人公: I'm really sorry!
+Kotoko: ...Do you apologize without
+    even knowing the reason?
+主人公: Huh?
+Kotoko: I can only take that as making a fool
+    of the person you're apologizing to.
+主人公: Huh?
+Kotoko: ...
+(Uh-oh, she's really mad...
+ But I honestly don't know
+ what she's mad about...)
+(But I can't just leave it like this...)
+１I've got to stop her and ask why
+２Oh well, she's the one who's mad
+主人公: Minazuki-san!
+    Wait a second!
+Kotoko: ...
+主人公: Listen,
+    if I made you mad again,
+    I'll apologize.
+主人公: I still don't know the reason,
+    but it's a fact that I made you mad...
+    So... you know.
+Kotoko: ...
+主人公: I mean, if we leave it like this...
+    we'll both feel bad, won't we?
+Kotoko: ...
+主人公: Oh, no, I mean...
+    I guess I just feel guilty
+    about having made you mad...
+Kotoko: ...
+主人公: Oh, I said wait a second!!
+Kotoko: ...
+    ...!?
+主人公: Ah, look out!!
+Kotoko: Eek!
+Kotoko: ...
+主人公: ...Are you okay?
+Kotoko: ...I-It was you...
+主人公: Huh?
+Kotoko: It's your fault for chasing after me!
+    That was a close call!
+主人公: Oh, s-sorry...
+Kotoko: What would you have done if
+    I'd been run over just before exams!!
+主人公: I-I'm sorry...
+Kotoko: If the worst had happened,
+    how would you have taken responsibility!
+主人公: ...How? Well, I'd...
+Kotoko: ...
+主人公: If you want me to,
+    I'll take any kind of responsibility there is!!
+Kotoko: ...What?
+主人公: ...Haaah.
+    But I'm so glad you're safe...
+Kotoko: ...
+主人公: ...Minazuki-san?
+Kotoko: ...I-It's nothing.
+主人公: ???
+Kotoko: ...Could you let go of me now?
+主人公: Huh?
+    Oh, sorry!
+Kotoko: ...
+    ...I'm sorry
+    for shouting at you...
+主人公: Oh, no...
+    It was my fault for chasing you,
+    so don't worry about it.
+Kotoko: ...Th-That's right.
+    It was your fault in the first place.
+主人公: Haha...
+    ha... ...Hm?
+    Are you feeling a little better?
+Kotoko: What?
+主人公: I mean,
+    you're talking to me...
+Kotoko: ...
+主人公: I didn't know what I'd
+    do if you never spoke to me
+    again for the rest of my life.
+Kotoko: ...
+主人公: I'm so glad...
+Kotoko: ...
+    ...You really never learn,
+    do you...?
+主人公: D-Don't I?
+Kotoko: ...No.
+    It's starting to feel ridiculous to be angry with you.
+主人公: Then, since I never learn,
+    do you want to go out somewhere tomorrow?
+Kotoko: What?
+主人公: I know it's just before exams,
+    but just for a little break...
+Kotoko: Sigh...
+    When it comes to sheer nerve,
+    you really are first-rate...
+主人公: Oh, so it's no good after all...?
+Kotoko: I-I don't particularly mind...
+主人公: Really?
+    Is your studying okay?
+    Are you really sure?
+Kotoko: I said I don't mind!
+    You're so persistent!
+主人公: Oh, sorry...
+Kotoko: ...
+主人公: Um...
+    then I'll wait for you tomorrow at
+    the entrance to the shopping district.
+Kotoko: Y-Yes...
+    But I'm giving up my precious time for you.
+    If you're late, off with your head.
+主人公: Okay, got it!
+    I'll set two alarm clocks.
+Kotoko: Three...
+主人公: Huh?
+Kotoko: Alarm clocks.
+主人公: Hahaha... Okay.
+    I'll borrow my dad's and set three.
+Kotoko: Very good.
+主人公: Well, see you tomorrow!
+Kotoko: Oh, wait!
+主人公: Hm?
+    What...?
+Kotoko: ...Thank you for before.
+主人公: Huh, for what?
+Kotoko: F-For saving me from the car!
+    You really have no memory, do you!
+主人公: Oh, that.
+    There's no need to thank me.
+    It was my fault.
+Kotoko: ...Th-That's true.
+    You took years off my life back there,
+    so I needn't apologize to you, need I?
+主人公: Ugh...
+Kotoko: What?
+主人公: Maybe I shouldn't have saved you...
+Kotoko: ...I'd come back and haunt you.
+主人公: ...
+Kotoko: I'm joking.
+    Well, I'll be waiting tomorrow.
+主人公: Yeah, see you!
+(Good... I made up with Minazuki-san...
+ All right, I'd better not oversleep tomorrow.)
+(I'd made up with Minazuki-san, and that was
+ enough to set my mind at rest for the time being...)
+(Even though so much more happened after that...)
+(She'll get over it before long... I think.)
+(Ugh... It's cold today...
+ ...Let's go home...)
+(I was kidding myself...
+ In the end, Minazuki-san stayed
+ in a bad mood right up to graduation...)
+(As for Hikari, I never got to ask about Jun,
+ and we graduated with things still awkward...)
+(...The end of my high school
+ life kind of just fizzled out...)
+(...Well, it's no different now...)
+(But...)

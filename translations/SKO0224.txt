@@ -1,0 +1,872 @@
+１●Save
+２●Keep playing
+主人公: Mm...
+主人公: *Yawn*, I slept really well.
+    Okay, today's my date with Minazuki-san.
+(Minazuki-san came really early last week...
+ Maybe I'll go even earlier today and wait for her.)
+(Mm, at this rate I'll get there before Minazuki-san...
+ ...Huh? Yae-san?)
+主人公: Yae-saaan!
+Kaori: Oh... Good morning.
+主人公: Morning!
+    What are you doing, shopping by yourself?
+Kaori: Yes.
+主人公: I see. We can go out and have
+    fun now without feeling guilty.
+Kaori: Huh?
+主人公: Exams are over, I mean.
+Kaori: Hehe... That's true.
+主人公: What did you come to buy?
+Kaori: A present.
+主人公: Oh, are you giving it to someone?
+    Oh, is it for Shirayuki-san?
+Kaori: Huh?
+    Why for Shirayuki-san?
+主人公: I think it's Shirayuki-san's birthday today.
+Kaori: Is it?
+主人公: Huh? So it's not that...
+Kaori: You know a lot about it.
+主人公: Oh, Takumi's always going on about them,
+    so I ended up knowing everybody's birthdays.
+Kaori: Everybody's?
+主人公: Yeah, yours is May 20th, right?
+    Hikari's is June 25th,
+    and Minazuki-san's is December 2nd...
+Kaori: ...Minazuki-san's is December 2nd?
+主人公: Oh, yeah.
+Kaori: So that was a present.
+主人公: Huh? What was...?
+Kaori: The hair ornament she dropped the other day...
+主人公: Huh!?
+    H-How can you tell???
+Kaori: Mm... It's the birthstone for December 2nd.
+主人公: I-It is!?
+    So it's the December birthstone...
+Kaori: No, for December 2nd.
+主人公: Hm???
+Kaori: There's a stone and a flower for all 365 days.
+主人公: Wow, I didn't know that...
+Kaori: By that list, December 2nd is black coral,
+    so I thought she might have
+    been given it for her birthday...
+主人公: I see. That's some amazing detective work...
+Kaori: It's not really detective work...
+主人公: I see... So it was her birthstone...
+    ...What a coincidence.
+Kaori: Huh?
+主人公: Oh, no, um...
+    I-It's nothing.
+Kaori: Is it?
+主人公: So who are you buying for, Yae-san?
+Kaori: For Sakura-san...
+主人公: Sakura-san!?
+    Oh, that's right, you and Sakura-san are friends.
+Kaori: Yes.
+    We talk on the phone sometimes now.
+主人公: I see.
+    But why a present?
+Kaori: Yesterday we decided to give each
+    other presents to celebrate graduating.
+主人公: Hmm.
+    Have you decided what to give her?
+Kaori: Not yet...
+    Presents are difficult.
+主人公: Hahaha, you can say that again.
+    So you're going to take all day and look around?
+Kaori: Yes, that's the plan.
+主人公: That's nice, though.
+    As a way to spend the last Sunday of high school.
+Kaori: The last...
+    Now that you mention it, it is...
+主人公: I wonder if everybody's having fun today.
+Kaori: Oh, now that you mention it,
+    I saw Minazuki-san just now.
+主人公: Huh!? Already???
+Kaori: ???
+主人公: Oh...
+    um, well, good luck finding something.
+Kaori: Y-Yes...
+主人公: See you, Yae-san!
+(Oh, man, Minazuki-san's here already...?
+ She's so early...)
+主人公: Minazuki-san!
+Kotoko: Oh... Good morning.
+主人公: Morning!
+    You're early.
+Kotoko: Y-Yes, I suppose so.
+    You've come very early yourself.
+主人公: Yeah, because of what happened last week.
+Kotoko: Last week?
+主人公: That weird guy was talking to you.
+Kotoko: Oh...
+主人公: So today I meant to come
+    before you did and wait for you...
+Kotoko: I-I see...
+    But isn't this too early for that?
+    There are still forty minutes to go.
+主人公: If you put it that way,
+    you're early too, Minazuki-san.
+Kotoko: Th-That's...
+主人公: What?
+Kotoko: Oh, that's because my grandmother
+    wasn't back from her walk yet today.
+主人公: Your grandmother?
+Kotoko: Y-Yes.
+    She gives me all sorts of errands,
+    so I left while she was out.
+(Oh, the one on the intercom the other day...)
+主人公: Is she strict?
+Kotoko: ...I suppose so.
+    She's been even stricter these last two or three days.
+    Especially when I go out...
+主人公: Why?
+Kotoko: She was saying not to pick up any pests,
+    and that I've been letting my guard down.
+主人公: Huh?
+(Could that... be me she means?)
+Kotoko: I haven't the faintest idea what she means...
+主人公: I-I think she means
+    to watch out for guys
+    like that one last week...
+Kotoko: I wonder... if that's it.
+主人公: Oh, since we're here so early,
+    let's have lots of fun!
+Kotoko: Hehe, let's.
+(I wonder where we should go today...)
+主人公: Okay, let's go and see a movie.
+Kotoko: Yes, all right.
+Kotoko: ...This?
+主人公: Y-Yeah...
+Kotoko: ...I see.
+    Well, let's go in.
+主人公: Huh? Are you sure?
+Kotoko: Well, you want to see it, don't you?
+主人公: Oh, yeah, I guess...
+Kotoko: Then there's no use just standing here.
+    Let's go in.
+主人公: It really is all kids, isn't it...?
+Kotoko: It certainly is...
+主人公: Oh, you'll have something to drink, right?
+    I'll go and get it.
+１You want tea, right?
+２How about coffee?
+３Is cola okay?
+Kotoko: Yes.
+    You know me rather well.
+主人公: Hahaha, of course I do.
+    Okay, I'll go and get it.
+Kotoko: Oh, the money!
+主人公: It's fine, it's my treat today.
+Kotoko: I can't let you do that.
+    We're both students, aren't we?
+主人公: Mm... Well, if you put it like that...
+Kotoko: You must think I'm stiff, but still...
+主人公: I don't think that at all.
+Kotoko: Oh... Then let's do this.
+主人公: Huh?
+Kotoko: I'll treat you to yours.
+    So you treat me to mine.
+主人公: Ahaha, I like that.
+    Okay, I'll let you treat me, Minazuki-san.
+    Thanks for the drink!
+Kotoko: Hehe... Thank you.
+主人公: Okay, I'll go and get them.
+Kotoko: ...You're telling me to drink that?
+主人公: Huh?
+Kotoko: Are you picking a fight with me?
+主人公: Um...
+Kotoko: Haaah, it's torture... An absolute nightmare...
+主人公: Huh?
+Kotoko: Well, I'll be leaving!
+主人公: Oh, w-wait! It was a joke!
+    You want tea, right?
+Kotoko: Oh... it was a joke?
+主人公: Oh, o-of course it was... Hahaha...
+Kotoko: ...It isn't the least bit funny.
+主人公: Anyway, I'll go and get it, so wait here!
+Kotoko: Mm... I'm sorry, but could you make it tea?
+主人公: Oh, you don't like cola?
+Kotoko: You still haven't grasped what I like?
+主人公: ...Sorry.
+    Okay, I'll go and buy you some tea!
+(What should I have...?
+ If I picked coffee, she'd probably kill me...
+ I'll have the same as Minazuki-san.)
+主人公: Sorry to keep you waiting,
+    Minazuki-san! ...Hm?
+Girl: Hic... hic... uu...
+Kotoko: I'll stay here with you...
+    so don't cry anymore, okay?
+Girl: Uu... Waaah, waaah.
+主人公: What's wrong?
+Kotoko: It seems she got separated from her mother.
+主人公: Huh? In a movie theater?
+    You'd think she'd hear her crying...
+    Maybe she was left behind on purpose?
+Kotoko: That isn't funny.
+主人公: Sorry...
+Girl: Waa... Waaah, Mommyyy!!
+    Waaaaah!!!
+Kotoko: It's all right,
+    I'm sure your mommy will be here soon.
+    Shall we have a talk until then?
+Girl: Uu... hic, hic...
+Kotoko: Oh, I know.
+    What's your name?
+    Will you tell your big sister Kotoko?
+Girl: Uu... sniff...
+    Um... I'm... Ayano...
+Kotoko: Oh, so your name's Ayano-chan?
+    Do you like Godriller, Ayano-chan?
+Girl: Yeah, I do... sniff...
+    Me and Godriller... hic...
+    we're gonna beat up the bad guys... sniff...
+Kotoko: Wow, you're a girl, and you're so cool.
+    If a bad guy comes,
+    will you protect me too?
+Girl: Yeah... I'm gonna protect everybody...
+Kotoko: Then you mustn't cry.
+    A champion of justice has to be a strong girl,
+    no matter what, you know?
+Girl: O-Okay... hic...
+Kotoko: Good.
+    Then will you promise me something, Ayano-chan?
+Girl: ...What...?
+Kotoko: That you'll wait
+    for your mommy without crying,
+    and you'll grow up strong and protect us all.
+Girl: Yeah! I promise.
+Kotoko: Then shall we pinky swear?
+Kotoko: Pinky swear, and if you lie,
+    you'll swallow a thousand needles! There!
+Kotoko: Hehehe...
+Girl: Hehe...
+Woman: Ayanooo!
+Girl: Big sister Kotoko!
+    Bye-byeee!!
+Kotoko: Bye-byeee!
+主人公: ...
+Kotoko: ...What?
+主人公: Oh, no, I was just impressed by
+    how good you are at cheering up kids.
+Kotoko: I-I'm not at all.
+    It was the first time I've ever
+    been with a small child like that...
+主人公: Huh? Really??
+Kotoko: Yes.
+    I was desperate, believe it or not.
+主人公: I see...
+Kotoko: ...Oh, thank you for the tea.
+主人公: Sure.
+    Here you go.
+(Minazuki-san... might be bored with this movie...)
+主人公: Weren't you bored?
+Kotoko: Well, by the movie itself... yes.
+主人公: Oh, I knew it.
+    Sorry...
+Kotoko: It's nothing for you to apologize for.
+    And the way the children reacted was fun,
+    so I enjoyed it.
+主人公: The children?
+Kotoko: Yes.
+    Children's reactions are so honest.
+    They hold their breath when %x is in danger...
+主人公: And cheer when he beats the enemy...?
+Kotoko: Hehe, exactly.
+    I envy them...
+    Being able to show it so honestly...
+主人公: Aren't you pretty honest yourself?
+Kotoko: What?
+主人公: I mean, your mood always shows
+    on your face, and you get mad right away...
+Kotoko: ...
+主人公: Oh... See?
+Kotoko: ...Idiot.
+主人公: ???
+Kotoko: ...In my case, it's a different kind of honesty...
+主人公: Huh?
+Kotoko: I-It's nothing!
+(Minazuki-san...?)
+主人公: Want to go to the bowling alley?
+Kotoko: Hmm...
+    All right. Let's go.
+(Which one should we do...?)
+１Bowling
+２Billiards
+主人公: Now that we're at a bowling alley,
+    we've just got to go bowling.
+Kotoko: All right.
+    But as I'm sure you know,
+    I'm not good at it.
+主人公: Yeah, I know.
+Kotoko: ...You don't mince words. I feel as if I'd
+    been cut down with one stroke of a sword.
+主人公: Oh, sorry.
+Kotoko: I'm joking.
+    Come on, let's go in.
+主人公: Okay, maybe I'll show you what I can do.
+Kotoko: Oh, I look forward to it.
+    Well, there's no point in living if
+    you've no strong points at all.
+主人公: Ugh...
+Kotoko: In my case, I understand it in my head,
+    but my body won't move.
+    Is my brain wired badly, I wonder?
+主人公: Doesn't that just
+    mean you're bad at sports?
+Kotoko: ...
+主人公: S-Sorry.
+    It looks like I said something I shouldn't have again...
+Kotoko: The mouth is the source of all woe.
+    Or shall I pull out your tongue
+    before the King of Hell does...?
+主人公: N-No, I wouldn't dream of it.
+Kotoko: Hehe...
+    Well, let me see how good you are.
+主人公: Okay, just watch me!
+主人公: Whew... You sure get thirsty after exercise.
+Kotoko: Yes, I'm parched too.
+    This is harder work than I thought.
+    I think I'll have sore muscles tomorrow.
+主人公: Ahaha, yeah.
+    The stairs are going to hurt tomorrow, aren't they?
+Kotoko: ...Probably.
+主人公: Okay, I'll go and get us some drinks.
+Kotoko: Thank you.
+    Oh, here, the money.
+主人公: Yeah. Oh, tea will do, right?
+Kotoko: It isn't that tea "will do." I want tea.
+主人公: Okay, okay.
+(Now, what should I have...?
+ ...Huh? Geh!
+ I'm out of change...)
+主人公: Here you go, Minazuki-san.
+Kotoko: Thank you.
+    ...Oh, only one...?
+主人公: Oh, I don't really need one...
+Kotoko: But you said that you were thirsty too,
+    didn't you?
+主人公: Yeah, well...
+Kotoko: ...You ran out, didn't you?
+主人公: Huh?
+Kotoko: Of change.
+主人公: Haha... You're sharp, Minazuki-san.
+    Yeah, that's what it was...
+Kotoko: I knew it...
+    You could have gotten some change.
+主人公: Oh, right!
+    Okay, I'll be right back!
+Kotoko: ...Honestly, you've no presence of mind.
+    Never mind.
+    If you don't mind tea, shall we share it?
+主人公: Whaaat!?
+Kotoko: Wh-What's that reaction for!
+主人公: Oh... Well, I mean...
+Kotoko: I can't drink all this by myself.
+    ...If you don't want to, that's fine.
+主人公: I do want to. I'm honored!
+Kotoko: ...What's that about?
+主人公: An indirect kiss with Minazuki-san!
+Kotoko: Give it back!!
+主人公: I-I'm only kidding!
+    Thanks for the tea!
+    Gulp, gulp, gulp...
+Kotoko: ...
+主人公: Pwaaah! That's good!!
+    Oh, sorry... I drank first.
+Kotoko: What a shameless man...
+主人公: Hahaha... I got carried away...
+    But that was good.
+    It really brings you back to life!!
+Kotoko: You're too smooth by half.
+    Hehe...
+主人公: Yeah, I can't wait to show my stuff.
+Kotoko: Oh?
+    You sound very sure of yourself.
+主人公: Oh, well... a little...
+Kotoko: My, I look forward to it.
+主人公: T-To what?
+Kotoko: To your skill at billiards.
+    Perhaps I'll put a little spirit into it as well.
+主人公: Haha, it's not like we're having a match.
+Kotoko: No?
+    That's a pity.
+主人公: Then want to bet something on it?
+Kotoko: ...I detest gambling.
+主人公: Oh, you do? You're really
+    serious about things like that, aren't you?
+Kotoko: ...Well, pardon me.
+    I'm a stiff sort of person, I know.
+主人公: It's a compliment.
+Kotoko: I-Is it...?
+主人公: Yeah.
+Kotoko: ...Then I'll let it pass as one.
+    Now, let's begin.
+主人公: Yeah.
+主人公: You're good at this, Minazuki-san.
+Kotoko: W-Was I?
+主人公: Yeah.
+    Your cue was actually hitting the ball...
+Kotoko: ...Isn't that the very least you'd expect?
+主人公: Hahaha...
+Kotoko: But this takes your head more than your body,
+    so I can manage it somehow.
+主人公: I see.
+Kotoko: So I just can't help getting absorbed in it.
+主人公: Hahaha, your eyes were bloodshot.
+Kotoko: No!?
+主人公: I'm kidding.
+Kotoko: I-Idiot!
+    I believed you!!
+主人公: But you looked like you were having fun.
+Kotoko: ...What?
+主人公: You seemed kind of excited,
+    Minazuki-san, so I started having fun too.
+Kotoko: W-We came all this way to play.
+    If I don't have fun, it's a waste of the fee.
+    Th-That's why.
+主人公: Uh, o-okay???
+Kotoko: I'd be having fun no
+    matter who I came with.
+主人公: ???
+    Why are you getting so worked up?
+Kotoko: ...I'm not.
+主人公: You're not?
+Kotoko: No, not one little bit.
+    I'm perfectly calm.
+主人公: Hmm???
+Kotoko: ...What is it?
+主人公: Mm, nothing.
+(She didn't look... calm to me...)
+Kotoko: What do you intend to do now?
+主人公: Yeah, we've still got plenty of time...
+    Oh, I know.
+    Want to walk around the shopping street?
+Kotoko: Mm... Yes, I don't mind.
+Kotoko: Oh, this indigo-dyed shop curtain is nice...
+主人公: Oh, yeah.
+    It looks like your kind of thing.
+Kotoko: Hehe, even in a shop like this,
+    the Japanese things don't look out of place.
+主人公: Little Japanese things like that make
+    a room feel peaceful, don't they...?
+Kotoko: Yes, they're calming.
+    ...Oh?
+主人公: What's wrong?
+Kotoko: This incense burner is lovely...
+主人公: An incense burner?
+Kotoko: Yes, I've been very fond of incense lately.
+    I suppose it's a sort of tranquilizer.
+主人公: Oh, so that's why...
+Kotoko: What?
+主人公: Oh, I was thinking that you
+    always smell so nice, Minazuki-san.
+Kotoko: What?
+主人公: Like your hair.
+    It has a really nice scent,
+    but it's not like shampoo, either...
+Kotoko: ...There's something indecent about that.
+主人公: I-I didn't mean it that way...
+Kotoko: ...I wonder about that.
+主人公: Really.
+    ...Oh, by the way.
+Kotoko: Hm?
+主人公: That hair ornament, you kept it with you.
+    The one I gave you for your birthday.
+Kotoko: ...W-Well,
+    of course I did.
+    I'd never treat something I was given carelessly.
+主人公: So I hear.
+Kotoko: Even if the giver was some fool or other.
+主人公: Hahaha, that's just how you'd put it.
+Kotoko: ...That hair ornament...
+    Did you choose it seriously...?
+主人公: Huh?
+Kotoko: ...You just grabbed something, I knew it.
+主人公: N-No, I didn't!
+    I thought about it and picked
+    one with your birthstone in it.
+Kotoko: My birthstone?
+(Oh... I told a lie.
+ I only just heard about it from Yae-san today...)
+主人公: Y-Yeah... They say the birthstone
+    for December 2nd is black coral.
+Kotoko: ...Do they? I thought December's
+    was turquoise, if I remember rightly.
+主人公: Oh, it's the birthstone for December 2nd.
+Kotoko: For the 2nd...?
+    They go into that much detail?
+主人公: Yeah... it looks that way...
+Kotoko: I see...
+    Did you really know that when you gave it to me?
+(Geh...
+ Did she notice that I lied?)
+主人公: Um...
+Kotoko: ...You're more attentive than I thought.
+主人公: Huh?
+Kotoko: Hehe... I'm very happy.
+主人公: Y-You are?
+    Haha, that's good...
+Kotoko: Yes.
+    Even if it's a lie.
+主人公: Ugh...
+Kotoko: Hehehe, I'm joking.
+    Thank you.
+主人公: B-But black coral is just like you.
+    I heard what the stone means the other day,
+    and it made sense.
+Kotoko: Hmm, so they have meanings.
+    And what was it?
+主人公: Yeah, it's calm and composure.
+Kotoko: What...?
+主人公: See? It's just like you, isn't it?
+Kotoko: ...Is that... how I look?
+主人公: Yeah.
+Kotoko: I see...
+主人公: But only on the surface... I guess.
+Kotoko: What?
+主人公: On the outside
+    you look calm and steady,
+    but I think you're kind of different on the inside...
+Kotoko: ...
+主人公: Especially lately.
+    You've been a long way from calm and composed.
+Kotoko: ...
+    ...And whose fault is that?
+主人公: Huh?
+Kotoko: ...It's nothing.
+主人公: Minazuki-san?
+Kotoko: Well, I like that hair ornament,
+    so I suppose I'll go on taking care of it.
+主人公: Oh, yeah, please do.
+Kotoko: ...Yes.
+(Now, what should we do next...?)
+１Let's drop in at the teahouse
+２I'll walk Minazuki-san home
+３Maybe I'll go home
+主人公: Hey, want to drop in at the teahouse?
+Kotoko: Yes, let's.
+    As a matter of fact, I'm hungry.
+主人公: Oh,
+    they've got a big eater fair on there now.
+Kotoko: A big eating contest?
+    What on earth is that?
+主人公: Mm, if you finish five giant bowls
+    of anmitsu in thirty minutes, it's free.
+Kotoko: ...Just thinking of it gives me heartburn.
+主人公: It's a fun idea, though.
+    I wonder if anybody's trying it?
+    I'd like to see that...
+Kotoko: ...And?
+主人公: Huh?
+Kotoko: Surely you don't intend
+    to make me do such a thing?
+主人公: Oh, well,
+    you said you were hungry, didn't you?
+Kotoko: Yes...
+主人公: You like sweet things, don't you?
+Kotoko: I do.
+主人公: Then...
+Kotoko: No! Don't be ridiculous.
+    Sweets are works of art,
+    for savoring in a happy mood.
+主人公: O-Oh...
+Kotoko: Being made to rush through
+    that much would be nothing but torture.
+主人公: I-It would?
+    But you said you were hungry...
+Kotoko: There's a limit!
+    I'd get an upset stomach if I ate that much,
+    and it would be bad for my skin.
+主人公: But if you finish it,
+    they'll hang your framed photo in the shop.
+Kotoko: Then even more so, no!
+主人公: And the prize is a free pass for an
+    anmitsu and tea set, good for a whole year.
+Kotoko: Oh...?
+主人公: See? Sounds good, doesn't it?
+Kotoko: ...
+主人公: Oh, do you feel like trying it now?
+Kotoko: No!
+主人公: Tch, and I thought you'd do it,
+    Minazuki-san.
+Kotoko: What did you say?
+主人公: I was joking...
+Kotoko: Honestly...
+主人公: But the free pass is for two people...
+Kotoko: ...Do you want to be killed?
+主人公: Oh, no...
+主人公: Um,
+    maybe I'll have the tokoroten and tea set...
+Kotoko: Will you?
+    Then I'll have...
+主人公: The anmitsu?
+Kotoko: ...Shall I pull your tongue out?
+主人公: Ugh...
+Clerk: Are you ready to order?
+主人公: Oh, a tokoroten set.
+Kotoko: I'll have...
+主人公: ...
+Kotoko: ...Sweet red bean soup and tea,
+    please.
+Clerk: Certainly.
+主人公: Sigh... The free pass...
+Kotoko: And do you happen to have any pincers here?
+Clerk: Pardon???
+    You mean... pliers?
+Kotoko: Yes. If you haven't,
+    a pair of cutting shears would do as well.
+Clerk: Oh, um...
+    I'll go and check...
+主人公: ...
+Kotoko: ...
+主人公: Hey, why do you want pliers?
+Kotoko: Hehehe,
+    I thought I'd rip out your tongue if you
+    bring up that big eater business again.
+主人公: Eek!?
+Kotoko: Oh? Is something the matter?
+主人公: N-No...
+Kotoko: ...
+主人公: ...
+Kotoko: ...You're very quiet.
+主人公: A-Am I?
+(She sounds like she'd really do it...
+ She's totally back to the usual Minazuki-san...
+ Well, that's good.)
+Clerk: I'm sorry, it seems we don't have any...
+Kotoko: Oh, I see.
+    Then never mind.
+Clerk: All right.
+主人公: ...
+(Haah... I'm saved...)
+(Maybe I should have tried it myself??
+ But I bet I'd get a stomachache...)
+Kotoko: Thank you for the meal.
+主人公: Whew, that was good.
+Kotoko: Yes.
+    It puts you in rather a happy mood.
+主人公: Shall we go home while we're still happy?
+Kotoko: Yes, let's.
+Clerk: Thank you very much!
+主人公: I'll walk you home.
+Kotoko: Oh, that's all right.
+    It's still early...
+    and my grandmother has her eye on me...
+主人公: ...O-Oh, she does?
+    "Congratulations!!
+    You're the first person to clear it!!"
+Kotoko: Oh, that seems to be from the teahouse.
+主人公: Oh, somebody cleared the challenge.
+Kotoko: Yes.
+    So there really are people who try it.
+主人公: I wonder what they're like?
+    Somebody who can finish five giant
+    bowls of anmitsu in thirty minutes...
+主人公: Well, it's not humanly possible, is it?
+Kotoko: ...And you wanted me to attempt that?
+主人公: Oh, ahaha...
+    ha... Sorry...
+Manager: Here you are!
+    We present you with the one-year
+    free pass for our anmitsu set!
+(Hm??)
+Manager: Thank you very much!
+Junichiro: Ah...
+主人公: J-Jun!?
+Junichiro: ...
+Kotoko: ...Hello.
+Junichiro: !?
+主人公: You're amazing.
+    You actually ate it all.
+Junichiro: ...
+主人公: I really respect you.
+Junichiro: ...You... What are you doing...?
+主人公: Huh?
+Kotoko: ...
+Junichiro: ...
+主人公: ???
+Kotoko: ...
+Junichiro: ...
+主人公: Wh-What?
+Junichiro: ...
+主人公: ...It looks like Jun's still mad at me...
+Kotoko: ...
+主人公: Oh, sorry.
+    Things are bad between me and Jun right now,
+    or I guess, he's mad at me.
+主人公: I guess I made you feel awkward.
+Kotoko: ...
+主人公: ...Minazuki-san?
+Kotoko: Oh, I'm sorry.
+    ...Well, I'm going home.
+主人公: Oh, o-okay...
+    Take care...
+Kotoko: Yes...
+主人公: ???
+(Jun really does hate me, doesn't he? And Minazuki-san
+ suddenly started acting strange, too...)
+主人公: Haaah,
+    it was such a fun date,
+    but it didn't end very well...
+主人公: Well, shall we head home?
+Kotoko: ...Yes, let's.
+主人公: I'll walk you home.
+Kotoko: Oh, that's all right.
+    It's still early.
+主人公: Mm... But wouldn't you hate it
+    if some weird guy talked to you again?
+    So I'll walk you.
+Kotoko: Hehe, thank you.
+    Then I'll accept your kind offer.
+    But... it's still quite early, isn't it?
+主人公: What is?
+Kotoko: I mean... the time.
+１Want to go for a little walk, then?
+２Your grandma's watching, right?
+３There's a show I want to watch
+Kotoko: What?
+主人公: Oh, maybe it's too cold for a walk...
+Kotoko: ...I don't particularly mind.
+主人公: Really?
+    Then want to go over to Central Park?
+Kotoko: Yes.
+Kotoko: That's true, but...
+主人公: But yeah, you're right.
+    It's still early,
+    so shall we take the long way home?
+Kotoko: ...Yes.
+主人公: Then let's go home
+    by way of Central Park.
+Kotoko: Hehehe, all right.
+(Oh, she looks happy...
+ I guess she wanted to have some more fun?)
+Kotoko: I see...
+    Well, I'll say goodbye here.
+主人公: Huh?
+Kotoko: There's a program you want to watch,
+    isn't there? Then why don't you hurry home?
+主人公: Oh, I've got time to walk you home.
+Kotoko: No, thank you.
+    I won't let my guard down this time.
+主人公: Huh?
+Kotoko: I'll take care on my way home
+    not to be spoken to by any vulgar men.
+主人公: But...
+Kotoko: I don't know what program it is,
+    but if it's so precious,
+    go and cling to your television set!
+Kotoko: Well then, goodbye!
+(It looks like I made her mad...)
+(...I wonder why?)
+(Now I know why.
+ So well it hurts...)
+(Well, that just shows how
+ delicate her feelings were then...
+ Torn between Hikari and me...)
+(It was my fault for not noticing...)
+(In the end, I went to graduation with things
+ still awkward with both of them...)
+(And then a year went by...)
+Kotoko: ...There are plenty of couples
+    here even when it's this cold.
+主人公: Yeah...
+Kotoko: Hehe...
+主人公: What?
+Kotoko: We had this same conversation here before.
+主人公: Oh, yeah, we did.
+    It's a good date spot,
+    where two people can take it easy.
+主人公: But a lot of the couples
+    are really close together today.
+Kotoko: How can they walk, clinging like that...?
+主人公: Hahaha, you can say that again.
+    I guess it's because it's cold...
+    But it does look warm.
+Kotoko: ...
+主人公: Body heat really warms you up, right?
+主人公: Wh-What?
+Kotoko: ...Nothing.
+主人公: Oh, you know, when you're under the covers,
+    your own body heat warms you up, right?
+Kotoko: ...
+主人公: Don't worry,
+    I'm not going to ask to cling to you.
+Kotoko: ...I-I know that.
+    I'm sure I wouldn't be good enough for you.
+主人公: Huh?
+Kotoko: ...I-It's nothing!
+主人公: ???
+Kotoko: ...
+主人公: Did you just take a step away from me?
+Kotoko: ...Did I?
+主人公: Ahaha, you do go to extremes sometimes.
+Kotoko: Well, I beg your pardon.
+主人公: Hm?
+主人公: ...Oh, Hikari?
+Kotoko: What...?
+Hikari: Ah...
+主人公: Huh? Were you out running?
+Hikari: Yeah!
+    The weather's so nice today,
+    it made me want to run.
+主人公: Oh, really?
+    But you're always running lately.
+Hikari: Huh?
+    ...A-Am I?
+Kotoko: ...
+Hikari: Oh, you two were out together?
+主人公: Yeah...
+Hikari: Aha, I see.
+    It looks like you had fun, both of you.
+Kotoko: ...Y-Yes...
+Hikari: Haaah, I'm so glad.
+主人公: Huh?
+Hikari: Oh, no, it's nothing.
+Kotoko: ...
+主人公: Are you going to run some more?
+Hikari: Yeah!
+    I'm thinking of doing about five more laps.
+主人公: I see.
+    You're really working hard, Hikari.
+Hikari: Ahaha, I'm only running because I like it.
+    Well, see you both tomorrow!
+主人公: Yeah.
+Hikari: Bye-bye!
+Kotoko: ...
+Hikari: Bye-bye, Kotoko.
+Kotoko: Oh, yes... Good luck.
+Hikari: Yeah!
+主人公: Hikari really
+    does run a lot lately.
+Kotoko: ...Yes, she does.
+主人公: But she looks like she enjoys it,
+    and it keeps her fit.
+    Running's a good hobby for her.
+Kotoko: ...She's running so she won't have to think.
+主人公: Huh? About what?
+Kotoko: ...
+主人公: ...Minazuki-san?
+Kotoko: ...Oh,
+    e-even I don't know that much.
+主人公: You don't?
+Kotoko: ...No.
+    Shall we go home soon?
+主人公: Oh, yeah.
+    Okay, let's go.
+Kotoko: Yes...
+主人公: Shall we head home?
+Kotoko: What...?
+主人公: I had fun today.
+Kotoko: ...Yes, so did I, but...
+主人公: Okay, see you tomorrow!
+Kotoko: ...Goodbye.
+(...)
+(Minazuki-san looked kind of lonely...
+ Did she want to have some more fun...???)
+(Of course that wasn't it...
+ Why couldn't I see it then?
+ How other people feel...)
+(Anyway, that was how the last day
+ off of my high school life ended...)

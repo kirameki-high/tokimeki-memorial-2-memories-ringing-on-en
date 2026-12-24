@@ -1,0 +1,224 @@
+１●Save
+２●Keep playing
+(Mm... I'm getting tired of this game...)
+主人公: Hm? Who could it be...?
+主人公: Yes, hello?
+???: Oh...
+１Oh, Minazuki-san?
+２Who's calling, please?
+３Hikari?
+Kotoko: Yes...
+主人公: What's wrong?
+Kotoko: I wanted to apologize... for the other day...
+主人公: Oh, you didn't have to call just for that.
+Kotoko: ...I suppose not.
+    ...Hehehe.
+主人公: Wh-What?
+Kotoko: You knew right away it was me.
+主人公: Hm?
+Kotoko: On the phone.
+主人公: Oh, well, I can tell as soon as I hear your
+    voice. And I'd been kind of wondering about you...
+Kotoko: What?
+主人公: Oh, um...
+    I wondered if you were okay after that.
+Kotoko: ...I see... So you were worried about me.
+主人公: Yeah...
+Kotoko: This is... Minazuki...
+主人公: Oh, Minazuki-san?
+Kotoko: I'm sorry to... call you out of the blue...
+主人公: It's fine.
+    I had nothing to do and I was bored anyway.
+Kotoko: I see...
+主人公: So, what is it?
+Kotoko: Oh, I wanted to apologize for the other day...
+主人公: Oh, you didn't have to call just for that.
+Kotoko: No... but still, I thought I should.
+主人公: I see...
+???: !?
+主人公: Oh, it's not?
+???: ...
+主人公: Hello?
+(Beep, beep, beep...)
+主人公: Huh? She hung up???
+主人公: Mm, wait a second...
+(...)
+(Ah!? Was that voice just now... Minazuki-san!?)
+(Oh no, that was awful of me...
+ I've got to call Minazuki-san back and apologize.)
+(...)
+(It's no good... Nobody's answering...)
+(...)
+Grandmother: Hello, this is the Minazuki residence.
+(Oh... it's her grandmother.)
+主人公: Oh, wrong number!
+(Oh, well. I got it wrong,
+ and there's nothing I can do about it now.)
+(Why did I have to go and mistake Minazuki-san's
+ voice for Hikari's, of all people...?)
+(I can't say it was only because of that,
+ but we never did have a proper
+ talk before graduation...)
+(Not with Minazuki-san, and not with Hikari...)
+(And so I graduated,
+ without anything having changed...)
+(But still...)
+Kotoko: ...
+主人公: ...What's wrong?
+Kotoko: Oh... I'm sorry.
+    I'm not very good on the telephone...
+主人公: You're not?
+    ...Hey, can you come out now?
+Kotoko: What?
+主人公: You're not good on the phone, right?
+Kotoko: Y-Yes...
+主人公: Then come to the neighborhood park.
+    I'll be waiting for you.
+Kotoko: ...All right.
+(Okay, I'd better hurry and get going...)
+(...Isn't Minazuki-san here yet?)
+Kotoko: %e.
+Kotoko: I'm sorry to have made you come out here.
+主人公: What are you talking about?
+    I was the one who asked you out here, remember?
+Kotoko: Oh, y-yes, that's right. But...
+    I was the one who made you do it...
+    I'm sorry.
+主人公: Haha... You're being kind of funny.
+Kotoko: What?
+主人公: Lately you're
+    always apologizing to me.
+Kotoko: A-Am I?
+主人公: Yeah.
+    It kind of throws me off.
+Kotoko: ...Well, pardon me.
+主人公: There, that's it.
+    That's more like you, Minazuki-san.
+Kotoko: What?
+主人公: Oh, sorry if I offended you.
+    But I meant it as a compliment.
+    I feel better when you're like that.
+Kotoko: Hehe, thank you...
+主人公: Hahaha...
+Kotoko: ...It's cold, isn't it?
+主人公: Yeah, it is.
+    ...Are you okay?
+Kotoko: Yes.
+    Exams are over now,
+    so it won't matter if I catch a little cold.
+主人公: Oh, you shouldn't take colds lightly.
+    They can turn into something awful...
+    and it's no fun being sick.
+Kotoko: Hehe...
+    That's true. But...
+主人公: Hm?
+Kotoko: ...I'd think it was divine punishment, in its way.
+主人公: Huh?
+Kotoko: ...Oh,
+    I'm babbling nonsense.
+    Maybe I've caught a cold already.
+主人公: A-Are you okay!?
+Kotoko: I'm joking.
+主人公: Oh, is that all...
+Kotoko: Hehehe...
+主人公: You really had me worried.
+Kotoko: ...You're a dense,
+    simple-minded, pathetic man,
+    but you can be strangely kind, can't you?
+主人公: Is that a compliment?
+Kotoko: Hehe... Who knows?
+主人公: Ugh...
+Kotoko: ...The other day, too.
+主人公: Huh?
+Kotoko: The other day...
+    I let you see me in quite a state.
+主人公: Hm?
+Kotoko: Bursting into tears like that...
+１Ask her what happened
+２Tell her I was bewildered
+３Ask nothing
+主人公: Is it okay if I ask you what happened?
+Kotoko: ...
+主人公: Oh, if you don't want to say, that's fine.
+    It's just, it's been on my mind.
+Kotoko: ...I'm sorry.
+    It's a problem inside myself...
+主人公: O-Oh, right.
+Kotoko: I know it's selfish of me to say
+    so after causing you all that trouble...
+主人公: No, it isn't.
+    I think everyone has times like that.
+Kotoko: ...Thank you.
+主人公: Yeah, to be honest, I was bewildered.
+Kotoko: ...I suppose you were.
+主人公: I didn't know what to do.
+    Inside, I was really flustered.
+Kotoko: Hehehe...
+    Anyone would be,
+    if someone cried on them for no reason...
+主人公: Sorry...
+Kotoko: Oh, really... Why are you the one apologizing?
+主人公: Huh? Oh, no reason, really.
+Kotoko: ...It seems to have seeped into your bones.
+主人公: Huh?
+Kotoko: Apologizing to me...
+主人公: Huh? D-Do you think so?
+Kotoko: Hehehe...
+主人公: ...
+Kotoko: I'm sure I'm just a little unsettled.
+主人公: Hm?
+Kotoko: You know we graduate soon,
+    don't you?
+    So maybe my feelings are a little unsettled...
+主人公: Oh, that's not only you, Minazuki-san.
+Kotoko: What?
+主人公: When I think about graduation,
+    I can't settle down either...
+Kotoko: I see... Of course.
+主人公: Yeah...
+Kotoko: When I think that high school is going
+    to be over, it makes me feel sad, somehow...
+主人公: But don't they say that when
+    something ends, something else begins?
+Kotoko: Hehe... That's a rather corny line.
+主人公: I-Is it?
+Kotoko: But I envy you that simple-mindedness of yours.
+主人公: Ugh...
+Kotoko: Oh, it's a compliment.
+主人公: It's hard to take it as one...
+    The way you put it...
+Kotoko: Hehe, and that was the highest
+    compliment I could possibly pay you.
+主人公: Was it really?
+Kotoko: You ought to be more honest.
+主人公: Hahaha, you're right.
+    Okay,
+    I'll be honest and take it as a compliment.
+Kotoko: ...What a simple man.
+主人公: Huh?
+Kotoko: Hehe, I'm joking.
+主人公: Oh, come on...
+Kotoko: Hehehe...
+主人公: Hey, Minazuki-san.
+Kotoko: What?
+主人公: Are you free tomorrow?
+Kotoko: What?
+    Yes, I have nothing in particular planned.
+主人公: Let's go out and blow off some steam!
+Kotoko: Mm... Let's.
+主人公: Okay, it's settled!
+    It's our last Sunday of high school,
+    so let's have all the fun we can.
+Kotoko: Yes.
+Kotoko: ...Thank you for today.
+    I'll be looking forward to tomorrow.
+主人公: Yeah, me too.
+Kotoko: Well, until tomorrow.
+主人公: Yeah.
+(Okay, I'm going to have all the fun I can tomorrow!)
+(I felt strangely refreshed then,
+ and I was all fired up...)
+(Even though the real problem wasn't solved at all,
+ and I didn't even understand it...)
+(Anyway, the next day was
+ my date with Minazuki-san...)

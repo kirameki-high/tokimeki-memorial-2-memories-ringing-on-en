@@ -1,0 +1,727 @@
+１●Save
+２●Keep playing
+(That day, I started by going to thank the principal
+ for carrying me to the nurse's office...)
+(Okay, I've got to go and thank the principal
+ for yesterday during lunch break.)
+(...)
+(...)
+(Huh? Isn't he here...?)
+(...I guess he's not...
+ I'll come back later...)
+Kasumi: %e.
+Kasumi: Oh...
+主人公: Oh, Sensei.
+Kasumi: Are you feeling all right now?
+主人公: Oh, yeah.
+    Sorry for all the trouble yesterday...
+Kasumi: Don't worry about me.
+    Oh, did you come to thank the principal?
+主人公: Yeah...
+    But it looks like he's not in...
+Kasumi: He hadn't come to school yet today.
+    I wonder where he can have gone...
+主人公: I see...
+    Then I'll come back later.
+Kasumi: All right.
+    ...Hehehe.
+主人公: Wh-What?
+Kasumi: Oh, I'm sorry.
+    I just remembered yesterday.
+主人公: Huh? Me getting carried in?
+Kasumi: Yes.
+    I know it's wrong of me when you'd collapsed,
+    but... I'm sorry.
+主人公: W-Was I doing
+    something weird?
+Kasumi: No, not you,
+    the principal.
+    I was thinking how young he still is.
+主人公: Huh?
+Kasumi: He came carrying
+    you to the nurse's office
+    tucked under one arm.
+主人公: H-He did?
+Kasumi: Even I was surprised by that.
+主人公: The principal
+    does look tough.
+Kasumi: Yes.
+    But he really ought to think of his age...
+Bakuretsuzan: Ahem, a-hem.
+主人公: Ah...
+Kasumi: P-Principal.
+    Good morning.
+Bakuretsuzan: Hm, good morning.
+主人公: Good morning, sir.
+Bakuretsuzan: Hm, it's you.
+    And how are you feeling?
+主人公: Oh, yes, sir.
+    I'm as fit as a fiddle today.
+    Thank you very much.
+Bakuretsuzan: Is that so,
+    is that so?
+    Still, the youth of today are far too feeble...
+主人公: Huh?
+Bakuretsuzan: I could lift a lad
+    like you with one finger.
+    Put a little more meat on those bones.
+主人公: Aha... hahaha...
+    That's our principal for you.
+Bakuretsuzan: Hm?
+    Gah hah hah hah hah...
+    ...Ugh...
+Kasumi: P-Principal?
+    Is something wrong?
+Bakuretsuzan: Hmm, it is nothing.
+    Ahem, well, I have work to do as well,
+    so I shall take my leave.
+主人公: Oh, yes, sir.
+    Thank you so much, sir.
+Bakuretsuzan: Hm, apply yourself well.
+    Gah hah hah...
+Bakuretsuzan: Hah hah hah...
+    Ugh...
+Kasumi: ...
+主人公: ...Is he going to be okay, the principal?
+Kasumi: ...I wonder.
+主人公: ...He reeked of pain patches, didn't he?
+Kasumi: I suppose it's from
+    carrying you yesterday...
+Homura: Whatcha dooooin'?
+主人公: Oh, Akai-san.
+    Are you here to see the principal?
+Homura: Heheh, I'm gonna take on
+    Kazumi-chan at spinning tops today.
+主人公: Oh, really?
+    But the principal's a bit...
+Homura: Hm? What?
+Kasumi: I don't think he should overdo it...
+Homura: Why not?
+主人公: Um...
+Homura: Hmmm, I dunno what you're on about,
+    but anyway, lemme through.
+Homura: Yo, Kazumi-chan,
+    I brought my tops, so let's play.
+Bakuretsuzan: Oho, is that so,
+    is that so? Ugh...
+Homura: Hey, what's wrong?
+Bakuretsuzan: Ahem, no, that is to say...
+Homura: Ugh, ya stink of pain patches!!
+    Man, that's pathetic.
+    Did your back give out?
+Bakuretsuzan: Yesterday I lifted some... heavy baggage.
+(Baggage...???
+ Does he mean me??)
+Homura: Aargh, can't be helped, I guess.
+    C'mon, I'll give ya a rubdown.
+Bakuretsuzan: Ah, would you, would you...?
+    Ugh... Ow ow ow ow!
+    Homura, a little more, gently...
+Homura: Hm, like this?
+Bakuretsuzan: Owowowow...
+Kasumi: ...
+主人公: ...
+Kasumi: It seems he did overdo it.
+主人公: Yeah, it looks that way...
+Kasumi: Oh, that's right,
+    did you thank Minazuki-san properly too?
+主人公: Huh?
+    Oh... no, not yet...
+Kasumi: I see...
+主人公: ...
+Kasumi: ...%e?
+主人公: Oh, I'll do it later, I promise.
+Kasumi: Good.
+    But thank her as soon as you can, all right?
+主人公: Yeah...
+Kasumi: She was very worried and stayed with you
+    yesterday, and she seemed strange earlier...
+主人公: Huh?
+Kasumi: She was sort of in a daze.
+    She didn't seem like the usual Minazuki-san.
+(Was she...? She was crying on the roof...
+ yesterday, too...)
+Kasumi: ...You need to put her mind at ease.
+主人公: Yeah...
+Kasumi: Well, I'd better be going.
+主人公: Oh, okay.
+    Thank you, Sensei.
+(I've got to find Minazuki-san...)
+(I guess she wouldn't be here, after yesterday...)
+(But... what were Hikari and Minazuki-san
+ talking about yesterday...?
+ They looked awfully serious...)
+(It wouldn't have gotten like that just
+ from giving back a hair ornament...)
+(Maybe they really were having a fight...)
+(...I wonder what it's
+ like when girls fight...)
+(She's not here either...
+ Where did she go...?)
+(If I don't find her soon,
+ I'll miss out on lunch again...)
+(But... what should I say to her...?)
+(First of all, will Minazuki-san even talk to me?
+ That's the problem...)
+(Sigh...
+ But I do want to thank her properly...)
+(In the end, I never got to apologize to Minazuki-san...
+ I never got any lunch, either...)
+(I'll apologize after school...)
+(I've got to find Minazuki-san before she goes home...)
+???: Eek...
+主人公: S-Sorry!
+???: Ow!!
+主人公: Huh?
+主人公: M-Minazuki-san!
+    Oh, I was looking for you...
+Kotoko: D-Don't move!
+主人公: Huh?
+Kotoko: I'm sorry...
+    My hair's...
+主人公: Ah...
+Kotoko: ...Oh no, what do I do?
+    It won't come loose...
+主人公: ...Are you okay?
+Kotoko: Y-Yes...
+    I was in a daze...
+    I'm sorry, could you hold still for a moment?
+主人公: ...S-Sure.
+Kotoko: ...
+主人公: ...Did you get it?
+Kotoko: ...Not yet.
+(M-Maybe this is kind of lucky.
+ Minazuki-san's talking to me...)
+主人公: Um, Minazuki-san...
+Kotoko: ...
+主人公: Yesterday...
+Kotoko: ...It's no use.
+主人公: Huh?
+Kotoko: It won't come loose...
+主人公: Oh, your hair?
+Kotoko: Wait, I'll take the scissors and...
+主人公: Huh!?
+    N-No, you can't!!
+Kotoko: But if I leave it like this...
+主人公: Your hair's so beautiful,
+    it'd be such a waste to cut it!
+Kotoko: What...?
+主人公: Wait a second...
+Kotoko: Oh...
+主人公: There, that does it, right?
+Kotoko: But your button...
+主人公: Mm,
+    I can just sew it back on when I get home.
+Kotoko: Thank you...
+主人公: It's fine, really.
+    More to the point,
+    are you okay, Minazuki-san?
+Kotoko: Oh... Yes, I'm fine.
+主人公: That's good...
+Kotoko: ...
+(It's true...
+ Minazuki-san is in kind of a daze...)
+主人公: Hey, Minazuki-san.
+Kotoko: What?
+主人公: Thank you for yesterday.
+    You were the one who found me, right?
+Kotoko: Yes, well... I was.
+主人公: When I woke up in the nurse's office,
+    you were just leaving,
+    so I couldn't thank you... Sorry.
+Kotoko: ...
+主人公: Thank you.
+Kotoko: ...Don't mention it.
+    I only happened to be passing by...
+主人公: Yeah, but you saved me.
+    If I'd been lying there till night,
+    I would've caught a cold...
+Kotoko: Would you?
+    ...Are you feeling better now?
+主人公: Yeah,
+    I was just so hungry that I passed out...
+Kotoko: Hungry...?
+主人公: Yeah.
+Kotoko: Hehe...
+    hehehe... I see...
+    Honestly, you're as silly as ever.
+主人公: Ahaha...
+    Oh, and I hear you picked up my wallet too.
+Kotoko: What...?
+主人公: The one I dropped on the roof yesterday...
+Kotoko: Oh...
+(Oh, maybe I shouldn't have brought up the roof...)
+主人公: Um...
+    Anyway, I'm really grateful to you.
+    Well, that's all I wanted to say.
+Kotoko: Wait!
+主人公: Hm?
+Kotoko: Your button.
+    You look a mess like that.
+主人公: Huh...?
+主人公: Sluuurp...
+(Whew, that's nice and warm...)
+(It's still so cold these days.
+ Drinking hot tea under a kotatsu...
+ Nothing beats it...)
+(Minazuki-san...
+ She really is the homey type...
+ I like this kind of atmosphere...)
+Kotoko: What?
+主人公: Mmm, this tea's delicious.
+Kotoko: Hehehe, is it?
+    It's a precious tea, my favorite.
+主人公: And you made it for me, too.
+Kotoko: ...Idiot. Today's a special case,
+    because I caused you trouble.
+主人公: Ahaha...
+    Maybe I'm lucky you caused me trouble.
+Kotoko: Are you?
+主人公: Yeah, thanks to that, you talked to me.
+Kotoko: ...
+(Oh, maybe I said something I shouldn't have again...)
+Kotoko: ...
+    ...That was...
+主人公: Oh, sorry.
+    I was so happy that I just...
+Kotoko: ...Oh.
+(Oh... good...
+ She doesn't look mad...
+ Minazuki-san's kind of nice today...)
+主人公: We warmed up together under
+    the kotatsu like this before, too, didn't we?
+Kotoko: Yes.
+主人公: This is a nice place to relax, isn't it?
+Kotoko: I'm glad I brought the kotatsu.
+主人公: Huh?
+    You were the one who brought this kotatsu?
+Kotoko: Yes.
+    I can't stand the cold,
+    so I have to secure my own warm places, don't I?
+主人公: Ahahaha,
+    so the principal was taking advantage too.
+    He came to sit under it before I got here...
+Kotoko: Oh, so he did.
+主人公: When I lifted the kotatsu quilt,
+    it was full of the principal's smell.
+    That was a shock...
+Kotoko: My, that's a rather rude way to put it.
+主人公: Y-You think so?
+    Oh,
+    but today he reeked of pain patches.
+Kotoko: Pain patches?
+    The principal?
+主人公: Yeah.
+    Well, it's kind of my fault.
+    He carried me yesterday...
+Kotoko: ...I see. He may not look it,
+    but I think he's a teacher you
+    can rely on when it counts.
+主人公: Yeah...
+Kotoko: ...
+主人公: ...
+(It doesn't feel awkward today,
+ even when we run out of things to say...)
+(It's kind of peaceful, I guess...)
+主人公: Hey, Minazuki-san.
+Kotoko: What?
+主人公: What kinds of things do
+    you talk about with the principal?
+Kotoko: What do you mean?
+主人公: Under the kotatsu...
+Kotoko: Nothing special.
+    We only spent some quiet time together...
+主人公: You didn't talk?
+Kotoko: Mm... we did now and then.
+主人公: What about?
+Kotoko: ...
+Kotoko: He said I'd changed a lot since middle school...
+主人公: Huh?
+Kotoko: But that my best friend
+    Hikari hadn't changed at all...
+主人公: I see...
+Kotoko: And that either way is good, he says.
+    ...Hehe, that's an irresponsible thing to say.
+主人公: You changed...?
+    What kind of girl were you in middle school?
+Kotoko: In middle school, people used
+    to say that Hikari and I were two of a kind.
+主人公: Huh!?
+    You and Hikariii???
+Kotoko: What's with the fake surprise?
+主人公: Oh, no, I really was surprised...
+    I mean, you're total opposites now, aren't you?
+Kotoko: ...That's true.
+主人公: I can't imagine it...
+Kotoko: In our first year of middle school,
+    Hikari and I were the class representatives.
+    Everyone relied on us both.
+主人公: Really?
+    So that's how you got to be friends with Hikari...
+Kotoko: Yes. Our homeroom teacher was
+    always giving the two of us odd jobs,
+    so we just ended up together a lot...
+主人公: Wow...
+Kotoko: Hikari and I were always a pair.
+    She never once made a sour face,
+    and took on everything...
+主人公: I bet.
+    I can imagine that.
+Kotoko: I worked hard so as not to be outdone.
+    Back then...
+主人公: That's a surprising past.
+Kotoko: Hehe... Is it?
+主人公: Yeah, you'd never guess it now.
+    A hardworking Minazuki-san...
+Kotoko: What did you say?
+主人公: Oh... I was joking.
+    But two of a kind, huh...?
+Kotoko: In our second year,
+    I once got a love missive because
+    I was mistaken for Hikari.
+主人公: Huh?
+Kotoko: Looking back, it makes me laugh...
+    I was walking down the corridor,
+    when a boy called out from behind...
+Kotoko: He said, "Please read my letter,"
+    pushed it at me, and ran away.
+主人公: Uh-huh.
+Kotoko: My heart was racing.
+    I went to the back yard alone in secret and opened it.
+    It said, "To Hikari Hinomoto-chan."
+主人公: Huh?
+    Didn't he see your face when he gave it to you?
+Kotoko: No, it seems not.
+    Our height and hair were still about the same,
+    so he mistook me from behind.
+主人公: But even so...
+Kotoko: He was bright red and looking
+    down when he gave it to me...
+主人公: Wow, you were that much alike...?
+    So what did you do with the letter?
+Kotoko: ...
+主人公: ...Minazuki-san?
+Kotoko: ...
+主人公: You didn't... throw it away, did you?
+Kotoko: I gave it to her!!
+    Do I look like such a heartless person to you?
+主人公: Oh, s-sorry.
+    It's just, you suddenly went quiet.
+Kotoko: ...It was complicated.
+    How I felt at the time...
+主人公: Huh?
+Kotoko: Well, I don't suppose a dense
+    man like you would understand.
+(Ugh... She's back to the usual Minazuki-san...)
+Kotoko: I'd torn the envelope,
+    so I looked for the same stationery,
+    bought it, and put the letter in again for her.
+主人公: So you kept it a secret from
+    Hikari that you'd read what was inside?
+Kotoko: Of course I did.
+主人公: And from the guy who gave you the letter?
+Kotoko: Yes.
+主人公: You're kind, Minazuki-san...
+Kotoko: ...
+    ...I was only protecting my own pride...
+主人公: Huh?
+Kotoko: I-It's nothing.
+主人公: ???
+主人公: But that letter,
+    did Hikari read it?
+Kotoko: Yes. She said it takes a lot
+    of courage to tell someone you love them,
+    so she wanted to answer that courage...
+主人公: Huh?
+    So she started going out with him?
+Kotoko: What nonsense are you talking?!
+    Hikari would never do that.
+主人公: But you said, answer...
+Kotoko: She read the letter,
+    accepted his feelings,
+    and went to give him her answer in person.
+主人公: Were you with her?
+Kotoko: ...I was curious, so I peeked.
+主人公: Oh, I knew it.
+Kotoko: What do you mean, you knew it?
+主人公: Oh, I just think I'd do the same...
+Kotoko: ...If it hadn't been Hikari,
+    I'd never have peeked either.
+主人公: Yeah...
+Kotoko: Hikari looked him in the eye with a serious face,
+    and said, "Your feelings made me really happy."
+    I couldn't do that...
+主人公: Huh?
+Kotoko: I'm sure I'd have avoided whoever
+    gave me the letter, and hurt him...
+主人公: ...
+Kotoko: I really do admire
+    that about Hikari.
+１I envy your friendship
+２Hikari hasn't changed a bit
+Kotoko: ...Do you?
+主人公: Yeah, you're such good friends.
+    It's like you know everything about
+    each other without having to say it...
+Kotoko: ...
+主人公: I've got lots of friends too,
+    but there are plenty of times
+    I don't know what they're thinking.
+Kotoko: ...
+主人公: But when I look at the two of you,
+    it's like you're one mind and body...
+Kotoko: ...
+主人公: ...Minazuki-san?
+Kotoko: ...There are times when that hurts.
+主人公: ...???
+Kotoko: What?
+主人公: Ever since she was little, she's looked
+    people straight in the eye when she talks.
+    However hard it is to say...
+Kotoko: ...
+主人公: When she talked to me like that,
+    I felt safe. I'd think, oh,
+    Hikari's really talking to me...
+Kotoko: ...I see.
+主人公: She really hasn't changed.
+Kotoko: ...How nice.
+主人公: Hm?
+Kotoko: Memories of when you were small.
+    I have no place in those...
+主人公: ...Minazuki-san?
+Kotoko: Oh, d-don't get the wrong idea.
+    I don't mean memories with you,
+    I meant I wanted memories with Hikari.
+主人公: Hahaha,
+    I know that.
+    Why are you getting so worked up?
+Kotoko: I'm not worked up at all.
+主人公: But you've got your own
+    memories of middle school, don't you?
+Kotoko: ...
+主人公: I've got memories of being little with Hikari,
+    but I've got none from middle school...
+主人公: And I think I've made plenty
+    of memories with you too in these three years.
+Kotoko: !?
+主人公: So I don't worry about how
+    many memories each of us has.
+Kotoko: ...I suppose you're right.
+主人公: Yeah.
+Kotoko: ...
+(Huh?
+ I feel like the air suddenly got heavy...)
+Kotoko: ...
+主人公: Sluuurp...
+Kotoko: ...
+主人公: ...Oh, um,
+    could I have another cup of tea?
+Kotoko: ...Go ahead.
+主人公: ...
+Kotoko: ...
+主人公: ...Okay,
+    maybe I'll make it myself. Um...
+Kotoko: ...
+(Ugh...
+ I wonder what's wrong...)
+主人公: Ahaha, it's so hard to get the right
+    amount of tea leaves when you make it...
+(Ah!?
+ I spilled the tea leaves...
+ Oh no...)
+Kotoko: ...You know...
+主人公: Oh, s-sorry!
+    I didn't mean to...!!
+Kotoko: ...
+主人公: ???
+    Minazuki-san...?
+Kotoko: I...
+    You see, I...
+主人公: ...Minazuki-san?
+Hikari: Kotoko, are you there?
+Kotoko: !?
+Hikari: Ah...
+主人公: Oh, Hikari.
+    We were just talking about you.
+Kotoko: ...
+Hikari: O-Oh, you were?
+    I thought my nose felt tickly.
+主人公: Ahaha, oh,
+    did you want Minazuki-san?
+Hikari: Oh, yeah...
+Kotoko: ...
+Hikari: Ahaha... I forgot what it was!
+主人公: Huh?
+Hikari: I got distracted by my tickly nose...
+    Hehe...
+主人公: Haha, silly.
+Hikari: I think my brain's been taking
+    a break since exams ended.
+    I'll tell you when I remember, Kotoko.
+Kotoko: Oh...
+    ...All right.
+主人公: ???
+Hikari: Well, see you.
+Kotoko: ...
+Hikari: ...
+主人公: ???
+主人公: Hikari never sits still, does she?
+Kotoko: N-No, she doesn't...
+主人公: ???
+Kotoko: ...Oh,
+    I have to hurry and sew this button on...
+主人公: Oh, take your time.
+    You were busy keeping me company...
+Kotoko: ...Yes.
+１Hikari really is the same as ever
+２(I'd better change the subject...)
+主人公: But that's just like her,
+    and I like it.
+    Being a bit scatterbrained is part of her charm...
+Kotoko: ...
+主人公: She's so easy to get along with.
+    I can talk about anything with Hikari.
+Kotoko: It's done.
+主人公: Oh, my button?
+    Thank you, Minazuki-san.
+(Hm, she sewed it on so neatly...
+ That's Minazuki-san for you.)
+Kotoko: It was my responsibility.
+    Now we're even.
+主人公: Oh, okay...
+Kotoko: Now, would you please leave?
+主人公: Huh?
+Kotoko: Outsiders are not allowed!
+    This is my kotatsu.
+主人公: M-Minazuki-san???
+Kotoko: Get out this minute!
+主人公: Oh, okay...
+Kotoko: And don't ever show your face to me again.
+主人公: Huh? B-But... why?
+Kotoko: I said get out!!
+主人公: Wh-What on earth is wrong?
+Kotoko: ...I don't want to hurt Hikari after all.
+主人公: Huh?
+Kotoko: If you won't leave,
+    then I will!!
+主人公: ...Minazuki-san?
+(...)
+(It looks like I upset Minazuki-san again...
+ Maybe this time there's no fixing it...)
+(For once, my hunch was right...
+ After that, Minazuki-san wouldn't even talk to me...)
+(And just when things had started to go so well...)
+(But I guess that's how delicate
+ Minazuki-san's feelings were in those days...)
+(I was a fool not to notice,
+ and not to be more considerate...)
+(In the end, I went to my graduation like that...)
+(But...)
+(But Hikari looked kind of...
+ really sad...)
+Kotoko: ...Uu...
+主人公: Huh!?
+Kotoko: Uu... sniff...
+主人公: M-Minazuki-san!?
+Kotoko: I'm...
+    s-sorry... ...I...
+    Uu... sob...
+主人公: ...
+１You were crying yesterday too, right?
+２Did something happen with Hikari?
+３Say nothing and stroke her hair
+主人公: Minazuki-san...
+    You were crying yesterday too, weren't you?
+Kotoko: !?
+主人公: Oh... um, on the roof...
+Kotoko: Y-You were watching...?
+主人公: Oh, not really watching, I just...
+    caught a glimpse...
+Kotoko: Peeping! You're the lowest!
+主人公: S-Sorry!
+    I went to look for my wallet,
+    and you and Hikari were deep in conversation...
+Kotoko: ...
+    ...Did you hear?
+主人公: Huh?
+Kotoko: Did you hear what we were saying?
+主人公: Oh, no, I didn't.
+    When I saw you two, I went straight back down.
+Kotoko: ...
+主人公: I'm really sorry...
+Kotoko: ...Don't apologize.
+主人公: Huh?
+Kotoko: I'm sorry...
+    I lost my composure...
+主人公: Oh, no...
+主人公: Hey, did something happen with Hikari?
+Kotoko: !?
+主人公: Oh, it's just...
+    When Hikari came just now,
+    you were acting strange...
+Kotoko: ...
+Kotoko: ...Uu...
+主人公: Minazuki-san?
+Kotoko: Uu... hic...
+    hic... Sniff... uu...
+主人公: ...
+Kotoko: ...It's... It's my...
+    fault... It's all...
+    my... Hic... hic...
+主人公: Minazuki-san...
+(After that, she only blamed herself and cried.
+ I can't bring myself to ask
+ what happened with Hikari...)
+(Minazuki-san...)
+Kotoko: !?
+主人公: ...
+Kotoko: Uu... uuu... hic, hic...
+    Waa... waaah... uu...
+主人公: ...
+Kotoko: Waaah...
+    waaah... Uu... hic...
+(Minazuki-san went on crying and crying...)
+(As if something that had been
+ holding it all back had snapped...)
+(As if...)
+Kotoko: Hic...
+    hic, hic... Uu... uuu...
+(As if she were a child...
+ She just went on sobbing...)
+(I couldn't find a single word to say.
+ I'd never seen her so defenseless.
+ Bewildered, I just kept stroking her hair...)
+Kotoko: ...Sniff... uu...
+主人公: ...
+Kotoko: ...I'm... sorry...
+主人公: Ah...
+Kotoko: ...I'm all right now...
+主人公: Yeah...
+Kotoko: ...Forgive me.
+    I've gotten your jacket dirty.
+主人公: You don't have to worry about that...
+Kotoko: ...Thank you.
+(It looks like Minazuki-san's calmed down...)
+Kotoko: ...Here, it's done.
+主人公: Thank you.
+Kotoko: I'm sorry it took so long.
+主人公: No, it's okay.
+    Oh, shall I walk you home?
+Kotoko: What?
+主人公: Home...
+Kotoko: ... ...I'm fine.
+    I can go home alone.
+主人公: I see...
+Kotoko: Yes...
+(In the end, I still don't know what happened
+ between Hikari and Minazuki-san...)
+(Oh, well...)
+(Besides, this time I really did
+ make up with Minazuki-san...)
+(I'd made up with Minazuki-san,
+ and that was enough to put my mind at rest...)
+(I didn't have a clue how Minazuki-san,
+ or Hikari, really felt...)
+(The next day, exams and all that trouble finally
+ caught up with me, and I lazed around all day...)
+(That was when it happened...)
