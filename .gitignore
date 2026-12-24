@@ -25,6 +25,9 @@
 !/Work/tools/*.py
 !/Work/tools/*.sh
 !/Work/tools/speakers.tsv
+!/Work/tools/subs.tsv
+!/Work/tools/mvpatch.c
+!/Work/tools/mdec.h
 !/Work/menus/
 /Work/menus/*
 !/Work/menus/*_en.tsv

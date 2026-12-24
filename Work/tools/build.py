@@ -89,6 +89,13 @@ def main(src,dst,T):
             assert len(v)==A[k][0] and A[k][1]%2048==0;o=l+A[k][1]//2048;put(d,f,o,v+d.read(o,-(-len(v)//2048)*2048)[len(v):],log)
         for k,v in pictures.files(lambda p:d.read(*fs[p])).items(): assert len(v)==fs[k][1];put(d,f,fs[k][0],v,log);new[k]=v
         for x,c in dirs.items(): put(d,f,x,c,log)
+        for name in ('OPEN.STR','A_PART.STR','B_PART.STR'):     # movies with English titles (mov/out, made by movies.sh): only picture sectors that changed
+            p=R+'/Work/mov/out/'+name
+            if os.environ.get('NOMOVIES') or not os.path.exists(p): continue
+            l,s=fs['MOV/'+name];r=open(p,'rb').read();assert len(r)==s//2048*2352
+            for i in range(s//2048):
+                c=r[i*2352+24:i*2352+2072];o=d.raw(l+i)
+                if c!=o[24:2072]: assert not o[18]&0x20;put(d,f,l+i,c,log)
     a,b=open(src,'rb'),open(dst,'rb');bad=[];n=0
     while x:=a.read(2352*4096):
         y=b.read(2352*4096)

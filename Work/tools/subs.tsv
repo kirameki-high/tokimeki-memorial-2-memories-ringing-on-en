@@ -1,0 +1,27 @@
+# movie	from (s)	to (s)	English (| = new line)
+A_PART	6.6	9.6	What!?|Say that again!
+A_PART	10.1	11.9	I'll say it as often as you like!
+A_PART	12.1	15.0	We can't leave this|to a simpleton like you.
+A_PART	15.1	16.6	A simpleton!?
+A_PART	16.7	20.6	Takeshi-kun, don't! And Joe-kun,|stop provoking each other! Please!
+A_PART	21.0	22.9	With apologies to Izumi-san,
+A_PART	23.0	27.4	but this barbarian and I had|to settle things sooner or later.
+A_PART	28.2	29.8	Let's settle it!
+A_PART	35.0	37.0	Sorry, something's come up.
+A_PART	37.1	38.6	Our fight will have to wait!
+A_PART	38.8	40.6	We'll settle this someday!
+A_PART	41.0	42.2	So long!
+A_PART	44.4	46.8	Hmph. I'm counting on you,|barbarian.
+B_PART	4.8	9.2	Here I go!|Godriller, GO!
+B_PART	36.2	38.0	It dodged!?
+B_PART	53.0	54.6	Takeshi-kun!
+B_PART	55.8	58.4	Damn it!|I can't get the power up!
+B_PART	65.2	67.2	I can't win like this.
+B_PART	67.5	70.2	It's all or nothing...|Time to use THAT!
+B_PART	70.9	72.2	All right!
+B_PART	78.4	80.6	Here I go!!
+# Not subtitled, because the words are not certain (heard differently each time):
+# B_PART 44.1-45.5 attack name, eye beam: "...Crush"?
+# B_PART 61.3-63.5 "Tch, (monster's name?)"
+# B_PART 82.3-85.0 attack name: "Black Fork"/"Blank Fork"?
+# B_PART 87.2-89.2 attack name

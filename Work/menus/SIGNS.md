@@ -27,4 +27,4 @@ Drawn by `tools/signs.py` (wording and positions in `tools/signjobs.py`), `tools
 | ST304, Homura standing (T_HM001A) | 生徒会 armband | COUNCIL |
 
 **Left in Japanese:** the calligraphy (G458 scroll, G461 一刀両断), the plaque 響庵, the flower board in D405, menu slips on the tea house wall, the Ijuin gate plates and other print nobody can read.
-**Movies:** the opening has no logo, only two seconds of the graduation banner panning past (卒業式). The Godriller film opens with its title, ゴッドリラ対三大帝国, for about five seconds. Both are still Japanese, because they are moving video.
+**Movies (v0.7.0):** the graduation banner in the opening (卒業式) and the film title ゴッドリラー対三大帝国 (Godriller vs Three Empires) are in English, made by `tools/movies.sh`. The two film clips have the subtitles listed in `tools/subs.tsv`; it also lists the four shouts left without one.

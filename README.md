@@ -4,13 +4,13 @@ Tools, English script and notes for an unofficial English translation of *Tokime
 Memories Ringing On* (ときめきメモリアル2 Substories Memories Ringing On, Konami / KCE Tokyo, 2001,
 PlayStation, two discs).
 
-**Status (24 December 2026): v0.6.0, the whole game is translated.** Testing on a real PlayStation has not been done.
+**Status (24 December 2026): v0.7.0, the whole game is translated.** Testing on a real PlayStation has not been done.
 Changes and version rules are in [CHANGELOG.md](CHANGELOG.md).
 
 - In English: every scene (37,050 lines and choices), menus, memory card messages, name entry, bowling and billiards,
-  the ending credits, the title logo, and signs in the pictures.
-- Still in Japanese: song lyrics (on purpose), very small or cut-off print in the pictures, about 2 seconds of a banner in
-  the opening movie, the title of the film shown in the story, and one line in an unused test scene.
+  the ending credits, the title logo, signs in the pictures, and subtitles on the two film clips.
+- Still in Japanese: song lyrics (on purpose), very small or cut-off print in the pictures, and one line in an unused test
+  scene. Four shouts in the film clips have no subtitle, because the words could not be made out for certain.
 
 The translation and tools were made with Claude (Anthropic), directed by Craig.
 
@@ -30,14 +30,15 @@ The Japanese PlayStation version, both discs, as BIN/CUE images. Only Track 1 of
 | | Disc 1 (SLPM-86881) | Disc 2 (SLPM-86882) |
 |---|---|---|
 | Original Track 1 (MD5) | `f4d16398f9a1f1f4f7d1df2bf853c7a5` | `3fd018f8611cb34e4a3ab703bb33a1f6` |
+| English Track 1, v0.7.0 | `7d060fc2f9ae201eb1e3d76b0b2a3289` | `f198e1cda9557addc42aee3a5d1157cf` |
 | English Track 1, v0.6.0 | `0dc899f13895e0bb02af013c4db4b92f` | `8a5381574a106ad9610d3b9a6a201c93` |
 | English Track 1, v0.5.0 | `838c2d0d00aba56f0ab04892a79a72c4` | `0c4c26f1db2dde4d1e4b477286ad0008` |
 
 ## Installing a patch
 
 1. Copy your disc folders and work on the copies.
-2. With an xdelta program (xdelta3, or Delta Patcher on Windows), apply `MRO-English-v0.6.0-disc1.xdelta` to Track 1 of
-   disc 1 and `MRO-English-v0.6.0-disc2.xdelta` to Track 1 of disc 2. On the command line:
+2. With an xdelta program (xdelta3, or Delta Patcher on Windows), apply `MRO-English-v0.7.0-disc1.xdelta` to Track 1 of
+   disc 1 and `MRO-English-v0.7.0-disc2.xdelta` to Track 1 of disc 2. On the command line:
    `xdelta3 -d -B 134217728 -s "ORIGINAL TRACK 1.bin" PATCH.xdelta "ENGLISH TRACK 1.bin"`
 3. Put each new Track 1 in its disc folder under the name the `.cue` file expects. Track 2 stays as it is.
 4. For OpenEmu, make a text file ending in `.m3u` that lists both `.cue` files, and add that.
@@ -73,13 +74,14 @@ The original discs are only read, never changed.
 ```sh
 Work/setup.sh "FOLDER WITH DISC 1" "FOLDER WITH DISC 2"
 python3 Work/tools/checktr.py
-Work/newbuild.sh "MRO v0.6.0"
-Work/tools/make_patches.sh "Work/MRO v0.6.0" v0.6.0
+Work/newbuild.sh "MRO v0.7.0"
+Work/tools/make_patches.sh "Work/MRO v0.7.0" v0.7.0
 ```
 
 `checktr.py` tests line widths, line counts, labels and choices. It should end with `problems: 2`; both are the film
 hero's name (`%x`) and are correct. `newbuild.sh` refuses to overwrite a build.
-Put `NOSIGNS=1` in front of it to leave the logo and signs in Japanese, as in v0.5.0.
+The English movies are made first, with `Work/tools/movies.sh`; `NOMOVIES=1` leaves them in Japanese.
+Put `NOSIGNS=1` in front of `newbuild.sh` to leave the logo and signs in Japanese, as in v0.5.0.
 
 ## Changing a line
 

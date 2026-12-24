@@ -5,6 +5,11 @@ Version numbers follow semantic versioning (MAJOR.MINOR.PATCH), as Craig asked o
 - MAJOR: 1.0.0 is the first finished release.
 - The number is the same on the build folder, patches and this log. A published version is never changed; a fix gets a new number. Builds before v0.5.0 were called test1 to test14.
 
+## v0.7.0 (24 December 2026)
+- The two Godriller film clips have English subtitles (21 of them, drawn into the picture). Four shouts, three attack names and probably a monster's name, could not be made out for certain and have no subtitle. The lines were taken down by speech recognition, not checked by a Japanese speaker.
+- The title of the film is in English, and so is the graduation banner in the opening movie. The songs have no subtitles.
+- The script, menus and pictures are the same as in v0.6.0.
+
 ## v0.6.0 (24 December 2026)
 - The title logo is in English.
 - Signs in the background art, event pictures and album thumbnails are in English. Very small, cut-off or mostly hidden print stays in Japanese; the wording and what was left are listed in `Work/menus/SIGNS.md`.

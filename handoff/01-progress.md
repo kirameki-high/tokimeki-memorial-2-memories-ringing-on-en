@@ -1,5 +1,5 @@
 # Memories Ringing On: progress (23 Dec 2026)
-Work from `Work/`. Newest build: `MRO test14` (whole script, menus, name entry, pictures). Never overwrite a build; next is `MRO v0.5.0`.
+Work from `Work/`. Newest build: `MRO v0.7.0` (whole script, menus, name entry, pictures, signs, logo, movies). Never overwrite a build.
 
 **Versions:** Craig asked for semantic versioning (24 Dec 2026). Builds and patches share one number, vX.Y.Z, as in Dancing Summer Vacation: rules in `CHANGELOG.md`. The number is in `VERSION`, changes in `CHANGELOG.md`. test1 to test14 keep their names.
 
@@ -24,8 +24,13 @@ Work from `Work/`. Newest build: `MRO test14` (whole script, menus, name entry, 
 - **Fourth run:** `EVSALL=1 PSX=psx_mro6 SEEDS="11 12 13" emu/cov.sh "MRO test14" cov15 45000 $(cat emu/low3.txt)`; finished: 33,733 of 35,571 lines (94.8%), 96.3% of different lines, nothing garbled. "I was hoping iw what to say" in its log is only the logger reading a line while the game copies it (checked with `WAITON=text`, `PSX=psx_mro8`, which holds a page and takes a picture).
 - **Finished builds:** `emu/finalroutes.sh` plays v0.6.0 (seeds 9, 10) and v0.5.0 (seed 9) from New Game; results in `emu/route7`. All three reached the disc 2 prompt, an ending, the credits, the disc 1 prompt and a new game, with no odd text. Use STILL=3000 with `route=`: with the old 600 a run in `emu/route6` changed discs during a pause in the story and got stuck (the test tool's fault, not the game's). Credits seen on v0.6.0 with the three corrected names.
 
+- **Fifth run (24 Dec, v0.6.0):** the tests pressed Circle so fast that short lines were skipped. `TAP=40` (frames between presses, `PSX=psx_mro12`) fixed that: `cov16`, `cov17`. The last gaps were played with their branches held open: `emu/coverage/force.py DIRS OUT` writes the jobs, `emu/force.sh BUILD OUT FRAMES` plays them (`force3`, 70 jobs). Total 35,514 of 35,571 lines (99.8%); nothing garbled. Lines seen that way prove the text, not that the story reaches them.
+- **Movies (v0.7.0):** `tools/movies.sh` makes `mov/out` (banner, film title, subtitles from `tools/subs.tsv`); `mov/nosub` keeps the clips without subtitles, and `NOMOVIES=1` builds with the Japanese ones. The speech was taken down with Whisper on this Mac; the Japanese is in `mov/subs_ja.tsv` (not in the repo). Both clips were seen playing inside Homura's ending (sHmEnd) in v0.7.0. To play that ending: load `emu/s/ready_MRO_v0.7.0.st`, `poke=8008f570:sHmEnd tap=circle:6:900 disc=2 run=700 tap=down:6:30 tap=circle:6:300`.
+- **Side files** SAK, SHM, SKR, SME, SMI, SMY: not in the program's list of scenes, and all their lines exist in other scenes; leftovers.
+
 ## Left
-1. Release: `MRO v0.5.0` (NOSIGNS=1) and `MRO v0.6.0` are built, patches in `Patches/`, checksums in README.md. Craig publishes the release pages.
+1. Release: `MRO v0.5.0`, `MRO v0.6.0` and `MRO v0.7.0` are built, patches in `Patches/`, checksums in README.md. Craig publishes the release pages.
+   A Japanese speaker could check the film subtitles, above all the four shouts without one.
 2. "No memory card is inserted." has not been seen in the game (the emulator always has a card in).
 3. Second source for Kureha Sakura (searched 23 Dec, nothing usable). Staff name readings are the usual ones, not confirmed. 新里英之 is Hideyuki Niisato, to match Dancing Summer Vacation (changed 24 Dec after test14; Anime News Network), but still unsettled: MobyGames has Shinzato. スタジオフォーマ is Studio Foma (MobyGames list, VGMdb, Nexarda) and 酒見義敬 is Yoshitaka Sakemi (MobyGames list; the dictionary allows Sakami too), also to match. Sources for shared staff: Dancing Summer Vacation/Work/menus/STAFF.md.
 4. `tools/make_patches.sh "Work/BUILD" VERSION` makes and proves the patches (1.6 to 2 MB each).

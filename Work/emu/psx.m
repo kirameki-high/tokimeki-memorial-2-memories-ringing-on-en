@@ -16,7 +16,10 @@ static uint8_t*ram;
 #define G8(a) ram[(a)&0x1fffff]
 #define G16(a) (*(int16_t*)(ram+((a)&0x1fffff)))
 static void tap(int,int,int);static void shot(NSString*);static int btn(NSString*);
-static void run(int n){while(n-->0)@autoreleasepool{[core executeFrame];}}
+// explore also looks at the text buffer after every frame: lines that pass by themselves in under 20 frames are missed otherwise. PREFIX_f.txt gets each different line that stood for 2 frames
+static FILE*ff_=nil;static NSMutableSet*fs_;static int got(const char*);
+static void look(void){static char a[3][256];for(int i=0;i<3;i++){char*r=(char*)&G8(0x80092640+i*256);if(!r[0]||r[255]){a[i][0]=0;continue;}if(!strcmp(a[i],r)){NSData*d=[NSData dataWithBytes:r length:strlen(r)];if(![fs_ containsObject:d]){[fs_ addObject:d];fprintf(ff_,"%s\n",r);}}else strcpy(a[i],r);}}
+static void run(int n){while(n-->0)@autoreleasepool{[core executeFrame];if(ff_)look();}}
 // the core opens the drive, then inserts the disc on the main queue 1 s later
 static char*askdisc(char*s){char*q=strstr(s,"\x82\x63\x82\x68\x82\x72\x82\x62\x81\x40\x82");return q?q:strstr(s,"DISC ");}
 static int askn(char*q){return q[0]=='D'?q[5]-'0':(uint8_t)q[11]-0x4f;}
@@ -43,24 +46,32 @@ static uint32_t W32(unsigned a){return*(uint32_t*)&G8(a);}
 static NSData*core_ddr;
 // minigames replace the main program (BALL.EXE), so while exploring they are skipped: a random result goes to save byte 1 (80047e90 patched in memory)
 static void nogame(void){if(W32(0x80047f9c)!=0x0c011f80&&W32(0x80047f9c)!=0)return;*(uint32_t*)&G8(0x80047f90)=0x24010000|(rand()%3);*(uint32_t*)&G8(0x80047f94)=0xa0410001;*(uint32_t*)&G8(0x80047f9c)=0;*(uint32_t*)&G8(0x80047fa0)=0;}
+// FORCE=file.f: hold branches of the scene at one side ("address new old", hex; from coverage/force.py) and stop once every line of file.t has been shown
+static unsigned fw[4000][3];static int nfw=0;static NSMutableSet*want=nil;
+static void force(void){static int in=0;if(!in){in=1;char*e=getenv("FORCE");if(e){FILE*f=fopen(e,"r");while(f&&nfw<4000&&fscanf(f,"%x %x %x",fw[nfw],fw[nfw]+1,fw[nfw]+2)==3)nfw++;if(f)fclose(f);
+  NSMutableString*n=[NSMutableString stringWithUTF8String:e];[n replaceCharactersInRange:NSMakeRange(n.length-1,1) withString:@"t"];want=[NSMutableSet new];char l[400];f=fopen([n UTF8String],"r");while(f&&fgets(l,400,f)){size_t k=strlen(l);while(k&&(l[k-1]=='\n'||l[k-1]==' '))k--;if(k)[want addObject:[NSData dataWithBytes:l length:k]];}if(f)fclose(f);}}
+ for(int i=0;i<nfw;i++)if(*(uint32_t*)&G8(fw[i][0])==fw[i][2])*(uint32_t*)&G8(fw[i][0])=fw[i][1];}
+static int got(const char*l){if(!want)return 0;size_t k=strlen(l);while(k&&l[k-1]==' ')k--;[want removeObject:[NSData dataWithBytes:l length:k]];if(k>2&&(uint8_t)l[0]==0x82)[want removeObject:[NSData dataWithBytes:l+2 length:k-2]];return !want.count;}
 static void explore(int frames,int seed,int idle,NSString*pre,NSString*entry,NSString*ff,NSString*base){srand(seed);
  NSMutableArray*Q=[NSMutableArray new];NSMutableDictionary*K=[NSMutableDictionary new];NSMutableSet*P=[NSMutableSet new];NSArray*F=[[NSString stringWithContentsOfFile:ff encoding:NSUTF8StringEncoding error:nil]componentsSeparatedByString:@"\n"];
  NSData*S=[NSData dataWithContentsOfFile:base];FILE*f=fopen([[pre stringByAppendingString:@".txt"]UTF8String],"w");int t=0,starts=0,paths=0,np=0,nm=0,nstop=0;uint8_t own[64];core_ddr=[(NSData*)nil copy];
- while(t<frames){@autoreleasepool{char last[768]={0};int still=0,away=0,opt=-1;static int disc=1;NSError*e=nil;paths++;
+ ff_=fopen([[pre stringByAppendingString:@"_f.txt"]UTF8String],"w");fs_=[NSMutableSet new];
+ while(t<frames){@autoreleasepool{char last[768]={0};int still=0,away=0,opt=-1;if(!Q.count&&starts&&[entry hasSuffix:@"End"])break;static int disc=1;NSError*e=nil;paths++;
   if(Q.count){NSUInteger i=rand()%Q.count;NSArray*q=Q[i];[Q removeObjectAtIndex:i];NSData*d=[q[0] decompressedDataUsingAlgorithm:NSDataCompressionAlgorithmLZ4 error:&e];if([q[2] intValue]!=disc){disc=[q[2] intValue];setdisc(disc);}[core deserializeState:d withError:&e];run(1);opt=[q[1] intValue];}
   else{if(disc!=1){disc=1;setdisc(1);}[core deserializeState:S withError:&e];run(1);strcpy((char*)&G8(0x8008f570),[entry UTF8String]);uint8_t b[64];memcpy(b,&G8(0x800d4000),64);tap(btn(@"circle"),6,1);int n=0;while(!memcmp(b,&G8(0x800d4000),64)&&n++<3000)run(1);
    fprintf(f,"[start %d:",starts);NSMutableArray*A=[NSMutableArray new];for(NSString*l in F){NSArray*w=[l componentsSeparatedByString:@" "];if(w.count<3||(!starts&&rand()%2)||rand()%4==0)continue;[A addObject:@[@(strtoul([w[0] UTF8String],0,16)),w[1],w[2+rand()%(w.count-2)]]];}
    for(NSArray*a in A)fprintf(f," %x=%s",[a[0] unsignedIntValue],[a[2] UTF8String]);fprintf(f,"]\n");
-   for(int i=0;i<90&&!G8(0x80092640);i++){strcpy((char*)&G8(0x8001107c),"Tanaka");strcpy((char*)&G8(0x80011074),"Ken");for(NSArray*a in A){unsigned x=[a[0] unsignedIntValue];if([a[1] intValue]==4)*(uint32_t*)&G8(x)=[a[2] intValue];else if([a[1] intValue]==2)*(uint16_t*)&G8(x)=[a[2] intValue];else G8(x)=[a[2] intValue];}run(1);t++;}
+   for(int i=0;i<90&&!G8(0x80092640);i++){force();strcpy((char*)&G8(0x8001107c),"Tanaka");strcpy((char*)&G8(0x80011074),"Ken");for(NSArray*a in A){unsigned x=[a[0] unsignedIntValue];if([a[1] intValue]==4)*(uint32_t*)&G8(x)=[a[2] intValue];else if([a[1] intValue]==2)*(uint16_t*)&G8(x)=[a[2] intValue];else G8(x)=[a[2] intValue];}run(1);t++;}
    if(getenv("EVS")){NSArray*v=[[NSString stringWithUTF8String:getenv("EVS")]componentsSeparatedByString:@","];int x=[v[(starts+seed)%v.count] intValue];G8(0x80013000)=x;strcpy((char*)&G8(0x80013001),"Kenny");fprintf(f,"[evs %d]\n",x);}memcpy(own,&G8(0x800d4000),64);starts++;}
-  nogame();int t0=t;
+  nogame();force();int t0=t;
   while(t<frames&&t-t0<200000){@autoreleasepool{int nc=G16(0x8008f328);
    if(nc>1||opt>=0){if(opt<0){run(20);t+=20;nc=G16(0x8008f328);NSMutableString*k=[NSMutableString stringWithFormat:@"%d",nc];for(int i=0;i<nc&&i<20;i++)[k appendFormat:@"|%@",[[NSString alloc]initWithBytes:&G8(0x80091218+i*258) length:strnlen((char*)&G8(0x80091218+i*258),250) encoding:NSShiftJISStringEncoding]?:@"BAD"];
       NSMutableArray*m=K[k];if(!m){K[k]=m=[NSMutableArray new];for(int i=0;i<nc;i++)[m addObject:@0];nm++;fprintf(f,"[menu]\n");for(int i=0;i<nc&&i<20;i++)fprintf(f,"%s\n",(char*)&G8(0x80091218+i*258));if(nm<200)shot([NSString stringWithFormat:@"%@_c%03d.png",pre,nm]);}
       opt=rand()%nc;if([k containsString:@"Keep playing"])opt=1;
       else{NSData*d=nil;int first=-1;for(int i=0;i<nc;i++)if([m[i] intValue]==0){m[i]=@1;if(first<0)first=i;else{if(!d)d=[[core serializeStateWithError:&e]compressedDataUsingAlgorithm:NSDataCompressionAlgorithmLZ4 error:&e];if(d&&Q.count<400)[Q addObject:@[d,@(i),@(disc)]];}}if(first>=0)opt=first;}}
      for(int i=0;i<opt;i++){tap(btn(@"down"),4,10);t+=14;}opt=-1;}
-   tap(btn(@"circle"),4,16);t+=20;char*r=(char*)&G8(0x80092640);
+   force();{static int ta=0;if(!ta)ta=getenv("TAP")?atoi(getenv("TAP")):16;tap(btn(@"circle"),4,ta);t+=4+ta;}char*r=(char*)&G8(0x80092640);
+   if(want){int a=0;for(int i=0;i<3;i++)if(r[i*256])a|=got(r+i*256);if(nc>0)for(int i=0;i<nc&&i<20;i++)a|=got((char*)&G8(0x80091218+i*258));if(a){for(int i=0;i<3;i++)if(r[i*256])fprintf(f,"%s\n",r+i*256);fprintf(f,"[all wanted lines shown]\n");shot([pre stringByAppendingString:@"_got.png"]);t=frames;break;}}
    char*q=0;for(int i=0;i<3&&!q;i++)q=askdisc(r+i*256);
    if(q){int d=askn(q);if(d!=disc&&d>0&&d<3){fprintf(f,"[disc %d]\n",d);char o[768];memcpy(o,r,768);setdisc(d);disc=d;if(t-t0<600){int n=0;while(n++<3000&&(!memcmp(o,r,768)||!r[0])){if(n%60==0){tap(btn(@"circle"),4,1);t+=5;}run(1);t++;}memcpy(own,&G8(0x800d4000),64);}}}
    if(memcmp(own,&G8(0x800d4000),64)){int dance=[core_ddr isEqual:[NSData dataWithBytes:&G8(0x800d4000) length:64]];if(dance&&!away)fprintf(f,"[dance]\n");if(dance&&getenv("SKIPDANCE")&&rand()%atoi(getenv("SKIPDANCE")))break;if(dance){still=0;static int nds=0;if(away%300==0&&nds<120)shot([NSString stringWithFormat:@"%@_dance%03d.png",pre,++nds]);}if((away+=20)>(dance?15000:1500)){fprintf(f,"[left]\n");break;}}else away=0;
@@ -71,6 +82,7 @@ static void explore(int frames,int seed,int idle,NSString*pre,NSString*entry,NSS
    else if(still>=idle){nstop++;fprintf(f,"[stopped %d after: %s | overlay %08x flag %d]\n",nstop,r,W32(0x800d4000),nc);if(nstop<30)shot([NSString stringWithFormat:@"%@_stop%02d.png",pre,nstop]);break;}}}
   if(t-t0>=200000)fprintf(f,"[long]\n");fflush(f);
   if(!Q.count&&starts>400)break;}}
+ fclose(ff_);ff_=nil;
  fprintf(f,"[done]\n");fclose(f);printf("%s frames %d starts %d paths %d pages %d menus %d stops %d left in queue %d\n",[pre UTF8String],t,starts,paths,np,nm,nstop,(int)Q.count);}
 // route=FRAMES:SEED:PREFIX:DISC  play straight on from the loaded state: random choices, disc changed when the picture stands still at the disc prompt, minigames skipped.
 // STILL=frames (default 600) is how long the picture must stand still before the disc is changed; too short and a pause in the story is taken for the prompt.
