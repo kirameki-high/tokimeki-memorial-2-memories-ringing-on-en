@@ -33,4 +33,7 @@ Work from `Work/`. Newest build: `MRO test14` (whole script, menus, name entry, 
 - `tools/signs.py` (jobs in `signjobs.py`), `logo.py`, `thumbs.py` write to `pics/out`; `pictures.py` puts everything there into DATA.ARC. `newbuild.sh` runs them unless NOSIGNS=1. Wording: `Work/menus/SIGNS.md`. Look closely with `tools/zoom.py` (`+NAME` = redrawn).
 - Emulator-only disc with them: `Work/emu/signtest` (link `Work/signtest`). Scenes: `P=4 EVERY=5 PSX=psx_mro7 SEEDS=1 emu/cov.sh signtest signrun 30000 $(cat emu/signscenes.txt)`; the same command resumes it.
 - Seen in the game so far: title, graduation banners, Mei's school sign, bowling sign, sushi stall, ENTRY, PARK MAP, TODAY, NORTH EXIT.
+- All 19 scenes played: also seen Hibikino Cinema, Riverside Park, tea house banners, IDIOT graffiti, HINOMOTO plate, COUNCIL armband. All 53 album pages opened with the new thumbnails. Not seen in the game: a few home and shop backgrounds (checked as pictures only).
+- sHk0216: Kotoko's nickname line shares its box with the next speaker. The original code has no button wait there, so it is not our bug.
+- To open the full album: copy a cleared card (emu/sup12) to the build's card name, pick Extras, set flags with hex=80010800:01x768 before opening.
 - Release screenshots for Craig: `Release screenshots/` (not in the repo); 01, 08 and 09 are v0.6.0 only.
