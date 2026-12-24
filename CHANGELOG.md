@@ -5,6 +5,16 @@ Version numbers follow semantic versioning (MAJOR.MINOR.PATCH), as Craig asked o
 - MAJOR: 1.0.0 is the first finished release.
 - The number is the same on the build folder, patches and this log. A published version is never changed; a fix gets a new number. Builds before v0.5.0 were called test1 to test14.
 
+## v0.7.1 (24 December 2026)
+- The whole English script was read through for natural wording, character voices and matching names. 54 lines changed; the story, names and choices are the same.
+- 大学 is "university" everywhere (some scenes said "college"), as in Leaping School Festival.
+- 最低 as an insult is "the worst" instead of "the lowest".
+- Natsumi greets people with "'Sup!!", as in Leaping School Festival, and no longer calls everyone "sir".
+- Hikari's message to Kotoko is "Go for it!" instead of "Fight!", and Kasumi has "dear students" instead of "darling students".
+- One thought in Kasumi's story lost its last line on screen (the page had four lines, and the game shows three). It now fits.
+- Closing brackets added to seven other thoughts that had lost them, and a few single lines made clearer.
+- Menus, pictures and movies are the same as in v0.7.0.
+
 ## v0.7.0 (24 December 2026)
 - The two Godriller film clips have English subtitles (21 of them, drawn into the picture). Four shouts, three attack names and probably a monster's name, could not be made out for certain and have no subtitle. The lines were taken down by speech recognition, not checked by a Japanese speaker.
 - The title of the film is in English, and so is the graduation banner in the opening movie. The songs have no subtitles.

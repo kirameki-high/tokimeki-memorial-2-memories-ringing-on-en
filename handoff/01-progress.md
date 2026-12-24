@@ -1,5 +1,5 @@
 # Memories Ringing On: progress (23 Dec 2026)
-Work from `Work/`. Newest build: `MRO v0.7.0` (whole script, menus, name entry, pictures, signs, logo, movies). Never overwrite a build.
+Work from `Work/`. Newest build: `MRO v0.7.1` (whole script, menus, name entry, pictures, signs, logo, movies). Never overwrite a build.
 
 **Versions:** Craig asked for semantic versioning (24 Dec 2026). Builds and patches share one number, vX.Y.Z, as in Dancing Summer Vacation: rules in `CHANGELOG.md`. The number is in `VERSION`, changes in `CHANGELOG.md`. test1 to test14 keep their names.
 
@@ -28,8 +28,10 @@ Work from `Work/`. Newest build: `MRO v0.7.0` (whole script, menus, name entry, 
 - **Movies (v0.7.0):** `tools/movies.sh` makes `mov/out` (banner, film title, subtitles from `tools/subs.tsv`); `mov/nosub` keeps the clips without subtitles, and `NOMOVIES=1` builds with the Japanese ones. The speech was taken down with Whisper on this Mac; the Japanese is in `mov/subs_ja.tsv` (not in the repo). Both clips were seen playing inside Homura's ending (sHmEnd) in v0.7.0. To play that ending: load `emu/s/ready_MRO_v0.7.0.st`, `poke=8008f570:sHmEnd tap=circle:6:900 disc=2 run=700 tap=down:6:30 tap=circle:6:300`.
 - **Side files** SAK, SHM, SKR, SME, SMI, SMY: not in the program's list of scenes, and all their lines exist in other scenes; leftovers.
 
+- **Read-through (v0.7.1, 24 Dec):** the whole English script was read for wording, voices and names, looking up the Japanese where a line seemed off. `tools/readthru.py` makes the reading copy in `Work/read` (not in the repo), `tools/applyfixes.py -w` puts `Work/read/fixes.tsv` into `translations/`. 54 lines changed. All were seen in the game (`emu/chk071`, `chk071b`, `chk071c`) except Natsumi's "It's due tomorrow!!" in sHk0219 and the copies in SHM, a file the game does not use; those passed only the line checks. A page shows 3 lines at most: a fourth is dropped, which is why the Japanese has a stray "ret" as the fourth line of one page in SKS0219. Wording rules from the read-through are in `translations/STYLE.md` under Terms.
+
 ## Left
-1. Release: `MRO v0.5.0`, `MRO v0.6.0` and `MRO v0.7.0` are built, patches in `Patches/`, checksums in README.md. Craig publishes the release pages.
+1. Release: `MRO v0.5.0`, `MRO v0.6.0`, `MRO v0.7.0` and `MRO v0.7.1` are built, patches in `Patches/`, checksums in README.md. Craig publishes the release pages.
    A Japanese speaker could check the film subtitles, above all the four shouts without one.
 2. "No memory card is inserted." has not been seen in the game (the emulator always has a card in).
 3. Second source for Kureha Sakura (searched 23 Dec, nothing usable). Staff name readings are the usual ones, not confirmed. 新里英之 is Hideyuki Niisato, to match Dancing Summer Vacation (changed 24 Dec after test14; Anime News Network), but still unsettled: MobyGames has Shinzato. スタジオフォーマ is Studio Foma (MobyGames list, VGMdb, Nexarda) and 酒見義敬 is Yoshitaka Sakemi (MobyGames list; the dictionary allows Sakami too), also to match. Sources for shared staff: Dancing Summer Vacation/Work/menus/STAFF.md.

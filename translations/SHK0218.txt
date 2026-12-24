@@ -9,7 +9,7 @@
 (Oh, I know!
  I'll stop by the shrine and pray to pass before I go.)
 (Huh? Somebody's there...
- ...Kasumi-sensei???
+ ...Kasumi-sensei???)
 主人公: Kasumi-saaan!!
 Kasumi: Oh, good morning.
 Kasumi: %e.
@@ -42,14 +42,14 @@ Kasumi: Are you? I'm glad.
     the worrying for me, Kasumi-sensei.
 Kasumi: Hehe, if that's all it takes,
     I'll gladly do it any time
-    for my darling students.
+    for my dear students.
 主人公: Hm...
 Kasumi: ...What is it?
 主人公: You've really started to seem like a teacher.
 Kasumi: Huh?
 主人公: Oh, compared to when you came to us
     last year. You're like a teacher we can count on...
-Kasumi: I've been blessed with darling students,
+Kasumi: I've been blessed with such dear students,
     so maybe I'm starting to feel like a real teacher.
 主人公: I get it.
     So you're growing day by day too, Kasumi-sensei.
@@ -424,7 +424,7 @@ Hikari: Oh, why don't you go
     I'll look in on her at the break.
 Hikari: Yeah.
     I'm sure she'll be happy.
-    Tell her I said "Fight!"
+    Tell her I said "Go for it!"
 主人公: What are you talking about?
     You come too.
 Hikari: Huh?
@@ -517,7 +517,7 @@ Kotoko: And Hikari?
 Kotoko: How is Hikari doing?
 主人公: She seems to be doing great.
     Oh, she had a message for you.
-    She said to tell you "Fight!"
+    She said to tell you "Go for it!"
 Kotoko: I see...
 主人公: I did ask her to come
     and see you with me, but...

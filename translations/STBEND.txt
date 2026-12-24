@@ -13,8 +13,8 @@
 主人公: U-Um, who are you?
 ???: Oh, I'm sorry.
     My name's Miharu Tatebayashi.
-    We go to the same college...
-主人公: The same college?
+    We go to the same university...
+主人公: The same university?
     ...Oh, that's right!!
 主人公: Ow, ow, ow, ow......
 ???: I-I'm sorry!
@@ -33,7 +33,7 @@ Miharu: I wonder where to begin...
 主人公: There's no hurry, just take your time.
 Miharu: O-Okay.
 主人公: You don't have to be nervous.
-    So, you said we go to the same college.
+    So, you said we go to the same university.
 Miharu: Yes.
 主人公: So that's how you know me?
 Miharu: Well, not exactly...
@@ -76,7 +76,7 @@ Miharu: ...It must be a bother,
 主人公: ...N-No, it's not a bother.
 Miharu: But I tried to be brave.
     I thought, I can't go on like this forever...
-Miharu: When I got to college, and saw you on campus,
+Miharu: When I got to university, and saw you there,
     I thought my heart was going to stop.
     I thanked God for it...
 主人公: ...

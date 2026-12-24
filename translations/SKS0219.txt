@@ -744,7 +744,7 @@ Takumi: Yeah.
     I'll do that.
 Takumi: ...That's it.
 主人公: Huh?
-Takumi: You're dense and tactless and the lowest,
+Takumi: You're dense, tactless and hopeless,
     but at least you're honest.
     ...I guess that's how they all get hooked...
 主人公: Get hooked?
@@ -912,10 +912,10 @@ Kasumi: But it was so much fun...
 (But I'd have liked to see that performance too...)
 (Yeah, I really would've liked to see it...
  But she said there wasn't a single photo left.)
-(Anyway,
- when I heard that Kasumi-san
+(Anyway, when I heard that Kasumi-san
  and that Kagaya guy hadn't been going out,
- I was completely relieved...
+ I was completely relieved...)
+ ret
 (But that feeling was soon blown away...)
 (When Kasumi-san and I got to the parking lot, talking...)
 Kasumi: Oh...
@@ -1015,7 +1015,7 @@ Kotoko: You said "dirty" just now.
     I'd never do anything as dirty as you!!
 主人公: Minazuki-san...
 Kotoko: You're...
-    No, both of you, you're the lowest!!
+    No, both of you, you're the worst!!
 主人公: M-Minazuki-san!!
 (She's gone...
  What the heck was that?!

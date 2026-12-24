@@ -128,7 +128,7 @@ Kotoko: I see... Thank you.
 主人公: Oh, you don't need to thank me.
     I just came on my own.
 Kotoko: Well, I suppose that's true.
-    Good work coming to meet me.
+    Thank you for taking the trouble, then.
 主人公: Hahaha...
 主人公: Oh, it's eleven.
 Kotoko: Where are Hikari and the others?
@@ -250,7 +250,7 @@ Kotoko: Honestly, weren't you the one who invited us?
     It's only good manners to think
     of something the day before.
 主人公: Oh, sorry...
-Kotoko: A man who can't take the lead is the lowest.
+Kotoko: A man who can't take the lead is the worst.
     Think of those who have to put up with you.
 主人公: Now!
     I'll decide right now!
@@ -576,7 +576,7 @@ Kotoko: ...
 主人公: Minazuki-san?
 Kotoko: Ngh... Y-You idiot!
     You insensitive man!
-    You're the lowest!!
+    You're the worst!!
 主人公: S-Sorry!
     Don't get so mad.
 Kotoko: ...Idiot.

@@ -35,6 +35,7 @@ Small parts: Girl 女の子, Boy 男の子, Man 男, Woman 女 / 女性, Clerk �
 
 ## Terms
 - 番長 = bancho (delinquent boss). ゴッドリラー = Godriller (one word, as in DSV v0.5.1 and LSF). ひびきの = Hibikino, きらめき = Kirameki. Computer Club = 電脳部. Tea Club = 茶道部. The legendary bell = 伝説の鐘.
+- 大学 = university (not college). 最低 as an insult = "the worst" (not "the lowest"). 栗金団 = sweet chestnuts.
 - 華澄さん = Kasumi-san, 華澄先生 = Kasumi-sensei, 麻生先生 = Asou-sensei.
 - Song lyrics stay in Japanese. ？？？ stays ???.
 

@@ -40,14 +40,14 @@ Kasumi: Are you? I'm glad.
     doing all the worrying for me.
 Kasumi: Hehe, if that's all it takes,
     I'll gladly do it any time
-    for my darling students.
+    for my dear students.
 主人公: Hm...
 Kasumi: ...What is it?
 主人公: You've really started to seem like a teacher.
 Kasumi: Huh?
 主人公: Oh, compared to when you came to us
     last year. You're like a teacher we can count on...
-Kasumi: I've been blessed with darling students,
+Kasumi: I've been blessed with such dear students,
     so maybe I'm starting to feel like a real teacher.
 主人公: I see.
     So Asou-sensei's growing day by day too.
@@ -216,7 +216,7 @@ Proctor: Thank you for waiting.
 主人公: Well, good luck!
 Kotoko: Yes...
 (Phew... Minazuki-san has such good intuition...
- She didn't figure it out, did she...?
+ She didn't figure it out, did she...?)
 (Oh, this is the same as in that workbook the other
  day... And the next one's the same as the mock exam!?
  Great! At this rate, I'm sure to...)
