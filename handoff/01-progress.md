@@ -26,7 +26,7 @@ Work from `Work/`. Newest build: `MRO test14` (whole script, menus, name entry, 
 ## Left
 1. Read cov15 when it is done; look at its pictures; fix; build `MRO v0.5.0` (it also brings the Godriller spelling); make its patches.
 2. "No memory card is inserted." has not been seen in the game (the emulator always has a card in).
-3. Second source for Kureha Sakura (searched 23 Dec, nothing usable). Staff name readings are the usual ones, not confirmed. 新里英之 is Hideyuki Niisato, to match Dancing Summer Vacation (changed 24 Dec after test14; Anime News Network), but still unsettled: MobyGames has Shinzato. Sources for shared staff: Dancing Summer Vacation/Work/menus/STAFF.md.
+3. Second source for Kureha Sakura (searched 23 Dec, nothing usable). Staff name readings are the usual ones, not confirmed. 新里英之 is Hideyuki Niisato, to match Dancing Summer Vacation (changed 24 Dec after test14; Anime News Network), but still unsettled: MobyGames has Shinzato. スタジオフォーマ is Studio Foma (MobyGames list, VGMdb, Nexarda) and 酒見義敬 is Yoshitaka Sakemi (MobyGames list; the dictionary allows Sakami too), also to match. Sources for shared staff: Dancing Summer Vacation/Work/menus/STAFF.md.
 4. `tools/make_patches.sh "Work/MRO v0.5.0" v0.5.0` works: trial patches in `Patches/trial-test13` (1.6 MB each).
 
 ## English signs and logo for v0.6.0 (24 Dec 2026)
