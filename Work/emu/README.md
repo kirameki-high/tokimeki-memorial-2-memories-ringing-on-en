@@ -1,7 +1,7 @@
 # Windowless test emulator (23 Dec 2026)
 
 **Copied from Dancing Summer Vacation.** Addresses and results below are from that game. What is different for Memories Ringing On is in `../../handoff/01-progress.md`; use `cov.sh`, `newgame.txt` and `coverage/` here.
-Compile: `clang -arch x86_64 -O2 -fobjc-arc -framework Cocoa -o psx_mro6 psx.m`, then `PSX=psx_mro6 ./run.sh ...`.
+Compile: `clang -arch x86_64 -O2 -fobjc-arc -framework Cocoa -o psx_mro8 psx.m`, then `PSX=psx_mro8 ./run.sh ...`.
 
 `Work/emu/run.sh "GAME.m3u" command command ...` loads OpenEmu's Mednafen core (x86_64, 1.26.1) without a window and runs about 300 frames a second. OpenEmu stays closed and its saves are not touched (memory cards start blank; set SUP=folder to keep them). The emulator core and BIOS are the ones OpenEmu uses. Not covered: OpenEmu's own window scaling, shaders and key setup.
 

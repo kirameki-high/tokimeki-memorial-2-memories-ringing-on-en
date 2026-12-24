@@ -21,13 +21,14 @@ Work from `Work/`. Newest build: `MRO test14` (whole script, menus, name entry, 
 
 - **cov14 (test13, seeds 5 to 8, 21 scenes):** total 33,187 of 35,571 lines (93.3%), 95.3% of different lines.
 - **Spoken nickname (%e) lines:** 112 rows, shown only when byte 80013000 holds the number of the right character (1 Kasumi, 2 Hikari, 3 Kotoko, 4 Miyuki, 5 Akane, 7 Homura, 8 Kaori, 10 Mei, 14 Shiori ...; per scene in `emu/coverage/evs.txt`); the nickname is at 80013001. `EVSALL=1` with `PSX=psx_mro6` in cov.sh switches them on. Found and fixed in **test14**: our line routine called the voice (80048680, which waits up to 1,000 frames) before sending the line to the screen, so the name showed late. Now it calls it after the line. Seen working in sSmEnd, sFjEnd, sHk0218. The voice itself was not tested (no real voice data). LSF's routine makes the call in the same place, so it probably has the same delay; DSV's makes no voice call at that point (not checked against its original).
-- **Fourth run:** `EVSALL=1 PSX=psx_mro6 SEEDS="11 12 13" emu/cov.sh "MRO test14" cov15 45000 $(cat emu/low3.txt)`; the same command resumes it.
+- **Fourth run:** `EVSALL=1 PSX=psx_mro6 SEEDS="11 12 13" emu/cov.sh "MRO test14" cov15 45000 $(cat emu/low3.txt)`; finished: 33,733 of 35,571 lines (94.8%), 96.3% of different lines, nothing garbled. "I was hoping iw what to say" in its log is only the logger reading a line while the game copies it (checked with `WAITON=text`, `PSX=psx_mro8`, which holds a page and takes a picture).
+- **Finished builds:** `emu/finalroutes.sh` plays v0.6.0 (seeds 7, 8) and v0.5.0 (seed 9) from New Game; results in `emu/route6`. Credits seen on v0.6.0 with the three corrected names.
 
 ## Left
-1. Read cov15 when it is done; look at its pictures; fix; build `MRO v0.5.0` (it also brings the Godriller spelling); make its patches.
+1. Release: `MRO v0.5.0` (NOSIGNS=1) and `MRO v0.6.0` are built, patches in `Patches/`, checksums in README.md. Craig publishes the release pages.
 2. "No memory card is inserted." has not been seen in the game (the emulator always has a card in).
 3. Second source for Kureha Sakura (searched 23 Dec, nothing usable). Staff name readings are the usual ones, not confirmed. 新里英之 is Hideyuki Niisato, to match Dancing Summer Vacation (changed 24 Dec after test14; Anime News Network), but still unsettled: MobyGames has Shinzato. スタジオフォーマ is Studio Foma (MobyGames list, VGMdb, Nexarda) and 酒見義敬 is Yoshitaka Sakemi (MobyGames list; the dictionary allows Sakami too), also to match. Sources for shared staff: Dancing Summer Vacation/Work/menus/STAFF.md.
-4. `tools/make_patches.sh "Work/MRO v0.5.0" v0.5.0` works: trial patches in `Patches/trial-test13` (1.6 MB each).
+4. `tools/make_patches.sh "Work/BUILD" VERSION` makes and proves the patches (1.6 to 2 MB each).
 
 ## English signs and logo for v0.6.0 (24 Dec 2026)
 - `tools/signs.py` (jobs in `signjobs.py`), `logo.py`, `thumbs.py` write to `pics/out`; `pictures.py` puts everything there into DATA.ARC. `newbuild.sh` runs them unless NOSIGNS=1. Wording: `Work/menus/SIGNS.md`. Look closely with `tools/zoom.py` (`+NAME` = redrawn).

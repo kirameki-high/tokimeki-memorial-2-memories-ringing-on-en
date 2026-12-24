@@ -5,7 +5,13 @@ Version numbers follow semantic versioning (MAJOR.MINOR.PATCH), as Craig asked o
 - MAJOR: 1.0.0 is the first finished release.
 - The number is the same on the build folder, patches and this log. A published version is never changed; a fix gets a new number. Builds before v0.5.0 were called test1 to test14.
 
-## v0.5.0 (not built yet)
-First complete version: story, menus, name entry, bowling and billiards, pictures and credits in English. Song lyrics and the game logo stay in Japanese.
+## v0.6.0 (24 December 2026)
+- The title logo is in English.
+- Signs in the background art, event pictures and album thumbnails are in English. Very small, cut-off or mostly hidden print stays in Japanese; the wording and what was left are listed in `Work/menus/SIGNS.md`.
+- The script is the same as in v0.5.0.
+
+## v0.5.0 (24 December 2026)
+First complete version: story, menus, name entry, bowling and billiards, minigame pictures and credits in English. Song lyrics, the game logo and signs stay in Japanese.
 - Since test13: lines with the player's spoken nickname now appear at once instead of after the voice call.
 - The robot film is now spelled Godriller (one word) everywhere, as in Dancing Summer Vacation v0.5.1: 9 script lines and 1 line in the credits.
+- Since test14: three names in the credits now match Dancing Summer Vacation: Hideyuki Niisato, Studio Foma and Yoshitaka Sakemi.
