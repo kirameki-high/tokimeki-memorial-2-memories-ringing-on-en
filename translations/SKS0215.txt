@@ -245,7 +245,7 @@ Kasumi: ...Childhood friends forever?
 主人公: Y-Yeah...
 Kasumi: I see...
     But if that really is true,
-    then it's the other side that's changed.
+    then that would mean things have changed.
 主人公: ???
 Kasumi: You have, at least.
     ...Hikari-chan may be the same as ever, though.
@@ -552,7 +552,7 @@ Akane: Anywhere that you're not!!
 ???: Oh?!
 主人公: Oh... Ichimonji-san.
 Akane: You came?
-主人公: O-Okay...
+主人公: Y-Yeah...
 Akane: D-Did you hear that just now?
 主人公: Yeah...
     But I only just got here,
@@ -694,7 +694,7 @@ Kasumi: Well then, if there's nothing else,
 (...There's still a bit of time.
  It'll be awkward if I leave it like this...)
 (Which one should I talk to?)
-１I've got to smooth things over with Kotoko
+１I've got to smooth things over with Minazuki-san
 ２Kasumi-san. I caused her trouble
 (Okay, I'll do that.)
 主人公: Hey, Minazuki-san!!
@@ -932,7 +932,7 @@ Kasumi: Well then, if there's nothing else,
 (...There's still a bit of time.
  It'll be awkward if I leave it like this...)
 (Which one should I talk to?)
-１I've got to smooth things over with Kotoko
+１I've got to smooth things over with Minazuki-san
 ２Kasumi-san. I caused her trouble
 (Okay, I'll do that.)
 主人公: Hey, Minazuki-san!!
