@@ -2,7 +2,7 @@
 import sys,os,math
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
 import arcx
-from pictures import Tim
+from pictures import Tim,words
 from signs import write,OUT
 from PIL import Image,ImageDraw,ImageChops,ImageFilter
 K=10;UW,UH=330,132                   # big canvas: K pixels a unit; unit = 1 line high, 1.6 title-screen pixels wide
@@ -71,6 +71,12 @@ def zone(x,y):   # title-screen pixels that held the Japanese letters (not Subst
     return x<(398 if y<68 else 401) and 53<=y<92 or x<394 and 92<=y<109
 K1,O1,O2=.9955,.5,-.5                              # Leaping School Festival's fit to Dancing Summer Vacation's logo, moved to this title screen
 AX,BX,AY,BY=1.05058*K1,-14.4574*K1+O1,1.04156,-3.3734+O2
+def stamp(n,bg):
+    """version number from ../VERSION, right of the copyright line and in its colour"""
+    m=words('v'+open(os.path.join(H,'../../VERSION')).read().strip(),7,1.15,.15);w,h=m.size;q=m.load();x0,y0=455,213
+    assert x0+w<=500 and all(n[x,y]==bg for x in range(x0-4,x0+w+2) for y in range(y0-1,y0+h+1)),'no room for the version number'
+    for y in range(h):
+        for x in range(w): n[x0+x,y0+y]=tuple(round(b*(255-q[x,y])/255) for b in bg)
 def title():
     T=Tim(bytearray(arcx.get('ZTITLE.TIM')));old=T.image();w,h=old.size;o=old.load();bg=o[5,5]
     im,cov=draw((w,h),AX,BX,AY,BY,Image.new('RGB',(w,h),bg));p=im.load();q=cov.load();new=old.copy();n=new.load();miss=0
@@ -79,5 +85,6 @@ def title():
             z=zone((x+.5-BX)/AX,(y+.5-BY)/AY) and not (x>=269 and y<58)
             if not z: miss+=q[x,y]>90 and o[x,y]==bg;continue
             n[x,y]=p[x,y]
+    stamp(n,bg)
     write(T,old,new);print('pixels of the new logo outside the old one:',miss);os.makedirs(OUT,exist_ok=True);open(OUT+'ZTITLE.TIM','wb').write(T.b)
 if __name__=='__main__': title()

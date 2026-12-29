@@ -1,5 +1,5 @@
 # Memories Ringing On: progress (23 Dec 2026)
-Work from `Work/`. Newest build: `MRO v0.7.1` (whole script, menus, name entry, pictures, signs, logo, movies). Never overwrite a build.
+Work from `Work/`. Newest build: `MRO v0.7.2` (not released; v0.7.1 is the published one) (whole script, menus, name entry, pictures, signs, logo, movies). Never overwrite a build.
 
 **Versions:** Craig asked for semantic versioning (24 Dec 2026). Builds and patches share one number, vX.Y.Z, as in Dancing Summer Vacation: rules in `CHANGELOG.md`. The number is in `VERSION`, changes in `CHANGELOG.md`. test1 to test14 keep their names.
 
@@ -31,6 +31,8 @@ Work from `Work/`. Newest build: `MRO v0.7.1` (whole script, menus, name entry, 
 - **Read-through (v0.7.1, 24 Dec):** the whole English script was read for wording, voices and names, looking up the Japanese where a line seemed off. `tools/readthru.py` makes the reading copy in `Work/read` (not in the repo), `tools/applyfixes.py -w` puts `Work/read/fixes.tsv` into `translations/`. 54 lines changed. All were seen in the game (`emu/chk071`, `chk071b`, `chk071c`) except Natsumi's "It's due tomorrow!!" in sHk0219 and the copies in SHM, a file the game does not use; those passed only the line checks. A page shows 3 lines at most: a fourth is dropped, which is why the Japanese has a stray "ret" as the fourth line of one page in SKS0219. Wording rules from the read-through are in `translations/STYLE.md` under Terms.
 
 - **Options menu without vibration (24 Dec):** Dancing Summer Vacation's bug (box too narrow with a plain controller) is not in this game. Its Options boxes are fixed pictures and do not follow the text width. Seen on v0.7.1 in DuckStation's core with a plain controller, from the title and during the story, and the same as the Japanese original there. The driver is Dancing Summer Vacation's `psx`, copied to `emu/psx_lr`; how to use it is in that game's `Work/emu/README.md`.
+
+- **Version on the title screen (29 Dec):** `tools/logo.py` draws the number in `VERSION` right of the copyright line. Craig's rule: any change to code or translations raises `VERSION` first, test builds included.
 
 ## Left
 1. Release: `MRO v0.5.0`, `MRO v0.6.0`, `MRO v0.7.0` and `MRO v0.7.1` are built, patches in `Patches/`, checksums in README.md. Craig publishes the release pages.
