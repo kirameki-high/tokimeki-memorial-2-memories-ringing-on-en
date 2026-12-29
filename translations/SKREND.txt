@@ -45,7 +45,7 @@ Kaori: ...I'm a little tired.
 主人公: O-Oh.
     Then I'll walk you home...
 Kaori: No.
-    ...That's all right, too.
+    ...You don't need to do that, either.
     I'll leave you here.
 主人公: But...
 Kaori: Really, I'll go home by myself.
@@ -99,7 +99,7 @@ Kaori: No, not at all.
     ...There's just something I want to think about.
 主人公: I see...
     Then I'll walk you home.
-Kaori: Oh, that's all right, too.
+Kaori: Oh, you don't need to do that, either.
     ...I want to be alone.
 主人公: Really?
     ...Did I do something to upset you?

@@ -358,7 +358,7 @@ Miyuki: Ohhh, it's fine, don't worry about it.
 主人公: O-Okay...
     Oh, come to think of it, after that...
 Miyuki: Huh, whaaat?
-主人公: Were you about to tell me something then?
+主人公: What were you about to say at the shrine?
 Miyuki: Huh?!
 主人公: I've been meaning to ask you.
     What were you going to say back then?
@@ -933,7 +933,7 @@ Kasumi: Oh...
  I never even thought of that...)
 (But I wonder who it was she was in love with?)
 (Well, there's no use thinking about it
-now...
+now...)
 (Anyway, the rest of the days went by peacefully,
  and I got to graduation without anything happening...
  Way too little happened, though...)
@@ -1033,7 +1033,7 @@ Kasumi: No.
     I'm the one who made it so that things
     like that don't matter anymore...
 主人公: Huh?
-Kasumi: I walked in with my shoes on,
+Kasumi: I barged right in,
     and I broke the balance of your world...
     It was me...
 主人公: What do you mean, our world?
