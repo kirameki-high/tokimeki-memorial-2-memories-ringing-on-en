@@ -1,5 +1,5 @@
 # Memories Ringing On: progress (23 Dec 2026)
-Work from `Work/`. Newest build: `MRO v0.7.2` (not released; v0.7.1 is the published one) (whole script, menus, name entry, pictures, signs, logo, movies). Never overwrite a build.
+Work from `Work/`. Newest build: `MRO v0.7.2` (patches made 30 Dec; Craig publishes the draft release, so check GitHub for whether it is out) (whole script, menus, name entry, pictures, signs, logo, movies). Never overwrite a build.
 
 **Versions:** Craig asked for semantic versioning (24 Dec 2026). Builds and patches share one number, vX.Y.Z, as in Dancing Summer Vacation: rules in `CHANGELOG.md`. The number is in `VERSION`, changes in `CHANGELOG.md`. test1 to test14 keep their names.
 
@@ -35,7 +35,7 @@ Work from `Work/`. Newest build: `MRO v0.7.2` (not released; v0.7.1 is the publi
 - **Version on the title screen (29 Dec):** `tools/logo.py` draws the number in `VERSION` right of the copyright line. Craig's rule: any change to code or translations raises `VERSION` first, test builds included.
 
 ## Left
-1. Release: `MRO v0.5.0`, `MRO v0.6.0`, `MRO v0.7.0` and `MRO v0.7.1` are built, patches in `Patches/`, checksums in README.md. Craig publishes the release pages.
+1. Release: `MRO v0.5.0`, `MRO v0.6.0`, `MRO v0.7.0`, `MRO v0.7.1` and `MRO v0.7.2` are built, patches in `Patches/`, checksums in README.md. Craig publishes the release pages.
    A Japanese speaker could check the film subtitles, above all the four shouts without one.
 2. "No memory card is inserted." has not been seen in the game (the emulator always has a card in).
 3. Second source for Kureha Sakura (searched 23 Dec, nothing usable). Staff name readings are the usual ones, not confirmed. 新里英之 is Hideyuki Niisato, to match Dancing Summer Vacation (changed 24 Dec after test14; Anime News Network), but still unsettled: MobyGames has Shinzato. スタジオフォーマ is Studio Foma (MobyGames list, VGMdb, Nexarda) and 酒見義敬 is Yoshitaka Sakemi (MobyGames list; the dictionary allows Sakami too), also to match. Sources for shared staff: Dancing Summer Vacation/Work/menus/STAFF.md.

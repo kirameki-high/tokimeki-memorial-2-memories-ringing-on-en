@@ -5,7 +5,7 @@ Version numbers follow semantic versioning (MAJOR.MINOR.PATCH), as Craig asked o
 - MAJOR: 1.0.0 is the first finished release.
 - The number is the same on the build folder, patches and this log. A published version is never changed; a fix gets a new number. Builds before v0.5.0 were called test1 to test14.
 
-## v0.7.2 (29 December 2026, not released)
+## v0.7.2 (29 December 2026)
 - Proofreading against the Japanese: 39 mistranslated or unclear lines fixed, in 44 places. The story and the number of choices are the same.
 - Four of Kasumi's story choices say "Minazuki-san" instead of "Kotoko", which is what the player calls her.
 - Kotoko's line about children at the cinema (two scenes) showed "the hero" in Japanese letters. It is now in English.
